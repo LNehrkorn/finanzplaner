@@ -1,0 +1,15 @@
+{
+  "0": "Legacy Monolith (app.js)",
+  "1": "Region Picker UI",
+  "2": "Legacy ETF Module (etf.js)",
+  "3": "ETF Recommendation Engine",
+  "4": "Simulation Controller",
+  "6": "Chart Rendering",
+  "7": "Simulation View & Formatter",
+  "9": "Dev Server Config",
+  "10": "Project Permissions",
+  "12": "Graphify Instructions",
+  "13": "App Shell (HTML)",
+  "14": "Launch Config",
+  "15": "Settings Config"
+}

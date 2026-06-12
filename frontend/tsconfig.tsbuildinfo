@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/components.tsx","./src/icons.tsx","./src/main.tsx","./src/state.tsx","./src/types.ts","./src/tabs/careertab.tsx","./src/tabs/cashflowtab.tsx","./src/tabs/depottab.tsx","./src/tabs/etftab.tsx","./src/tabs/simulationtab.tsx"],"version":"5.9.3"}

@@ -1,0 +1,15 @@
+# Backend (Gradle/Kotlin)
+backend/.gradle/
+backend/build/
+.gradle/
+
+# Frontend (Node/Vite)
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

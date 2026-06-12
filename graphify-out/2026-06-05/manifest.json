@@ -1,0 +1,137 @@
+{
+  "index.html": {
+    "mtime": 1780663484.0657828,
+    "ast_hash": "4b017bf8ac3b71287d4c3a06b797d01a",
+    "semantic_hash": ""
+  },
+  ".claude/launch.json": {
+    "mtime": 1780636523.70624,
+    "ast_hash": "ab04c554a81f1c8181f9a42ded199f22",
+    "semantic_hash": "ab04c554a81f1c8181f9a42ded199f22"
+  },
+  ".claude/settings.local.json": {
+    "mtime": 1780663807.1115475,
+    "ast_hash": "be40b86737e14be4e824e4e1db8d3c95",
+    "semantic_hash": ""
+  },
+  "js/bindings.js": {
+    "mtime": 1780663594.3428018,
+    "ast_hash": "868524182a2603164c52fb281abcd940",
+    "semantic_hash": ""
+  },
+  "js/controllers/etf-controller.js": {
+    "mtime": 1780636325.6319516,
+    "ast_hash": "34192b504fb9ed4c2bbe6979007618f2",
+    "semantic_hash": "34192b504fb9ed4c2bbe6979007618f2"
+  },
+  "js/controllers/simulation-controller.js": {
+    "mtime": 1780636317.8449426,
+    "ast_hash": "c1e9936a19824c8bdc7308fbb2fd0f33",
+    "semantic_hash": "c1e9936a19824c8bdc7308fbb2fd0f33"
+  },
+  "js/data/etf-database.js": {
+    "mtime": 1780663395.2415435,
+    "ast_hash": "5563ea705582b9702d4de21b09d0927a",
+    "semantic_hash": ""
+  },
+  "js/data/region-data.js": {
+    "mtime": 1780636105.5694218,
+    "ast_hash": "d9cf9b537ab2ea10467c585d012d1499",
+    "semantic_hash": "d9cf9b537ab2ea10467c585d012d1499"
+  },
+  "js/etf/engine.js": {
+    "mtime": 1780636245.1401832,
+    "ast_hash": "4ac6e465c0088abc6cc1f8c2335d3f43",
+    "semantic_hash": "4ac6e465c0088abc6cc1f8c2335d3f43"
+  },
+  "js/etf/region-picker.js": {
+    "mtime": 1780636269.5718937,
+    "ast_hash": "f8df8b868a79f8a10ed6aaea5f57a298",
+    "semantic_hash": "f8df8b868a79f8a10ed6aaea5f57a298"
+  },
+  "js/etf/renderer.js": {
+    "mtime": 1780636303.6324553,
+    "ast_hash": "e90bf2e359e8e72938933601395cbd41",
+    "semantic_hash": "e90bf2e359e8e72938933601395cbd41"
+  },
+  "js/etf/simple-mode.js": {
+    "mtime": 1780636278.3154297,
+    "ast_hash": "b3c49f3d073d8a312a07e85b968cf476",
+    "semantic_hash": "b3c49f3d073d8a312a07e85b968cf476"
+  },
+  "js/main.js": {
+    "mtime": 1780663543.731492,
+    "ast_hash": "e909375705dff5c4a3107cf6d0d1ac47",
+    "semantic_hash": ""
+  },
+  "js/simulation/calculator.js": {
+    "mtime": 1780637829.1379864,
+    "ast_hash": "c655fda74194a729c7f92e677f8bd4e1",
+    "semantic_hash": ""
+  },
+  "js/simulation/stage-manager.js": {
+    "mtime": 1780636135.1447444,
+    "ast_hash": "88061e95dd028c8a323829492f470db1",
+    "semantic_hash": "88061e95dd028c8a323829492f470db1"
+  },
+  "js/state/etf-state.js": {
+    "mtime": 1780636029.8586762,
+    "ast_hash": "6faf2c3bd29a2c0796ddf74243d06a5a",
+    "semantic_hash": "6faf2c3bd29a2c0796ddf74243d06a5a"
+  },
+  "js/state/simulation-state.js": {
+    "mtime": 1780637786.60741,
+    "ast_hash": "a2032dd3efb3a0470d85554e3a07f0a3",
+    "semantic_hash": ""
+  },
+  "js/ui/charts.js": {
+    "mtime": 1780636215.7448602,
+    "ast_hash": "42604c0be881e21fe581ee9e5e597997",
+    "semantic_hash": "42604c0be881e21fe581ee9e5e597997"
+  },
+  "js/ui/milestones.js": {
+    "mtime": 1780636187.142349,
+    "ast_hash": "c410ffef2502762a1fab7c067bbb5440",
+    "semantic_hash": "c410ffef2502762a1fab7c067bbb5440"
+  },
+  "js/ui/simulation-view.js": {
+    "mtime": 1780637881.6325917,
+    "ast_hash": "a2e0c926fd9273bd4c309a02a2759a87",
+    "semantic_hash": ""
+  },
+  "js/ui/tabs.js": {
+    "mtime": 1780636138.8707633,
+    "ast_hash": "430d5ff1265cb9aa376329551628dac0",
+    "semantic_hash": "430d5ff1265cb9aa376329551628dac0"
+  },
+  "js/utils/formatter.js": {
+    "mtime": 1780636015.20694,
+    "ast_hash": "fe7deeeb1eb2ad2350144973be293408",
+    "semantic_hash": "fe7deeeb1eb2ad2350144973be293408"
+  },
+  "CLAUDE.md": {
+    "mtime": 1780662117.7984054,
+    "ast_hash": "c966e4082610a32851502cb453a4e972",
+    "semantic_hash": ""
+  },
+  "js/controllers/career-controller.js": {
+    "mtime": 1780663199.062916,
+    "ast_hash": "8e1330b605a16d6cb16c972e402fa9ca",
+    "semantic_hash": ""
+  },
+  "js/data/salary-data.js": {
+    "mtime": 1780663174.2422411,
+    "ast_hash": "72980aec543fc21f5cc0c687c13df1d9",
+    "semantic_hash": ""
+  },
+  "js/state/career-state.js": {
+    "mtime": 1780663179.545476,
+    "ast_hash": "06885f4b61b7520158b13af0f46d49ba",
+    "semantic_hash": ""
+  },
+  "js/ui/career-view.js": {
+    "mtime": 1780663221.9153037,
+    "ast_hash": "c631450cc279e02fbcefd49894362e05",
+    "semantic_hash": ""
+  }
+}
