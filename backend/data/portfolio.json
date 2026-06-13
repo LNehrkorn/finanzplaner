@@ -1,0 +1,14 @@
+{
+  "holdings" : [ {
+    "id" : "3l895004",
+    "name" : "Neue Position",
+    "ticker" : "",
+    "isin" : "",
+    "value" : 0.0,
+    "monthlyContribution" : 0.0,
+    "expReturn" : 7.0,
+    "divYield" : 0.0,
+    "acc" : true,
+    "payoutMonths" : [ ]
+  } ]
+}

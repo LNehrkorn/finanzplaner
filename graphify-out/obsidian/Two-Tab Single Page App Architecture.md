@@ -1,16 +1,13 @@
 ---
 source_file: "index.html"
 type: "rationale"
-community: "Region Picker UI"
+community: "Simulation Controller"
 tags:
   - graphify/rationale
-  - graphify/INFERRED
-  - community/Region_Picker_UI
+  - graphify/EXTRACTED
+  - community/Simulation_Controller
 ---
 
 # Two-Tab Single Page App Architecture
 
-## Connections
-- [[switchTab()_1]] - `rationale_for` [INFERRED]
-
-#graphify/rationale #graphify/INFERRED #community/Region_Picker_UI
+#graphify/rationale #graphify/EXTRACTED #community/Simulation_Controller

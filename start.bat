@@ -5,13 +5,13 @@ cd /d "%~dp0"
 echo ============================================
 echo  Finanzplaner - Dev-Umgebung wird gestartet
 echo ============================================
-echo  Backend (Kotlin/Ktor): http://localhost:8081
-echo  Frontend (React/Vite):  http://localhost:5173
+echo  Backend (Kotlin/Spring Boot): http://localhost:8081
+echo  Frontend (React/Vite):        http://localhost:5173
 echo ============================================
 echo.
 
 REM --- Backend in eigenem Fenster starten ---
-start "Finanzplaner Backend" cmd /k "cd /d "%~dp0backend" && gradlew run"
+start "Finanzplaner Backend" cmd /k "cd /d "%~dp0backend" && gradlew bootRun"
 
 REM --- Frontend in eigenem Fenster starten ---
 start "Finanzplaner Frontend" cmd /k "cd /d "%~dp0frontend" && npm run dev"
