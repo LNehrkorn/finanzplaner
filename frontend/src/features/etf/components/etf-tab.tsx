@@ -450,7 +450,7 @@ function DetailSidebar({ regionGroups }: { regionGroups: RegionGroup[] }) {
   const q = search.toLowerCase().trim();
 
   return (
-    <section className="panel">
+    <section className={`panel${pickerOpen ? " panel-elevated" : ""}`}>
       <div className="sec-title">Regionen</div>
       {etfUi.regions.length === 0 ? (
         <div className="empty-note">Noch keine Regionen hinzugefügt.</div>
