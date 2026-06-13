@@ -524,7 +524,7 @@
       "label": "Map",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/etf/EtfDatabase.kt",
-      "source_location": "L128",
+      "source_location": "L250",
       "id": "backend_src_main_kotlin_com_finanzplaner_etf_etfdatabase_kt_map",
       "community": 26,
       "norm_label": "map"
@@ -533,7 +533,7 @@
       "label": "String",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/etf/EtfDatabase.kt",
-      "source_location": "L128",
+      "source_location": "L250",
       "id": "backend_src_main_kotlin_com_finanzplaner_etf_etfdatabase_kt_string",
       "community": 26,
       "norm_label": "string"
@@ -542,7 +542,7 @@
       "label": ".bounds()",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/etf/EtfDatabase.kt",
-      "source_location": "L131",
+      "source_location": "L253",
       "id": "etf_etfdatabase_etfdatabase_bounds",
       "community": 26,
       "norm_label": ".bounds()"
@@ -551,7 +551,7 @@
       "label": "EtfBounds",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/etf/EtfDatabase.kt",
-      "source_location": "L131",
+      "source_location": "L253",
       "id": "backend_src_main_kotlin_com_finanzplaner_etf_etfdatabase_kt_etfbounds",
       "community": 26,
       "norm_label": "etfbounds"
@@ -695,7 +695,7 @@
       "label": ".resolve()",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/etf/EtfPlans.kt",
-      "source_location": "L66",
+      "source_location": "L120",
       "id": "etf_etfplans_etfplans_resolve",
       "community": 34,
       "norm_label": ".resolve()"
@@ -704,7 +704,7 @@
       "label": "ResolvedPlan",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/etf/EtfPlans.kt",
-      "source_location": "L66",
+      "source_location": "L120",
       "id": "backend_src_main_kotlin_com_finanzplaner_etf_etfplans_kt_resolvedplan",
       "community": 34,
       "norm_label": "resolvedplan"
@@ -902,7 +902,7 @@
       "label": "DisplayRegion",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/etf/RegionData.kt",
-      "source_location": "L60",
+      "source_location": "L67",
       "id": "etf_regiondata_displayregion",
       "community": 27,
       "norm_label": "displayregion"
@@ -1628,19 +1628,37 @@
       "norm_label": "react-dom"
     },
     {
-      "label": "recharts",
+      "label": "react-simple-maps",
       "file_type": "code",
       "source_file": "frontend/package.json",
       "source_location": "L14",
+      "id": "frontend_package_dependencies_react_simple_maps",
+      "community": 8,
+      "norm_label": "react-simple-maps"
+    },
+    {
+      "label": "recharts",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L15",
       "id": "frontend_package_dependencies_recharts",
       "community": 8,
       "norm_label": "recharts"
     },
     {
-      "label": "devDependencies",
+      "label": "world-atlas",
       "file_type": "code",
       "source_file": "frontend/package.json",
       "source_location": "L16",
+      "id": "frontend_package_dependencies_world_atlas",
+      "community": 8,
+      "norm_label": "world-atlas"
+    },
+    {
+      "label": "devDependencies",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L18",
       "id": "frontend_package_devdependencies",
       "community": 8,
       "norm_label": "devdependencies"
@@ -1649,7 +1667,7 @@
       "label": "@types/node",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L17",
+      "source_location": "L19",
       "id": "frontend_package_devdependencies_types_node",
       "community": 8,
       "norm_label": "@types/node"
@@ -1658,7 +1676,7 @@
       "label": "@types/react",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L18",
+      "source_location": "L20",
       "id": "frontend_package_devdependencies_types_react",
       "community": 8,
       "norm_label": "@types/react"
@@ -1667,16 +1685,25 @@
       "label": "@types/react-dom",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L19",
+      "source_location": "L21",
       "id": "frontend_package_devdependencies_types_react_dom",
       "community": 8,
       "norm_label": "@types/react-dom"
     },
     {
+      "label": "@types/react-simple-maps",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L22",
+      "id": "frontend_package_devdependencies_types_react_simple_maps",
+      "community": 8,
+      "norm_label": "@types/react-simple-maps"
+    },
+    {
       "label": "@vitejs/plugin-react",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L20",
+      "source_location": "L23",
       "id": "frontend_package_devdependencies_vitejs_plugin_react",
       "community": 8,
       "norm_label": "@vitejs/plugin-react"
@@ -1685,7 +1712,7 @@
       "label": "typescript",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L21",
+      "source_location": "L24",
       "id": "frontend_package_devdependencies_typescript",
       "community": 8,
       "norm_label": "typescript"
@@ -1694,7 +1721,7 @@
       "label": "vite",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L22",
+      "source_location": "L25",
       "id": "frontend_package_devdependencies_vite",
       "community": 8,
       "norm_label": "vite"
@@ -1705,7 +1732,7 @@
       "source_file": "frontend/src/app/app.tsx",
       "source_location": "L1",
       "id": "app_app",
-      "community": 5,
+      "community": 20,
       "norm_label": "app.tsx"
     },
     {
@@ -1714,7 +1741,7 @@
       "source_file": "frontend/src/app/app.tsx",
       "source_location": "L10",
       "id": "app_app_tabs",
-      "community": 5,
+      "community": 20,
       "norm_label": "tabs"
     },
     {
@@ -1732,7 +1759,7 @@
       "source_file": "frontend/src/app/app.tsx",
       "source_location": "L59",
       "id": "app_app_app",
-      "community": 5,
+      "community": 20,
       "norm_label": "app()"
     },
     {
@@ -1741,7 +1768,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L1",
       "id": "app_provider",
-      "community": 1,
+      "community": 5,
       "norm_label": "provider.tsx"
     },
     {
@@ -1759,7 +1786,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L9",
       "id": "app_provider_careerstage",
-      "community": 3,
+      "community": 5,
       "norm_label": "careerstage"
     },
     {
@@ -1768,7 +1795,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L18",
       "id": "app_provider_careerstate",
-      "community": 1,
+      "community": 5,
       "norm_label": "careerstate"
     },
     {
@@ -1786,7 +1813,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L32",
       "id": "app_provider_budgetstate",
-      "community": 1,
+      "community": 5,
       "norm_label": "budgetstate"
     },
     {
@@ -1795,7 +1822,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L38",
       "id": "app_provider_etfuistate",
-      "community": 1,
+      "community": 5,
       "norm_label": "etfuistate"
     },
     {
@@ -1804,7 +1831,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L46",
       "id": "app_provider_appstate",
-      "community": 1,
+      "community": 5,
       "norm_label": "appstate"
     },
     {
@@ -1813,7 +1840,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L67",
       "id": "app_provider_ctx",
-      "community": 1,
+      "community": 5,
       "norm_label": "ctx"
     },
     {
@@ -1831,7 +1858,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L76",
       "id": "app_provider_clampreturn",
-      "community": 1,
+      "community": 5,
       "norm_label": "clampreturn()"
     },
     {
@@ -1840,7 +1867,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L81",
       "id": "app_provider_clampdividend",
-      "community": 1,
+      "community": 5,
       "norm_label": "clampdividend()"
     },
     {
@@ -1849,7 +1876,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L86",
       "id": "app_provider_appprovider",
-      "community": 1,
+      "community": 5,
       "norm_label": "appprovider()"
     },
     {
@@ -1858,7 +1885,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L138",
       "id": "app_provider_nextid",
-      "community": 3,
+      "community": 5,
       "norm_label": "nextid()"
     },
     {
@@ -2200,7 +2227,7 @@
       "source_file": "frontend/src/features/career/api/index.ts",
       "source_location": "L1",
       "id": "frontend_src_features_career_api_index_ts_api_index",
-      "community": 1,
+      "community": 5,
       "norm_label": "index.ts"
     },
     {
@@ -2209,7 +2236,7 @@
       "source_file": "frontend/src/features/career/api/index.ts",
       "source_location": "L4",
       "id": "api_index_fetchjobs",
-      "community": 1,
+      "community": 5,
       "norm_label": "fetchjobs()"
     },
     {
@@ -2218,7 +2245,7 @@
       "source_file": "frontend/src/features/career/api/index.ts",
       "source_location": "L5",
       "id": "api_index_grosstonet",
-      "community": 1,
+      "community": 5,
       "norm_label": "grosstonet()"
     },
     {
@@ -2227,7 +2254,7 @@
       "source_file": "frontend/src/features/career/components/career-tab.tsx",
       "source_location": "L1",
       "id": "components_career_tab",
-      "community": 3,
+      "community": 5,
       "norm_label": "career-tab.tsx"
     },
     {
@@ -2492,6 +2519,42 @@
       "norm_label": "recommendetfs()"
     },
     {
+      "label": "country-breakdown.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
+      "source_location": "L1",
+      "id": "components_country_breakdown",
+      "community": 1,
+      "norm_label": "country-breakdown.tsx"
+    },
+    {
+      "label": "Row",
+      "file_type": "code",
+      "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
+      "source_location": "L5",
+      "id": "components_country_breakdown_row",
+      "community": 1,
+      "norm_label": "row"
+    },
+    {
+      "label": "CountryBreakdown()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
+      "source_location": "L11",
+      "id": "components_country_breakdown_countrybreakdown",
+      "community": 1,
+      "norm_label": "countrybreakdown()"
+    },
+    {
+      "label": "CountryColumn()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
+      "source_location": "L70",
+      "id": "components_country_breakdown_countrycolumn",
+      "community": 1,
+      "norm_label": "countrycolumn()"
+    },
+    {
       "label": "etf-tab.tsx",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
@@ -2501,28 +2564,64 @@
       "norm_label": "etf-tab.tsx"
     },
     {
+      "label": "countEinzelwerte()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
+      "source_location": "L14",
+      "id": "components_etf_tab_counteinzelwerte",
+      "community": 1,
+      "norm_label": "counteinzelwerte()"
+    },
+    {
+      "label": "intDe()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
+      "source_location": "L18",
+      "id": "components_etf_tab_intde",
+      "community": 1,
+      "norm_label": "intde()"
+    },
+    {
       "label": "EtfTab()",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
-      "source_location": "L10",
+      "source_location": "L20",
       "id": "components_etf_tab_etftab",
-      "community": 5,
+      "community": 1,
       "norm_label": "etftab()"
     },
     {
       "label": "PlanDetail()",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
-      "source_location": "L192",
+      "source_location": "L217",
       "id": "components_etf_tab_plandetail",
       "community": 1,
       "norm_label": "plandetail()"
     },
     {
+      "label": "PlanStat()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
+      "source_location": "L278",
+      "id": "components_etf_tab_planstat",
+      "community": 1,
+      "norm_label": "planstat()"
+    },
+    {
+      "label": "PortfolioPanel()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
+      "source_location": "L291",
+      "id": "components_etf_tab_portfoliopanel",
+      "community": 1,
+      "norm_label": "portfoliopanel()"
+    },
+    {
       "label": "EtfCards()",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
-      "source_location": "L247",
+      "source_location": "L318",
       "id": "components_etf_tab_etfcards",
       "community": 1,
       "norm_label": "etfcards()"
@@ -2531,7 +2630,7 @@
       "label": "RegionCompare()",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
-      "source_location": "L298",
+      "source_location": "L370",
       "id": "components_etf_tab_regioncompare",
       "community": 1,
       "norm_label": "regioncompare()"
@@ -2540,25 +2639,25 @@
       "label": "SimpleSidebar()",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
-      "source_location": "L370",
+      "source_location": "L442",
       "id": "components_etf_tab_simplesidebar",
-      "community": 1,
+      "community": 5,
       "norm_label": "simplesidebar()"
     },
     {
       "label": "DetailSidebar()",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
-      "source_location": "L409",
+      "source_location": "L481",
       "id": "components_etf_tab_detailsidebar",
-      "community": 1,
+      "community": 5,
       "norm_label": "detailsidebar()"
     },
     {
       "label": "TotalBar()",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
-      "source_location": "L531",
+      "source_location": "L603",
       "id": "components_etf_tab_totalbar",
       "community": 1,
       "norm_label": "totalbar()"
@@ -2567,10 +2666,82 @@
       "label": "DivPrefPanel()",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
-      "source_location": "L558",
+      "source_location": "L630",
       "id": "components_etf_tab_divprefpanel",
-      "community": 1,
+      "community": 5,
       "norm_label": "divprefpanel()"
+    },
+    {
+      "label": "plan-projection.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/features/etf/components/plan-projection.tsx",
+      "source_location": "L1",
+      "id": "components_plan_projection",
+      "community": 1,
+      "norm_label": "plan-projection.tsx"
+    },
+    {
+      "label": "eur()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/etf/components/plan-projection.tsx",
+      "source_location": "L7",
+      "id": "components_plan_projection_eur",
+      "community": 1,
+      "norm_label": "eur()"
+    },
+    {
+      "label": "tooltipStyle",
+      "file_type": "code",
+      "source_file": "frontend/src/features/etf/components/plan-projection.tsx",
+      "source_location": "L13",
+      "id": "components_plan_projection_tooltipstyle",
+      "community": 1,
+      "norm_label": "tooltipstyle"
+    },
+    {
+      "label": "PlanProjection()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/etf/components/plan-projection.tsx",
+      "source_location": "L25",
+      "id": "components_plan_projection_planprojection",
+      "community": 1,
+      "norm_label": "planprojection()"
+    },
+    {
+      "label": "world-map.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/features/etf/components/world-map.tsx",
+      "source_location": "L1",
+      "id": "components_world_map",
+      "community": 1,
+      "norm_label": "world-map.tsx"
+    },
+    {
+      "label": "Tip",
+      "file_type": "code",
+      "source_file": "frontend/src/features/etf/components/world-map.tsx",
+      "source_location": "L6",
+      "id": "components_world_map_tip",
+      "community": 1,
+      "norm_label": "tip"
+    },
+    {
+      "label": "norm()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/etf/components/world-map.tsx",
+      "source_location": "L9",
+      "id": "components_world_map_norm",
+      "community": 1,
+      "norm_label": "norm()"
+    },
+    {
+      "label": "PortfolioWorldMap()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/etf/components/world-map.tsx",
+      "source_location": "L15",
+      "id": "components_world_map_portfolioworldmap",
+      "community": 1,
+      "norm_label": "portfolioworldmap()"
     },
     {
       "label": "home-page.tsx",
@@ -2821,7 +2992,7 @@
       "source_file": "frontend/src/main.tsx",
       "source_location": "L1",
       "id": "src_main",
-      "community": 5,
+      "community": 20,
       "norm_label": "main.tsx"
     },
     {
@@ -2848,7 +3019,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L12",
       "id": "types_index_simulationinput",
-      "community": 1,
+      "community": 5,
       "norm_label": "simulationinput"
     },
     {
@@ -2884,7 +3055,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L77",
       "id": "types_index_etfbounds",
-      "community": 1,
+      "community": 5,
       "norm_label": "etfbounds"
     },
     {
@@ -2929,7 +3100,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L112",
       "id": "types_index_simplealloc",
-      "community": 1,
+      "community": 5,
       "norm_label": "simplealloc"
     },
     {
@@ -2938,7 +3109,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L118",
       "id": "types_index_regionweight",
-      "community": 1,
+      "community": 5,
       "norm_label": "regionweight"
     },
     {
@@ -2990,7 +3161,7 @@
       "label": "JobLevel",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L161",
+      "source_location": "L167",
       "id": "types_index_joblevel",
       "community": 1,
       "norm_label": "joblevel"
@@ -2999,16 +3170,16 @@
       "label": "Job",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L168",
+      "source_location": "L174",
       "id": "types_index_job",
-      "community": 1,
+      "community": 5,
       "norm_label": "job"
     },
     {
       "label": "Holding",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L178",
+      "source_location": "L184",
       "id": "types_index_holding",
       "community": 1,
       "norm_label": "holding"
@@ -3017,7 +3188,7 @@
       "label": "Portfolio",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L191",
+      "source_location": "L197",
       "id": "types_index_portfolio",
       "community": 1,
       "norm_label": "portfolio"
@@ -3026,7 +3197,7 @@
       "label": "PortfolioRow",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L195",
+      "source_location": "L201",
       "id": "types_index_portfoliorow",
       "community": 1,
       "norm_label": "portfoliorow"
@@ -3035,7 +3206,7 @@
       "label": "CalendarPayout",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L204",
+      "source_location": "L210",
       "id": "types_index_calendarpayout",
       "community": 1,
       "norm_label": "calendarpayout"
@@ -3044,7 +3215,7 @@
       "label": "CalendarMonth",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L210",
+      "source_location": "L216",
       "id": "types_index_calendarmonth",
       "community": 1,
       "norm_label": "calendarmonth"
@@ -3053,7 +3224,7 @@
       "label": "PortfolioSimResult",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L216",
+      "source_location": "L222",
       "id": "types_index_portfoliosimresult",
       "community": 1,
       "norm_label": "portfoliosimresult"
@@ -3212,10 +3383,19 @@
       "norm_label": "moduledetection"
     },
     {
-      "label": "noEmit",
+      "label": "resolveJsonModule",
       "file_type": "code",
       "source_file": "frontend/tsconfig.json",
       "source_location": "L12",
+      "id": "frontend_tsconfig_compileroptions_resolvejsonmodule",
+      "community": 11,
+      "norm_label": "resolvejsonmodule"
+    },
+    {
+      "label": "noEmit",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L13",
       "id": "frontend_tsconfig_compileroptions_noemit",
       "community": 11,
       "norm_label": "noemit"
@@ -3224,7 +3404,7 @@
       "label": "jsx",
       "file_type": "code",
       "source_file": "frontend/tsconfig.json",
-      "source_location": "L13",
+      "source_location": "L14",
       "id": "frontend_tsconfig_compileroptions_jsx",
       "community": 11,
       "norm_label": "jsx"
@@ -3233,7 +3413,7 @@
       "label": "strict",
       "file_type": "code",
       "source_file": "frontend/tsconfig.json",
-      "source_location": "L14",
+      "source_location": "L15",
       "id": "frontend_tsconfig_compileroptions_strict",
       "community": 11,
       "norm_label": "strict"
@@ -3242,7 +3422,7 @@
       "label": "noUnusedLocals",
       "file_type": "code",
       "source_file": "frontend/tsconfig.json",
-      "source_location": "L15",
+      "source_location": "L16",
       "id": "frontend_tsconfig_compileroptions_nounusedlocals",
       "community": 11,
       "norm_label": "nounusedlocals"
@@ -3251,7 +3431,7 @@
       "label": "noUnusedParameters",
       "file_type": "code",
       "source_file": "frontend/tsconfig.json",
-      "source_location": "L16",
+      "source_location": "L17",
       "id": "frontend_tsconfig_compileroptions_nounusedparameters",
       "community": 11,
       "norm_label": "nounusedparameters"
@@ -3260,7 +3440,7 @@
       "label": "noFallthroughCasesInSwitch",
       "file_type": "code",
       "source_file": "frontend/tsconfig.json",
-      "source_location": "L17",
+      "source_location": "L18",
       "id": "frontend_tsconfig_compileroptions_nofallthroughcasesinswitch",
       "community": 11,
       "norm_label": "nofallthroughcasesinswitch"
@@ -3269,7 +3449,7 @@
       "label": "baseUrl",
       "file_type": "code",
       "source_file": "frontend/tsconfig.json",
-      "source_location": "L18",
+      "source_location": "L19",
       "id": "frontend_tsconfig_compileroptions_baseurl",
       "community": 11,
       "norm_label": "baseurl"
@@ -3278,7 +3458,7 @@
       "label": "paths",
       "file_type": "code",
       "source_file": "frontend/tsconfig.json",
-      "source_location": "L19",
+      "source_location": "L20",
       "id": "frontend_tsconfig_compileroptions_paths",
       "community": 11,
       "norm_label": "paths"
@@ -3287,7 +3467,7 @@
       "label": "@/*",
       "file_type": "code",
       "source_file": "frontend/tsconfig.json",
-      "source_location": "L20",
+      "source_location": "L21",
       "id": "frontend_tsconfig_paths",
       "community": 11,
       "norm_label": "@/*"
@@ -3296,7 +3476,7 @@
       "label": "include",
       "file_type": "code",
       "source_file": "frontend/tsconfig.json",
-      "source_location": "L23",
+      "source_location": "L24",
       "id": "frontend_tsconfig_include",
       "community": 11,
       "norm_label": "include"
@@ -5433,9 +5613,29 @@
       "source_file": "frontend/package.json",
       "source_location": "L14",
       "weight": 1.0,
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_react_simple_maps",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L14",
+      "weight": 1.0,
       "confidence_score": 1.0,
       "source": "frontend_package_dependencies",
       "target": "frontend_package_dependencies_recharts"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_world_atlas",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -5466,6 +5666,16 @@
       "confidence_score": 1.0,
       "source": "frontend_package_devdependencies",
       "target": "frontend_package_devdependencies_types_react_dom"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_types_react_simple_maps",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -6104,9 +6314,9 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page_feature",
-      "target": "app_provider_tabid",
-      "confidence_score": 1.0
+      "target": "app_provider_tabid"
     },
     {
       "relation": "imports",
@@ -6633,6 +6843,17 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "components_country_breakdown",
+      "target": "icons_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/features/depot/components/depot-tab.tsx",
       "source_location": "L18",
       "weight": 1.0,
@@ -6669,9 +6890,9 @@
       "source_file": "frontend/src/features/home/components/illustrations.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_illustrations",
-      "target": "icons_index",
-      "confidence_score": 1.0
+      "target": "icons_index"
     },
     {
       "relation": "imports_from",
@@ -7173,9 +7394,9 @@
       "source_file": "frontend/src/features/home/components/illustrations.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_illustrations",
-      "target": "icons_index_iconshield",
-      "confidence_score": 1.0
+      "target": "icons_index_iconshield"
     },
     {
       "relation": "imports",
@@ -7272,9 +7493,9 @@
       "source_file": "frontend/src/features/home/components/illustrations.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_illustrations",
-      "target": "icons_index_iconcoins",
-      "confidence_score": 1.0
+      "target": "icons_index_iconcoins"
     },
     {
       "relation": "imports",
@@ -7338,9 +7559,9 @@
       "source_file": "frontend/src/features/home/components/illustrations.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_illustrations",
-      "target": "icons_index_iconarrowright",
-      "confidence_score": 1.0
+      "target": "icons_index_iconarrowright"
     },
     {
       "relation": "imports",
@@ -7404,9 +7625,9 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
-      "target": "icons_index_iconcheck",
-      "confidence_score": 1.0
+      "target": "icons_index_iconcheck"
     },
     {
       "relation": "imports",
@@ -7418,6 +7639,17 @@
       "confidence_score": 1.0,
       "source": "components_etf_tab",
       "target": "icons_index_iconbarchart"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "components_country_breakdown",
+      "target": "icons_index_flagbadge",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports",
@@ -8503,6 +8735,90 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "components_country_breakdown",
+      "target": "components_country_breakdown_countrybreakdown",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "components_country_breakdown",
+      "target": "components_country_breakdown_countrycolumn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "components_country_breakdown",
+      "target": "components_country_breakdown_row",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "components_country_breakdown",
+      "target": "types_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "components_country_breakdown",
+      "target": "types_index_displayregion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "components_etf_tab",
+      "target": "components_country_breakdown",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "components_etf_tab",
+      "target": "components_country_breakdown_countrybreakdown",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "components_etf_tab",
+      "target": "components_etf_tab_counteinzelwerte",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L409",
       "weight": 1.0,
@@ -8544,11 +8860,41 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "components_etf_tab",
+      "target": "components_etf_tab_intde",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L192",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "components_etf_tab",
       "target": "components_etf_tab_plandetail"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
+      "source_location": "L278",
+      "weight": 1.0,
+      "source": "components_etf_tab",
+      "target": "components_etf_tab_planstat",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
+      "source_location": "L291",
+      "weight": 1.0,
+      "source": "components_etf_tab",
+      "target": "components_etf_tab_portfoliopanel",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -8579,6 +8925,50 @@
       "confidence_score": 1.0,
       "source": "components_etf_tab",
       "target": "components_etf_tab_totalbar"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "components_etf_tab",
+      "target": "components_plan_projection",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "components_etf_tab",
+      "target": "components_plan_projection_planprojection",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "components_etf_tab",
+      "target": "components_world_map",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "components_etf_tab",
+      "target": "components_world_map_portfolioworldmap",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -8669,14 +9059,151 @@
       "target": "utils_format_month_names"
     },
     {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
+      "source_location": "L170",
+      "weight": 1.0,
+      "source": "components_etf_tab_etftab",
+      "target": "components_etf_tab_counteinzelwerte",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
+      "source_location": "L229",
+      "weight": 1.0,
+      "source": "components_etf_tab_plandetail",
+      "target": "components_etf_tab_counteinzelwerte",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
+      "source_location": "L258",
+      "weight": 1.0,
+      "source": "components_etf_tab_plandetail",
+      "target": "components_etf_tab_intde",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
+      "source_location": "L307",
+      "weight": 1.0,
+      "source": "components_etf_tab_portfoliopanel",
+      "target": "components_etf_tab_intde",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/plan-projection.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "components_plan_projection",
+      "target": "components_plan_projection_eur",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/plan-projection.tsx",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "components_plan_projection",
+      "target": "components_plan_projection_planprojection",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/plan-projection.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "components_plan_projection",
+      "target": "components_plan_projection_tooltipstyle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/plan-projection.tsx",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "components_plan_projection_planprojection",
+      "target": "components_plan_projection_eur",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/world-map.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "components_world_map",
+      "target": "components_world_map_norm",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/world-map.tsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "components_world_map",
+      "target": "components_world_map_portfolioworldmap",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/world-map.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "components_world_map",
+      "target": "components_world_map_tip",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/world-map.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "components_world_map",
+      "target": "types_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/world-map.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "components_world_map",
+      "target": "types_index_displayregion",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
-      "target": "components_home_page_feature",
-      "confidence_score": 1.0
+      "target": "components_home_page_feature"
     },
     {
       "relation": "contains",
@@ -8684,9 +9211,9 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L274",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
-      "target": "components_home_page_featuredetail",
-      "confidence_score": 1.0
+      "target": "components_home_page_featuredetail"
     },
     {
       "relation": "contains",
@@ -8715,9 +9242,9 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
-      "target": "components_illustrations",
-      "confidence_score": 1.0
+      "target": "components_illustrations"
     },
     {
       "relation": "imports",
@@ -8726,9 +9253,9 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
-      "target": "components_illustrations_artcareer",
-      "confidence_score": 1.0
+      "target": "components_illustrations_artcareer"
     },
     {
       "relation": "imports",
@@ -8737,9 +9264,9 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
-      "target": "components_illustrations_artcashflow",
-      "confidence_score": 1.0
+      "target": "components_illustrations_artcashflow"
     },
     {
       "relation": "imports",
@@ -8748,9 +9275,9 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
-      "target": "components_illustrations_artdepot",
-      "confidence_score": 1.0
+      "target": "components_illustrations_artdepot"
     },
     {
       "relation": "imports",
@@ -8759,9 +9286,9 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
-      "target": "components_illustrations_artetf",
-      "confidence_score": 1.0
+      "target": "components_illustrations_artetf"
     },
     {
       "relation": "imports",
@@ -8770,9 +9297,9 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
-      "target": "components_illustrations_artsimulation",
-      "confidence_score": 1.0
+      "target": "components_illustrations_artsimulation"
     },
     {
       "relation": "imports",
@@ -8781,9 +9308,9 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
-      "target": "components_illustrations_herovisual",
-      "confidence_score": 1.0
+      "target": "components_illustrations_herovisual"
     },
     {
       "relation": "contains",
@@ -8791,9 +9318,9 @@
       "source_file": "frontend/src/features/home/components/illustrations.tsx",
       "source_location": "L170",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_illustrations",
-      "target": "components_illustrations_artcareer",
-      "confidence_score": 1.0
+      "target": "components_illustrations_artcareer"
     },
     {
       "relation": "contains",
@@ -8801,9 +9328,9 @@
       "source_file": "frontend/src/features/home/components/illustrations.tsx",
       "source_location": "L207",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_illustrations",
-      "target": "components_illustrations_artcashflow",
-      "confidence_score": 1.0
+      "target": "components_illustrations_artcashflow"
     },
     {
       "relation": "contains",
@@ -8811,9 +9338,9 @@
       "source_file": "frontend/src/features/home/components/illustrations.tsx",
       "source_location": "L269",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_illustrations",
-      "target": "components_illustrations_artdepot",
-      "confidence_score": 1.0
+      "target": "components_illustrations_artdepot"
     },
     {
       "relation": "contains",
@@ -8821,9 +9348,9 @@
       "source_file": "frontend/src/features/home/components/illustrations.tsx",
       "source_location": "L240",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_illustrations",
-      "target": "components_illustrations_artetf",
-      "confidence_score": 1.0
+      "target": "components_illustrations_artetf"
     },
     {
       "relation": "contains",
@@ -8831,9 +9358,9 @@
       "source_file": "frontend/src/features/home/components/illustrations.tsx",
       "source_location": "L130",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_illustrations",
-      "target": "components_illustrations_artsimulation",
-      "confidence_score": 1.0
+      "target": "components_illustrations_artsimulation"
     },
     {
       "relation": "contains",
@@ -8841,9 +9368,9 @@
       "source_file": "frontend/src/features/home/components/illustrations.tsx",
       "source_location": "L80",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_illustrations",
-      "target": "components_illustrations_herosparkline",
-      "confidence_score": 1.0
+      "target": "components_illustrations_herosparkline"
     },
     {
       "relation": "contains",
@@ -8851,9 +9378,9 @@
       "source_file": "frontend/src/features/home/components/illustrations.tsx",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_illustrations",
-      "target": "components_illustrations_herovisual",
-      "confidence_score": 1.0
+      "target": "components_illustrations_herovisual"
     },
     {
       "relation": "contains",
@@ -9672,6 +10199,16 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/tsconfig.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_resolvejsonmodule",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.json",
       "source_location": "L7",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -9887,5 +10424,5 @@
       "source_file": "js/etf/region-picker.js"
     }
   ],
-  "built_at_commit": "ea5505188b0d8d14c29999166ad9ab0389d25c31"
+  "built_at_commit": "0c436531fb66c427529b9bb8829ee7ef5f3743c7"
 }

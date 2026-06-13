@@ -1,4 +1,5 @@
 import { fmtFull } from "@/utils/format";
+import { AnimatedNumber } from "@/components/animated-number";
 import { IconTransfer } from "@/components/icons";
 import { nextId, useApp, type BudgetItem } from "@/app/provider";
 
@@ -100,24 +101,23 @@ export function CashflowTab() {
           <div className="summary-bar" style={{ marginTop: 0, marginBottom: 18 }}>
             <div className="si">
               <div className="k">Einnahmen</div>
-              <div className="v" style={{ color: "var(--green)" }}>{fmtFull(totalInc)}/Mo.</div>
+              <div className="v" style={{ color: "var(--green)" }}><AnimatedNumber text={`${fmtFull(totalInc)}/Mo.`} /></div>
             </div>
             <span className="sep">−</span>
             <div className="si">
               <div className="k">Ausgaben</div>
-              <div className="v">{fmtFull(totalExp)}/Mo.</div>
+              <div className="v"><AnimatedNumber text={`${fmtFull(totalExp)}/Mo.`} /></div>
             </div>
             <span className="sep">=</span>
             <div className="si">
               <div className="k">{pos ? "Sparrate" : "Defizit"}</div>
               <div className="v" style={{ color: pos ? "var(--green)" : "var(--red)" }}>
-                {pos ? "" : "−"}
-                {fmtFull(Math.abs(savings))}/Mo.
+                <AnimatedNumber text={`${pos ? "" : "−"}${fmtFull(Math.abs(savings))}/Mo.`} />
               </div>
             </div>
             <div className="si" style={{ marginLeft: "auto" }}>
               <div className="k">Sparquote</div>
-              <div className="v" style={{ color: pos ? "var(--gold)" : "var(--red)" }}>{fmtPct(pos ? pct : -pct)}</div>
+              <div className="v" style={{ color: pos ? "var(--gold)" : "var(--red)" }}><AnimatedNumber text={fmtPct(pos ? pct : -pct)} /></div>
             </div>
           </div>
 

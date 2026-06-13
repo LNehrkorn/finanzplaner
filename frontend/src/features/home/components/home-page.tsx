@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useApp, type TabId } from "@/app/provider";
 import {
   IconArrowRight,
@@ -11,6 +11,7 @@ import {
   IconShield,
   IconWallet,
 } from "@/components/icons";
+import { SCENES } from "@/components/tab-backdrop";
 import {
   ArtCareer,
   ArtCashflow,
@@ -19,6 +20,7 @@ import {
   ArtSimulation,
   HeroVisual,
 } from "./illustrations";
+import { MarketScene } from "./market-scene";
 
 interface Feature {
   tab: TabId;
@@ -136,16 +138,58 @@ const FEATURES: Feature[] = [
   },
 ];
 
+// Hintergrund-Szene je Abschnitt (Index 0 = Hero, 1–5 = Features, 6 = Abschluss).
+const SECTION_SCENES: (() => JSX.Element)[] = [
+  MarketScene,
+  SCENES.sim!,
+  SCENES.career!,
+  SCENES.cashflow!,
+  SCENES.etf!,
+  SCENES.depot!,
+  MarketScene,
+];
+
+const STEPS_IDX = SECTION_SCENES.length - 1;
+
+/**
+ * Verfolgt per IntersectionObserver, welcher Abschnitt gerade im Viewport-Zentrum
+ * liegt. Bewusst kein Scroll-Listener (kein Layout-Thrashing) — der schmale
+ * Mittenkorridor (rootMargin) sorgt dafür, dass stets genau ein Abschnitt aktiv ist.
+ */
+function useActiveSection(count: number) {
+  const [active, setActive] = useState(0);
+  const els = useRef<(HTMLElement | null)[]>([]);
+
+  useEffect(() => {
+    const obs = new IntersectionObserver(
+      (entries) => {
+        const hit = entries.find((e) => e.isIntersecting);
+        if (hit) setActive(Number((hit.target as HTMLElement).dataset.idx));
+      },
+      { rootMargin: "-45% 0px -45% 0px", threshold: 0 },
+    );
+    els.current.forEach((el) => el && obs.observe(el));
+    return () => obs.disconnect();
+  }, [count]);
+
+  const register = (i: number) => (el: HTMLElement | null) => {
+    els.current[i] = el;
+  };
+  return { active, register };
+}
+
 export function HomePage() {
   const { setTab } = useApp();
-  const [detailTab, setDetailTab] = useState<TabId | null>(null);
+  const { active, register } = useActiveSection(SECTION_SCENES.length);
 
-  const detail = FEATURES.find((f) => f.tab === detailTab);
-  if (detail) return <FeatureDetail feature={detail} onBack={() => setDetailTab(null)} onOpen={() => setTab(detail.tab)} />;
+  const scrollToFeatures = () =>
+    document.getElementById("feat-0")?.scrollIntoView({ behavior: "smooth", block: "start" });
 
   return (
-    <div className="home">
-      <section className="hero">
+    <div className="home home-scroll">
+      <HomeBackdrop active={active} />
+
+      <section className="hero" data-idx={0} ref={register(0)}>
         <div className="hero-blob b1" />
         <div className="hero-blob b2" />
         <div className="hero-blob b3" />
@@ -173,7 +217,7 @@ export function HomePage() {
                 Simulation starten
                 <IconArrowRight size={15} />
               </button>
-              <button className="btn" onClick={() => setDetailTab("etf")}>
+              <button className="btn" onClick={scrollToFeatures}>
                 Module entdecken
               </button>
             </div>
@@ -198,132 +242,112 @@ export function HomePage() {
             <HeroVisual />
           </div>
         </div>
+
+        <button className="scroll-cue" onClick={scrollToFeatures} aria-label="Zu den Modulen scrollen">
+          <span>Module</span>
+          <span className="sc-arrow" style={{ display: "inline-flex", transform: "rotate(90deg)" }}>
+            <IconArrowRight size={14} />
+          </span>
+        </button>
       </section>
 
-      <div className="home-section-head">
-        <h2 className="home-sec-title">Alles für deinen Finanzplan</h2>
-        <p className="home-sec-sub">
-          Fünf Module, die ineinandergreifen — von der ersten Sparrate bis zum Depot. Tippe auf eine Kachel für
-          Details oder öffne das Tool direkt.
-        </p>
-      </div>
-
-      <div className="feature-grid">
-        {FEATURES.map((f) => (
-          <article
+      {FEATURES.map((f, i) => {
+        const idx = i + 1;
+        return (
+          <section
             key={f.tab}
-            className="feature-card"
-            role="button"
-            tabIndex={0}
-            onClick={() => setDetailTab(f.tab)}
-            onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), setDetailTab(f.tab))}
+            id={`feat-${i}`}
+            data-idx={idx}
+            ref={register(idx)}
+            className={`feat-section ${i % 2 === 1 ? "flip" : ""} ${active === idx ? "is-active" : ""}`}
           >
-            <div className="fc-top">
-              <div className="fc-icon">{f.icon}</div>
-              <span className="fc-tag">{f.tag}</span>
+            <div className="feat-copy">
+              <div className="detail-kicker">
+                {f.icon}
+                {f.kicker}
+              </div>
+              <h2>{f.title}</h2>
+              <p className="lead">{f.lead}</p>
+
+              <div className="detail-stats">
+                {f.stats.map((s) => (
+                  <div className="ds" key={s.k}>
+                    <div className="dv">{s.v}</div>
+                    <div className="dk">{s.k}</div>
+                  </div>
+                ))}
+              </div>
+
+              <ul className="detail-points">
+                {f.points.map((p) => (
+                  <li key={p.title}>
+                    <span className="dp-icon">
+                      <IconCheck size={13} />
+                    </span>
+                    <div>
+                      <b>{p.title}</b>
+                      <span>{p.desc}</span>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+
+              <div className="detail-actions">
+                <button className="btn primary" onClick={() => setTab(f.tab)}>
+                  Tool starten
+                  <IconArrowRight size={15} />
+                </button>
+              </div>
             </div>
-            <h3>{f.title}</h3>
-            <p>{f.short}</p>
-            <div className="fc-foot">
-              <button
-                className="fc-open"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  setTab(f.tab);
-                }}
-              >
-                Direkt öffnen
-                <IconArrowRight size={13} />
-              </button>
-              <span className="fc-more">
-                Mehr erfahren
-                <IconArrowRight size={12} />
-              </span>
+
+            <div className="feat-art">
+              <div className="feat-art-stick">
+                <span className="feat-art-tag">{f.tag}</span>
+                <div className="feat-art-card">{f.art}</div>
+              </div>
             </div>
-          </article>
-        ))}
-      </div>
+          </section>
+        );
+      })}
 
-      <div className="home-section-head">
-        <h2 className="home-sec-title">So funktioniert&apos;s</h2>
-        <p className="home-sec-sub">In drei Schritten vom heutigen Budget zum belastbaren Vermögensplan.</p>
-      </div>
+      <section className="home-steps-section" data-idx={STEPS_IDX} ref={register(STEPS_IDX)}>
+        <div className="home-section-head">
+          <h2 className="home-sec-title">So funktioniert&apos;s</h2>
+          <p className="home-sec-sub">In drei Schritten vom heutigen Budget zum belastbaren Vermögensplan.</p>
+        </div>
 
-      <div className="home-steps">
-        {[
-          { n: "1", h: "Lage erfassen", p: "Einkommen, Sparrate und Ausgaben eingeben — Cashflow und Karriere liefern die Basis." },
-          { n: "2", h: "Strategie wählen", p: "Aus ETF-Plänen wählen oder Regionen selbst gewichten und das Risiko festlegen." },
-          { n: "3", h: "Zukunft simulieren", p: "Vermögensentwicklung, Meilensteine und Dividenden über Jahrzehnte sehen." },
-        ].map((s) => (
-          <div className="step-card" key={s.n}>
-            <div className="step-num">{s.n}</div>
-            <h4>{s.h}</h4>
-            <p>{s.p}</p>
-          </div>
-        ))}
-      </div>
+        <div className="home-steps">
+          {[
+            { n: "1", h: "Lage erfassen", p: "Einkommen, Sparrate und Ausgaben eingeben — Cashflow und Karriere liefern die Basis." },
+            { n: "2", h: "Strategie wählen", p: "Aus ETF-Plänen wählen oder Regionen selbst gewichten und das Risiko festlegen." },
+            { n: "3", h: "Zukunft simulieren", p: "Vermögensentwicklung, Meilensteine und Dividenden über Jahrzehnte sehen." },
+          ].map((s) => (
+            <div className="step-card" key={s.n}>
+              <div className="step-num">{s.n}</div>
+              <h4>{s.h}</h4>
+              <p>{s.p}</p>
+            </div>
+          ))}
+        </div>
 
-      <p className="home-foot">
-        Finext arbeitet mit vereinfachten Modellrechnungen und historischen Annahmen. Die Ergebnisse sind
-        Schätzungen und keine Anlageberatung.
-      </p>
+        <p className="home-foot">
+          Finext arbeitet mit vereinfachten Modellrechnungen und historischen Annahmen. Die Ergebnisse sind
+          Schätzungen und keine Anlageberatung.
+        </p>
+      </section>
     </div>
   );
 }
 
-function FeatureDetail({ feature, onBack, onOpen }: { feature: Feature; onBack: () => void; onOpen: () => void }) {
+/** Fixierter Vollflächen-Hintergrund: alle Szenen gestapelt, per Opazität überblendet. */
+function HomeBackdrop({ active }: { active: number }) {
   return (
-    <div className="home">
-      <button className="detail-back" onClick={onBack}>
-        <IconArrowRight size={14} />
-        Zurück zur Übersicht
-      </button>
-
-      <div className="home-detail">
-        <div className="detail-copy">
-          <div className="detail-kicker">
-            {feature.icon}
-            {feature.kicker}
-          </div>
-          <h2>{feature.title}</h2>
-          <p className="lead">{feature.lead}</p>
-
-          <div className="detail-stats">
-            {feature.stats.map((s) => (
-              <div className="ds" key={s.k}>
-                <div className="dv">{s.v}</div>
-                <div className="dk">{s.k}</div>
-              </div>
-            ))}
-          </div>
-
-          <ul className="detail-points">
-            {feature.points.map((p) => (
-              <li key={p.title}>
-                <span className="dp-icon">
-                  <IconCheck size={13} />
-                </span>
-                <div>
-                  <b>{p.title}</b>
-                  <span>{p.desc}</span>
-                </div>
-              </li>
-            ))}
-          </ul>
-
-          <div className="detail-actions">
-            <button className="btn primary" onClick={onOpen}>
-              Tool starten
-              <IconArrowRight size={15} />
-            </button>
-            <button className="btn" onClick={onBack}>
-              Andere Module
-            </button>
-          </div>
+    <div className="home-backdrop" aria-hidden="true">
+      {SECTION_SCENES.map((Scene, i) => (
+        <div key={i} className={`hb-layer ${active === i ? "is-active" : ""}`}>
+          <Scene />
         </div>
-
-        <div className="detail-art">{feature.art}</div>
-      </div>
+      ))}
     </div>
   );
 }

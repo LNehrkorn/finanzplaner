@@ -1,4 +1,5 @@
 import { AppProvider, useApp, type TabId } from "./provider";
+import { TabBackdrop } from "@/components/tab-backdrop";
 import { IconBriefcase, IconChart, IconFlow, IconGlobe, IconHome, IconLogo, IconWallet } from "@/components/icons";
 import { HomePage } from "@/features/home/components/home-page";
 import { SimulationTab } from "@/features/simulation/components/simulation-tab";
@@ -45,12 +46,15 @@ function Shell() {
       </nav>
 
       <main className="content">
-        {tab === "home" && <HomePage />}
-        {tab === "sim" && <SimulationTab />}
-        {tab === "career" && <CareerTab />}
-        {tab === "cashflow" && <CashflowTab />}
-        {tab === "etf" && <EtfTab />}
-        {tab === "depot" && <DepotTab />}
+        <TabBackdrop tab={tab} />
+        <div className="content-inner" key={tab}>
+          {tab === "home" && <HomePage />}
+          {tab === "sim" && <SimulationTab />}
+          {tab === "career" && <CareerTab />}
+          {tab === "cashflow" && <CashflowTab />}
+          {tab === "etf" && <EtfTab />}
+          {tab === "depot" && <DepotTab />}
+        </div>
       </main>
     </div>
   );

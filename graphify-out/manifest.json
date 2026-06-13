@@ -20,7 +20,7 @@
     "semantic_hash": ""
   },
   "backend/data/portfolio.json": {
-    "mtime": 1781294357.329374,
+    "mtime": 1781339739.183156,
     "ast_hash": "0f00a0849f51c1ceade7038cba61ab67",
     "semantic_hash": ""
   },
@@ -55,8 +55,8 @@
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/etf/EtfDatabase.kt": {
-    "mtime": 1781273811.6302288,
-    "ast_hash": "4fe45639d6842228e47e95f9684d2a20",
+    "mtime": 1781354978.9092844,
+    "ast_hash": "add9b43d4eb616516a4b353f0e0bd700",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/etf/EtfModels.kt": {
@@ -65,8 +65,8 @@
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/etf/EtfPlans.kt": {
-    "mtime": 1781273861.3748806,
-    "ast_hash": "7ba93908551557a6ffc14160a819f926",
+    "mtime": 1781354466.3842976,
+    "ast_hash": "d9d4734c1a7ef717b15c6f7b1d45a4d4",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/etf/RecommendationEngine.kt": {
@@ -75,8 +75,8 @@
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/etf/RegionData.kt": {
-    "mtime": 1781273837.858623,
-    "ast_hash": "ca26bfad14f55a0c9ca78e7f5d7dfc6f",
+    "mtime": 1781354090.3280654,
+    "ast_hash": "972f8f2b1c148f6ee2920cf543a4bb25",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/portfolio/PortfolioController.kt": {
@@ -125,8 +125,8 @@
     "semantic_hash": ""
   },
   "frontend/package.json": {
-    "mtime": 1781292299.2033675,
-    "ast_hash": "970499cd273868fe8fd009af3030ee45",
+    "mtime": 1781354054.1919732,
+    "ast_hash": "304c639485de05a8671342fcadfd383b",
     "semantic_hash": ""
   },
   "frontend/src/main.tsx": {
@@ -135,12 +135,12 @@
     "semantic_hash": ""
   },
   "frontend/tsconfig.json": {
-    "mtime": 1781292263.671216,
-    "ast_hash": "5e5908a32c706cb2b6dcc0e3971cf299",
+    "mtime": 1781354656.4133222,
+    "ast_hash": "afafaf67ba73d74827cbf8b27bc5bf70",
     "semantic_hash": ""
   },
   "frontend/vite.config.ts": {
-    "mtime": 1781292263.968218,
+    "mtime": 1781340849.4093843,
     "ast_hash": "16974e5e0c4c5f97a9e03b9c29145e53",
     "semantic_hash": ""
   },
@@ -210,8 +210,8 @@
     "semantic_hash": ""
   },
   "frontend/src/features/etf/components/etf-tab.tsx": {
-    "mtime": 1781292439.5777254,
-    "ast_hash": "53e719d3f1604e241d95e54ae6ae0fc5",
+    "mtime": 1781354782.9250348,
+    "ast_hash": "115717747d34fc791ff9f307bd007671",
     "semantic_hash": ""
   },
   "frontend/src/features/simulation/api/index.ts": {
@@ -230,8 +230,8 @@
     "semantic_hash": ""
   },
   "frontend/src/types/index.ts": {
-    "mtime": 1781274178.1193547,
-    "ast_hash": "eb33edfaf3d0daf9b936a19d7407156a",
+    "mtime": 1781354516.614511,
+    "ast_hash": "c0d707f7b3bb34bba43cd906685d3f73",
     "semantic_hash": ""
   },
   "frontend/src/utils/format.ts": {
@@ -247,6 +247,21 @@
   "frontend/src/features/home/components/illustrations.tsx": {
     "mtime": 1781338523.51309,
     "ast_hash": "d3f818845506c4368c883307a359b6b2",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/etf/components/country-breakdown.tsx": {
+    "mtime": 1781354689.5519893,
+    "ast_hash": "12d6b21c06ec9c4141896dc396d4cb63",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/etf/components/plan-projection.tsx": {
+    "mtime": 1781354646.394446,
+    "ast_hash": "406ffc94b6f0cb19967066df439788f5",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/etf/components/world-map.tsx": {
+    "mtime": 1781354866.3926153,
+    "ast_hash": "b2bc6271d953dbe134043ea26d9ca6af",
     "semantic_hash": ""
   }
 }

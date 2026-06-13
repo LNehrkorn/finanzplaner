@@ -154,6 +154,12 @@ export interface DisplayRegion {
   code: string;
   label: string;
   color: string;
+  /** ISO-3166-1 numerisch (String) — matcht die TopoJSON-id; null bei Aggregaten. */
+  iso?: string | null;
+  /** "dev" (Industrieland) | "em" (Schwellenland). */
+  group?: "dev" | "em" | null;
+  /** Geografische Großregion für die kontinentale Aufschlüsselung. */
+  geo?: string | null;
 }
 
 // ── Karriere ─────────────────────────────────────────────────────────────────
