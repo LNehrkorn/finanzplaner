@@ -1,0 +1,292 @@
+{
+  ".claude/launch.json": {
+    "mtime": 1781338611.6652877,
+    "ast_hash": "7c9708e6532d7b71a7c2a3e3b3b7f4a6",
+    "semantic_hash": ""
+  },
+  ".claude/settings.local.json": {
+    "mtime": 1781338875.9817429,
+    "ast_hash": "431f8f5319685e813dccae023a06bece",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1780662117.7984054,
+    "ast_hash": "c966e4082610a32851502cb453a4e972",
+    "semantic_hash": ""
+  },
+  "backend/build.gradle.kts": {
+    "mtime": 1781273641.809512,
+    "ast_hash": "c47f6ce002e38f0196d990adac2faebf",
+    "semantic_hash": ""
+  },
+  "backend/data/portfolio.json": {
+    "mtime": 1781428077.915794,
+    "ast_hash": "0f00a0849f51c1ceade7038cba61ab67",
+    "semantic_hash": ""
+  },
+  "backend/gradlew": {
+    "mtime": 1781272251.362072,
+    "ast_hash": "a9c88f55314c7a98c21fc81f0c5b5b00",
+    "semantic_hash": ""
+  },
+  "backend/settings.gradle.kts": {
+    "mtime": 1781272116.8899276,
+    "ast_hash": "1920e5a64c10e89ad1fdc544e7c6ed78",
+    "semantic_hash": ""
+  },
+  "backend/src/main/kotlin/com/finanzplaner/FinanzplanerApplication.kt": {
+    "mtime": 1781273659.7401621,
+    "ast_hash": "ee8460259f7e904059eeee72f520b350",
+    "semantic_hash": ""
+  },
+  "backend/src/main/kotlin/com/finanzplaner/career/CareerController.kt": {
+    "mtime": 1781273914.7562954,
+    "ast_hash": "7f492d74cdf64c822887397db7c556ec",
+    "semantic_hash": ""
+  },
+  "backend/src/main/kotlin/com/finanzplaner/career/CareerData.kt": {
+    "mtime": 1781274510.763136,
+    "ast_hash": "f9fbc8e50097409b1b7f27da7f90047e",
+    "semantic_hash": ""
+  },
+  "backend/src/main/kotlin/com/finanzplaner/etf/EtfController.kt": {
+    "mtime": 1781273898.1030273,
+    "ast_hash": "75f1b1ad109cfef86ac38322b7a45946",
+    "semantic_hash": ""
+  },
+  "backend/src/main/kotlin/com/finanzplaner/etf/EtfDatabase.kt": {
+    "mtime": 1781354978.9092844,
+    "ast_hash": "add9b43d4eb616516a4b353f0e0bd700",
+    "semantic_hash": ""
+  },
+  "backend/src/main/kotlin/com/finanzplaner/etf/EtfModels.kt": {
+    "mtime": 1781273747.0249975,
+    "ast_hash": "215e4df1cf3851d723ddb725fa6b47d5",
+    "semantic_hash": ""
+  },
+  "backend/src/main/kotlin/com/finanzplaner/etf/EtfPlans.kt": {
+    "mtime": 1781354466.3842976,
+    "ast_hash": "d9d4734c1a7ef717b15c6f7b1d45a4d4",
+    "semantic_hash": ""
+  },
+  "backend/src/main/kotlin/com/finanzplaner/etf/RecommendationEngine.kt": {
+    "mtime": 1781273885.5962138,
+    "ast_hash": "1ba986275f9cbdc25b402dc5d97c835c",
+    "semantic_hash": ""
+  },
+  "backend/src/main/kotlin/com/finanzplaner/etf/RegionData.kt": {
+    "mtime": 1781354090.3280654,
+    "ast_hash": "972f8f2b1c148f6ee2920cf543a4bb25",
+    "semantic_hash": ""
+  },
+  "backend/src/main/kotlin/com/finanzplaner/portfolio/PortfolioController.kt": {
+    "mtime": 1781273959.1247892,
+    "ast_hash": "38aaf1a5ca6dc122722c4f00d68fc998",
+    "semantic_hash": ""
+  },
+  "backend/src/main/kotlin/com/finanzplaner/portfolio/PortfolioModels.kt": {
+    "mtime": 1781273934.192156,
+    "ast_hash": "2efef2fa65f14460ef84718f0f58a8a1",
+    "semantic_hash": ""
+  },
+  "backend/src/main/kotlin/com/finanzplaner/portfolio/PortfolioService.kt": {
+    "mtime": 1781273956.0661538,
+    "ast_hash": "b286855bc490474873b684dd56a43477",
+    "semantic_hash": ""
+  },
+  "backend/src/main/kotlin/com/finanzplaner/simulation/SimulationCalculator.kt": {
+    "mtime": 1781422831.4384012,
+    "ast_hash": "13357338cdd79037e7055793a109a6f1",
+    "semantic_hash": ""
+  },
+  "backend/src/main/kotlin/com/finanzplaner/simulation/SimulationController.kt": {
+    "mtime": 1781273707.211095,
+    "ast_hash": "fba29e9dbf5c79f97c61f59a3db6d800",
+    "semantic_hash": ""
+  },
+  "backend/src/main/kotlin/com/finanzplaner/simulation/SimulationModels.kt": {
+    "mtime": 1781422797.9856648,
+    "ast_hash": "6b66c3c25b5e1366d2acab64d4a40e4a",
+    "semantic_hash": ""
+  },
+  "backend/src/test/kotlin/com/finanzplaner/etf/EtfTest.kt": {
+    "mtime": 1781273984.5886536,
+    "ast_hash": "5afb4a500772833e80d8dad2e7234476",
+    "semantic_hash": ""
+  },
+  "backend/src/test/kotlin/com/finanzplaner/portfolio/PortfolioServiceTest.kt": {
+    "mtime": 1781273992.9185207,
+    "ast_hash": "9473a7028dfd28168343cdeab7bf0f49",
+    "semantic_hash": ""
+  },
+  "backend/src/test/kotlin/com/finanzplaner/simulation/SimulationCalculatorTest.kt": {
+    "mtime": 1781422893.0317304,
+    "ast_hash": "9ecc08b62706b1e00785f5cc10fec605",
+    "semantic_hash": ""
+  },
+  "frontend/package.json": {
+    "mtime": 1781354054.1919732,
+    "ast_hash": "304c639485de05a8671342fcadfd383b",
+    "semantic_hash": ""
+  },
+  "frontend/src/main.tsx": {
+    "mtime": 1781292453.098319,
+    "ast_hash": "e120e0874961f929deb14008838092ca",
+    "semantic_hash": ""
+  },
+  "frontend/tsconfig.json": {
+    "mtime": 1781354656.4133222,
+    "ast_hash": "afafaf67ba73d74827cbf8b27bc5bf70",
+    "semantic_hash": ""
+  },
+  "frontend/vite.config.ts": {
+    "mtime": 1781340849.4093843,
+    "ast_hash": "16974e5e0c4c5f97a9e03b9c29145e53",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1781292702.6286132,
+    "ast_hash": "d6ffe242231126b4c9541761458d8493",
+    "semantic_hash": ""
+  },
+  "frontend/index.html": {
+    "mtime": 1781297576.0863383,
+    "ast_hash": "e103e24b9bfba9c4b02100bfbe1eebe0",
+    "semantic_hash": ""
+  },
+  "frontend/src/app/app.tsx": {
+    "mtime": 1781392113.6553059,
+    "ast_hash": "06886b836d5d187ba2c20807336e3f4d",
+    "semantic_hash": ""
+  },
+  "frontend/src/app/provider.tsx": {
+    "mtime": 1781392070.076064,
+    "ast_hash": "355d2a524e71d1109525b26ad16a1ac6",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/form-fields.tsx": {
+    "mtime": 1781292340.7501326,
+    "ast_hash": "349f0b34fe858f235d5775b9134ffb30",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/icons/index.tsx": {
+    "mtime": 1781392086.9466245,
+    "ast_hash": "48c6fa103cd2f5fb3cb3103c99273405",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/ui-elements.tsx": {
+    "mtime": 1781359890.8361406,
+    "ast_hash": "3523b795106a76797b17abbeeb2ef97e",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/career/api/index.ts": {
+    "mtime": 1781292360.4822755,
+    "ast_hash": "9a20d8383719a69b3cab94273168ff6c",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/career/components/career-tab.tsx": {
+    "mtime": 1781292434.243092,
+    "ast_hash": "95c9d24136ed368f6db8ef42e0a710c4",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/cashflow/components/cashflow-tab.tsx": {
+    "mtime": 1781359928.3577056,
+    "ast_hash": "066b7a7c819fa855d776053c176a6bb7",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/depot/api/index.ts": {
+    "mtime": 1781292493.627774,
+    "ast_hash": "5f9feee6e1acf87b839219f3b204d343",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/depot/components/depot-tab.tsx": {
+    "mtime": 1781297551.1380372,
+    "ast_hash": "bfc4908dcbc7cd10ee811ef02c7767d5",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/etf/api/index.ts": {
+    "mtime": 1781292359.061277,
+    "ast_hash": "51eec57f4d42d84fa5eadd2ce53cf826",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/etf/components/etf-tab.tsx": {
+    "mtime": 1781359914.0133798,
+    "ast_hash": "552ace022a92343974b50497127df3a1",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/simulation/api/index.ts": {
+    "mtime": 1781292356.5717907,
+    "ast_hash": "4077a295cfdf31bc76b57af4d9ebba33",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/simulation/components/simulation-tab.tsx": {
+    "mtime": 1781439642.2854528,
+    "ast_hash": "afce586c000f9f573ccf98be920135bc",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/api-client.ts": {
+    "mtime": 1781292308.8468342,
+    "ast_hash": "44ebbc4379c23aff5084741c1a4a1fcd",
+    "semantic_hash": ""
+  },
+  "frontend/src/types/index.ts": {
+    "mtime": 1781422844.5495307,
+    "ast_hash": "c617d4d9fd65338d4df2f8f37fab0c47",
+    "semantic_hash": ""
+  },
+  "frontend/src/utils/format.ts": {
+    "mtime": 1781292332.1543803,
+    "ast_hash": "96865b40fd027da1601ebd788b6b12c9",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/home/components/home-page.tsx": {
+    "mtime": 1781392201.5832834,
+    "ast_hash": "9d18499f7001c5348de820b328dde16f",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/home/components/illustrations.tsx": {
+    "mtime": 1781338523.51309,
+    "ast_hash": "d3f818845506c4368c883307a359b6b2",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/etf/components/country-breakdown.tsx": {
+    "mtime": 1781354689.5519893,
+    "ast_hash": "12d6b21c06ec9c4141896dc396d4cb63",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/etf/components/plan-projection.tsx": {
+    "mtime": 1781354646.394446,
+    "ast_hash": "406ffc94b6f0cb19967066df439788f5",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/etf/components/world-map.tsx": {
+    "mtime": 1781354866.3926153,
+    "ast_hash": "b2bc6271d953dbe134043ea26d9ca6af",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/animated-number.tsx": {
+    "mtime": 1781360808.3233542,
+    "ast_hash": "973d39464f75f71384a0fae9dd004499",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/tab-backdrop.tsx": {
+    "mtime": 1781372176.9260106,
+    "ast_hash": "b0e0c6fa690f1af356fcd0effe3cb69a",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/home/components/market-canvas.tsx": {
+    "mtime": 1781392189.3121145,
+    "ast_hash": "2246c37095cfe79437c3421845344bb3",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/home/components/tool-card.tsx": {
+    "mtime": 1781423942.2972236,
+    "ast_hash": "a7b14864d2bb24741b7cb6fad9fb2dc1",
+    "semantic_hash": ""
+  },
+  "PRODUCT.md": {
+    "mtime": 1781423748.0680597,
+    "ast_hash": "178363f4b3dc2498c2ca6e89153e2ff0",
+    "semantic_hash": ""
+  }
+}

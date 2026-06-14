@@ -1190,7 +1190,7 @@
       "label": ".stepMonthsFor()",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/simulation/SimulationCalculator.kt",
-      "source_location": "L17",
+      "source_location": "L19",
       "id": "simulation_simulationcalculator_simulationcalculator_stepmonthsfor",
       "community": 23,
       "norm_label": ".stepmonthsfor()"
@@ -1199,7 +1199,7 @@
       "label": "Int",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/simulation/SimulationCalculator.kt",
-      "source_location": "L17",
+      "source_location": "L19",
       "id": "backend_src_main_kotlin_com_finanzplaner_simulation_simulationcalculator_kt_int",
       "community": 23,
       "norm_label": "int"
@@ -1208,7 +1208,7 @@
       "label": ".calc()",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/simulation/SimulationCalculator.kt",
-      "source_location": "L23",
+      "source_location": "L25",
       "id": "simulation_simulationcalculator_simulationcalculator_calc",
       "community": 23,
       "norm_label": ".calc()"
@@ -1217,7 +1217,7 @@
       "label": "SimulationInput",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/simulation/SimulationCalculator.kt",
-      "source_location": "L23",
+      "source_location": "L25",
       "id": "backend_src_main_kotlin_com_finanzplaner_simulation_simulationcalculator_kt_simulationinput",
       "community": 23,
       "norm_label": "simulationinput"
@@ -1226,7 +1226,7 @@
       "label": "SimulationResult",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/simulation/SimulationCalculator.kt",
-      "source_location": "L23",
+      "source_location": "L25",
       "id": "backend_src_main_kotlin_com_finanzplaner_simulation_simulationcalculator_kt_simulationresult",
       "community": 23,
       "norm_label": "simulationresult"
@@ -1235,7 +1235,7 @@
       "label": ".baseReinv()",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/simulation/SimulationCalculator.kt",
-      "source_location": "L168",
+      "source_location": "L230",
       "id": "simulation_simulationcalculator_simulationcalculator_basereinv",
       "community": 23,
       "norm_label": ".basereinv()"
@@ -1244,7 +1244,7 @@
       "label": "Double",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/simulation/SimulationCalculator.kt",
-      "source_location": "L168",
+      "source_location": "L230",
       "id": "backend_src_main_kotlin_com_finanzplaner_simulation_simulationcalculator_kt_double",
       "community": 23,
       "norm_label": "double"
@@ -1325,16 +1325,34 @@
       "label": "Stage",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/simulation/SimulationModels.kt",
-      "source_location": "L34",
+      "source_location": "L38",
       "id": "simulation_simulationmodels_stage",
       "community": 37,
       "norm_label": "stage"
     },
     {
+      "label": "Goal",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/simulation/SimulationModels.kt",
+      "source_location": "L53",
+      "id": "simulation_simulationmodels_goal",
+      "community": 37,
+      "norm_label": "goal"
+    },
+    {
+      "label": "GoalProgress",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/simulation/SimulationModels.kt",
+      "source_location": "L63",
+      "id": "simulation_simulationmodels_goalprogress",
+      "community": 37,
+      "norm_label": "goalprogress"
+    },
+    {
       "label": "SimulationRow",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/simulation/SimulationModels.kt",
-      "source_location": "L41",
+      "source_location": "L68",
       "id": "simulation_simulationmodels_simulationrow",
       "community": 37,
       "norm_label": "simulationrow"
@@ -1343,7 +1361,7 @@
       "label": "SimulationResult",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/simulation/SimulationModels.kt",
-      "source_location": "L55",
+      "source_location": "L83",
       "id": "simulation_simulationmodels_simulationresult",
       "community": 37,
       "norm_label": "simulationresult"
@@ -1511,13 +1529,58 @@
       "norm_label": ".`ausschuettend mit steuer reduziert nettodividende`()"
     },
     {
-      "label": ".`targetWealthMonth wird gesetzt wenn Ziel erreichbar`()",
+      "label": ".`thesaurierend mit Vorabpauschale erzeugt Steuer und mindert Endwert`()",
       "file_type": "code",
       "source_file": "backend/src/test/kotlin/com/finanzplaner/simulation/SimulationCalculatorTest.kt",
       "source_location": "L47",
+      "id": "simulation_simulationcalculatortest_simulationcalculatortest_thesaurierend_mit_vorabpauschale_erzeugt_steuer_und_mindert_endwert",
+      "community": 32,
+      "norm_label": ".`thesaurierend mit vorabpauschale erzeugt steuer und mindert endwert`()"
+    },
+    {
+      "label": ".`Teilfreistellung reduziert die gezahlte Steuer`()",
+      "file_type": "code",
+      "source_file": "backend/src/test/kotlin/com/finanzplaner/simulation/SimulationCalculatorTest.kt",
+      "source_location": "L60",
+      "id": "simulation_simulationcalculatortest_simulationcalculatortest_teilfreistellung_reduziert_die_gezahlte_steuer",
+      "community": 32,
+      "norm_label": ".`teilfreistellung reduziert die gezahlte steuer`()"
+    },
+    {
+      "label": ".`targetWealthMonth wird gesetzt wenn Ziel erreichbar`()",
+      "file_type": "code",
+      "source_file": "backend/src/test/kotlin/com/finanzplaner/simulation/SimulationCalculatorTest.kt",
+      "source_location": "L72",
       "id": "simulation_simulationcalculatortest_simulationcalculatortest_targetwealthmonth_wird_gesetzt_wenn_ziel_erreichbar",
       "community": 32,
       "norm_label": ".`targetwealthmonth wird gesetzt wenn ziel erreichbar`()"
+    },
+    {
+      "label": ".`purchase mindert das Gesamtvermoegen im Ereignisjahr`()",
+      "file_type": "code",
+      "source_file": "backend/src/test/kotlin/com/finanzplaner/simulation/SimulationCalculatorTest.kt",
+      "source_location": "L80",
+      "id": "simulation_simulationcalculatortest_simulationcalculatortest_purchase_mindert_das_gesamtvermoegen_im_ereignisjahr",
+      "community": 32,
+      "norm_label": ".`purchase mindert das gesamtvermoegen im ereignisjahr`()"
+    },
+    {
+      "label": ".`business zieht Kapital ab und waechst als Firmenwert weiter`()",
+      "file_type": "code",
+      "source_file": "backend/src/test/kotlin/com/finanzplaner/simulation/SimulationCalculatorTest.kt",
+      "source_location": "L92",
+      "id": "simulation_simulationcalculatortest_simulationcalculatortest_business_zieht_kapital_ab_und_waechst_als_firmenwert_weiter",
+      "community": 32,
+      "norm_label": ".`business zieht kapital ab und waechst als firmenwert weiter`()"
+    },
+    {
+      "label": ".`target-Goal liefert reachedMonth`()",
+      "file_type": "code",
+      "source_file": "backend/src/test/kotlin/com/finanzplaner/simulation/SimulationCalculatorTest.kt",
+      "source_location": "L104",
+      "id": "simulation_simulationcalculatortest_simulationcalculatortest_target_goal_liefert_reachedmonth",
+      "community": 32,
+      "norm_label": ".`target-goal liefert reachedmonth`()"
     },
     {
       "label": "package.json",
@@ -1739,7 +1802,7 @@
       "label": "TABS",
       "file_type": "code",
       "source_file": "frontend/src/app/app.tsx",
-      "source_location": "L10",
+      "source_location": "L11",
       "id": "app_app_tabs",
       "community": 20,
       "norm_label": "tabs"
@@ -1748,16 +1811,16 @@
       "label": "Shell()",
       "file_type": "code",
       "source_file": "frontend/src/app/app.tsx",
-      "source_location": "L19",
+      "source_location": "L20",
       "id": "app_app_shell",
-      "community": 5,
+      "community": 16,
       "norm_label": "shell()"
     },
     {
       "label": "App()",
       "file_type": "code",
       "source_file": "frontend/src/app/app.tsx",
-      "source_location": "L59",
+      "source_location": "L74",
       "id": "app_app_app",
       "community": 20,
       "norm_label": "app()"
@@ -1781,28 +1844,55 @@
       "norm_label": "tabid"
     },
     {
+      "label": "Theme",
+      "file_type": "code",
+      "source_file": "frontend/src/app/provider.tsx",
+      "source_location": "L7",
+      "id": "app_provider_theme",
+      "community": 5,
+      "norm_label": "theme"
+    },
+    {
       "label": "CareerStage",
       "file_type": "code",
       "source_file": "frontend/src/app/provider.tsx",
-      "source_location": "L9",
+      "source_location": "L10",
       "id": "app_provider_careerstage",
-      "community": 5,
+      "community": 3,
       "norm_label": "careerstage"
+    },
+    {
+      "label": "CareerFounding",
+      "file_type": "code",
+      "source_file": "frontend/src/app/provider.tsx",
+      "source_location": "L20",
+      "id": "app_provider_careerfounding",
+      "community": 5,
+      "norm_label": "careerfounding"
     },
     {
       "label": "CareerState",
       "file_type": "code",
       "source_file": "frontend/src/app/provider.tsx",
-      "source_location": "L18",
+      "source_location": "L28",
       "id": "app_provider_careerstate",
       "community": 5,
       "norm_label": "careerstate"
     },
     {
+      "label": "LinkSource",
+      "file_type": "code",
+      "source_file": "frontend/src/app/provider.tsx",
+      "source_location": "L37",
+      "id": "app_provider_linksource",
+      "community": 5,
+      "norm_label": "linksource"
+    },
+    {
       "label": "BudgetItem",
       "file_type": "code",
       "source_file": "frontend/src/app/provider.tsx",
-      "source_location": "L26",
+      "source_location": "L40",
       "id": "app_provider_budgetitem",
       "community": 5,
       "norm_label": "budgetitem"
@@ -1811,7 +1901,7 @@
       "label": "BudgetState",
       "file_type": "code",
       "source_file": "frontend/src/app/provider.tsx",
-      "source_location": "L32",
+      "source_location": "L46",
       "id": "app_provider_budgetstate",
       "community": 5,
       "norm_label": "budgetstate"
@@ -1820,7 +1910,7 @@
       "label": "EtfUiState",
       "file_type": "code",
       "source_file": "frontend/src/app/provider.tsx",
-      "source_location": "L38",
+      "source_location": "L52",
       "id": "app_provider_etfuistate",
       "community": 5,
       "norm_label": "etfuistate"
@@ -1829,7 +1919,7 @@
       "label": "AppState",
       "file_type": "code",
       "source_file": "frontend/src/app/provider.tsx",
-      "source_location": "L46",
+      "source_location": "L60",
       "id": "app_provider_appstate",
       "community": 5,
       "norm_label": "appstate"
@@ -1838,7 +1928,7 @@
       "label": "Ctx",
       "file_type": "code",
       "source_file": "frontend/src/app/provider.tsx",
-      "source_location": "L67",
+      "source_location": "L87",
       "id": "app_provider_ctx",
       "community": 5,
       "norm_label": "ctx"
@@ -1847,16 +1937,16 @@
       "label": "useApp()",
       "file_type": "code",
       "source_file": "frontend/src/app/provider.tsx",
-      "source_location": "L69",
+      "source_location": "L89",
       "id": "app_provider_useapp",
-      "community": 5,
+      "community": 16,
       "norm_label": "useapp()"
     },
     {
       "label": "clampReturn()",
       "file_type": "code",
       "source_file": "frontend/src/app/provider.tsx",
-      "source_location": "L76",
+      "source_location": "L96",
       "id": "app_provider_clampreturn",
       "community": 5,
       "norm_label": "clampreturn()"
@@ -1865,16 +1955,25 @@
       "label": "clampDividend()",
       "file_type": "code",
       "source_file": "frontend/src/app/provider.tsx",
-      "source_location": "L81",
+      "source_location": "L101",
       "id": "app_provider_clampdividend",
       "community": 5,
       "norm_label": "clampdividend()"
     },
     {
+      "label": "initialTheme()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/provider.tsx",
+      "source_location": "L107",
+      "id": "app_provider_initialtheme",
+      "community": 5,
+      "norm_label": "initialtheme()"
+    },
+    {
       "label": "AppProvider()",
       "file_type": "code",
       "source_file": "frontend/src/app/provider.tsx",
-      "source_location": "L86",
+      "source_location": "L113",
       "id": "app_provider_appprovider",
       "community": 5,
       "norm_label": "appprovider()"
@@ -1883,10 +1982,73 @@
       "label": "nextId()",
       "file_type": "code",
       "source_file": "frontend/src/app/provider.tsx",
-      "source_location": "L138",
+      "source_location": "L178",
       "id": "app_provider_nextid",
       "community": 5,
       "norm_label": "nextid()"
+    },
+    {
+      "label": "animated-number.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/animated-number.tsx",
+      "source_location": "L1",
+      "id": "components_animated_number",
+      "community": 18,
+      "norm_label": "animated-number.tsx"
+    },
+    {
+      "label": "usePrefersReducedMotion()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/animated-number.tsx",
+      "source_location": "L4",
+      "id": "components_animated_number_useprefersreducedmotion",
+      "community": 18,
+      "norm_label": "useprefersreducedmotion()"
+    },
+    {
+      "label": "useCountUp()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/animated-number.tsx",
+      "source_location": "L17",
+      "id": "components_animated_number_usecountup",
+      "community": 18,
+      "norm_label": "usecountup()"
+    },
+    {
+      "label": "Parsed",
+      "file_type": "code",
+      "source_file": "frontend/src/components/animated-number.tsx",
+      "source_location": "L45",
+      "id": "components_animated_number_parsed",
+      "community": 18,
+      "norm_label": "parsed"
+    },
+    {
+      "label": "parse()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/animated-number.tsx",
+      "source_location": "L57",
+      "id": "components_animated_number_parse",
+      "community": 18,
+      "norm_label": "parse()"
+    },
+    {
+      "label": "Counter()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/animated-number.tsx",
+      "source_location": "L94",
+      "id": "components_animated_number_counter",
+      "community": 18,
+      "norm_label": "counter()"
+    },
+    {
+      "label": "AnimatedNumber()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/animated-number.tsx",
+      "source_location": "L116",
+      "id": "components_animated_number_animatednumber",
+      "community": 18,
+      "norm_label": "animatednumber()"
     },
     {
       "label": "form-fields.tsx",
@@ -2024,10 +2186,28 @@
       "norm_label": "iconbolt()"
     },
     {
-      "label": "IconChart()",
+      "label": "IconSun()",
       "file_type": "code",
       "source_file": "frontend/src/components/icons/index.tsx",
       "source_location": "L55",
+      "id": "icons_index_iconsun",
+      "community": 20,
+      "norm_label": "iconsun()"
+    },
+    {
+      "label": "IconMoon()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/icons/index.tsx",
+      "source_location": "L63",
+      "id": "icons_index_iconmoon",
+      "community": 20,
+      "norm_label": "iconmoon()"
+    },
+    {
+      "label": "IconChart()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/icons/index.tsx",
+      "source_location": "L66",
       "id": "icons_index_iconchart",
       "community": 20,
       "norm_label": "iconchart()"
@@ -2036,7 +2216,7 @@
       "label": "IconBriefcase()",
       "file_type": "code",
       "source_file": "frontend/src/components/icons/index.tsx",
-      "source_location": "L63",
+      "source_location": "L74",
       "id": "icons_index_iconbriefcase",
       "community": 20,
       "norm_label": "iconbriefcase()"
@@ -2045,7 +2225,7 @@
       "label": "IconFlow()",
       "file_type": "code",
       "source_file": "frontend/src/components/icons/index.tsx",
-      "source_location": "L72",
+      "source_location": "L83",
       "id": "icons_index_iconflow",
       "community": 20,
       "norm_label": "iconflow()"
@@ -2054,7 +2234,7 @@
       "label": "IconGlobe()",
       "file_type": "code",
       "source_file": "frontend/src/components/icons/index.tsx",
-      "source_location": "L83",
+      "source_location": "L94",
       "id": "icons_index_iconglobe",
       "community": 20,
       "norm_label": "iconglobe()"
@@ -2063,7 +2243,7 @@
       "label": "IconWallet()",
       "file_type": "code",
       "source_file": "frontend/src/components/icons/index.tsx",
-      "source_location": "L92",
+      "source_location": "L103",
       "id": "icons_index_iconwallet",
       "community": 20,
       "norm_label": "iconwallet()"
@@ -2072,7 +2252,7 @@
       "label": "IconBank()",
       "file_type": "code",
       "source_file": "frontend/src/components/icons/index.tsx",
-      "source_location": "L101",
+      "source_location": "L112",
       "id": "icons_index_iconbank",
       "community": 20,
       "norm_label": "iconbank()"
@@ -2081,7 +2261,7 @@
       "label": "IconCoins()",
       "file_type": "code",
       "source_file": "frontend/src/components/icons/index.tsx",
-      "source_location": "L111",
+      "source_location": "L122",
       "id": "icons_index_iconcoins",
       "community": 20,
       "norm_label": "iconcoins()"
@@ -2090,7 +2270,7 @@
       "label": "IconTarget()",
       "file_type": "code",
       "source_file": "frontend/src/components/icons/index.tsx",
-      "source_location": "L121",
+      "source_location": "L132",
       "id": "icons_index_icontarget",
       "community": 20,
       "norm_label": "icontarget()"
@@ -2099,7 +2279,7 @@
       "label": "IconCalendar()",
       "file_type": "code",
       "source_file": "frontend/src/components/icons/index.tsx",
-      "source_location": "L130",
+      "source_location": "L141",
       "id": "icons_index_iconcalendar",
       "community": 20,
       "norm_label": "iconcalendar()"
@@ -2108,7 +2288,7 @@
       "label": "IconPlus()",
       "file_type": "code",
       "source_file": "frontend/src/components/icons/index.tsx",
-      "source_location": "L138",
+      "source_location": "L149",
       "id": "icons_index_iconplus",
       "community": 20,
       "norm_label": "iconplus()"
@@ -2117,7 +2297,7 @@
       "label": "IconX()",
       "file_type": "code",
       "source_file": "frontend/src/components/icons/index.tsx",
-      "source_location": "L141",
+      "source_location": "L152",
       "id": "icons_index_iconx",
       "community": 20,
       "norm_label": "iconx()"
@@ -2126,7 +2306,7 @@
       "label": "IconArrowRight()",
       "file_type": "code",
       "source_file": "frontend/src/components/icons/index.tsx",
-      "source_location": "L144",
+      "source_location": "L155",
       "id": "icons_index_iconarrowright",
       "community": 20,
       "norm_label": "iconarrowright()"
@@ -2135,7 +2315,7 @@
       "label": "IconTransfer()",
       "file_type": "code",
       "source_file": "frontend/src/components/icons/index.tsx",
-      "source_location": "L152",
+      "source_location": "L163",
       "id": "icons_index_icontransfer",
       "community": 20,
       "norm_label": "icontransfer()"
@@ -2144,7 +2324,7 @@
       "label": "IconInfo()",
       "file_type": "code",
       "source_file": "frontend/src/components/icons/index.tsx",
-      "source_location": "L160",
+      "source_location": "L171",
       "id": "icons_index_iconinfo",
       "community": 20,
       "norm_label": "iconinfo()"
@@ -2153,7 +2333,7 @@
       "label": "IconCheck()",
       "file_type": "code",
       "source_file": "frontend/src/components/icons/index.tsx",
-      "source_location": "L169",
+      "source_location": "L180",
       "id": "icons_index_iconcheck",
       "community": 20,
       "norm_label": "iconcheck()"
@@ -2162,7 +2342,7 @@
       "label": "IconLeaf()",
       "file_type": "code",
       "source_file": "frontend/src/components/icons/index.tsx",
-      "source_location": "L172",
+      "source_location": "L183",
       "id": "icons_index_iconleaf",
       "community": 20,
       "norm_label": "iconleaf()"
@@ -2171,19 +2351,118 @@
       "label": "IconBarChart()",
       "file_type": "code",
       "source_file": "frontend/src/components/icons/index.tsx",
-      "source_location": "L180",
+      "source_location": "L191",
       "id": "icons_index_iconbarchart",
       "community": 20,
       "norm_label": "iconbarchart()"
     },
     {
+      "label": "IconCar()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/icons/index.tsx",
+      "source_location": "L200",
+      "id": "icons_index_iconcar",
+      "community": 20,
+      "norm_label": "iconcar()"
+    },
+    {
+      "label": "IconRocket()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/icons/index.tsx",
+      "source_location": "L209",
+      "id": "icons_index_iconrocket",
+      "community": 20,
+      "norm_label": "iconrocket()"
+    },
+    {
+      "label": "IconLink()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/icons/index.tsx",
+      "source_location": "L220",
+      "id": "icons_index_iconlink",
+      "community": 20,
+      "norm_label": "iconlink()"
+    },
+    {
       "label": "FlagBadge()",
       "file_type": "code",
       "source_file": "frontend/src/components/icons/index.tsx",
-      "source_location": "L190",
+      "source_location": "L229",
       "id": "icons_index_flagbadge",
-      "community": 1,
+      "community": 16,
       "norm_label": "flagbadge()"
+    },
+    {
+      "label": "tab-backdrop.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/tab-backdrop.tsx",
+      "source_location": "L1",
+      "id": "components_tab_backdrop",
+      "community": 5,
+      "norm_label": "tab-backdrop.tsx"
+    },
+    {
+      "label": "SimScene()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/tab-backdrop.tsx",
+      "source_location": "L15",
+      "id": "components_tab_backdrop_simscene",
+      "community": 5,
+      "norm_label": "simscene()"
+    },
+    {
+      "label": "CareerScene()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/tab-backdrop.tsx",
+      "source_location": "L55",
+      "id": "components_tab_backdrop_careerscene",
+      "community": 5,
+      "norm_label": "careerscene()"
+    },
+    {
+      "label": "CashflowScene()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/tab-backdrop.tsx",
+      "source_location": "L97",
+      "id": "components_tab_backdrop_cashflowscene",
+      "community": 5,
+      "norm_label": "cashflowscene()"
+    },
+    {
+      "label": "EtfScene()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/tab-backdrop.tsx",
+      "source_location": "L124",
+      "id": "components_tab_backdrop_etfscene",
+      "community": 5,
+      "norm_label": "etfscene()"
+    },
+    {
+      "label": "DepotScene()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/tab-backdrop.tsx",
+      "source_location": "L163",
+      "id": "components_tab_backdrop_depotscene",
+      "community": 5,
+      "norm_label": "depotscene()"
+    },
+    {
+      "label": "SCENES",
+      "file_type": "code",
+      "source_file": "frontend/src/components/tab-backdrop.tsx",
+      "source_location": "L217",
+      "id": "components_tab_backdrop_scenes",
+      "community": 5,
+      "norm_label": "scenes"
+    },
+    {
+      "label": "TabBackdrop()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/tab-backdrop.tsx",
+      "source_location": "L225",
+      "id": "components_tab_backdrop_tabbackdrop",
+      "community": 5,
+      "norm_label": "tabbackdrop()"
     },
     {
       "label": "ui-elements.tsx",
@@ -2198,7 +2477,7 @@
       "label": "Collapsible()",
       "file_type": "code",
       "source_file": "frontend/src/components/ui-elements.tsx",
-      "source_location": "L3",
+      "source_location": "L4",
       "id": "components_ui_elements_collapsible",
       "community": 3,
       "norm_label": "collapsible()"
@@ -2207,7 +2486,7 @@
       "label": "Stat()",
       "file_type": "code",
       "source_file": "frontend/src/components/ui-elements.tsx",
-      "source_location": "L15",
+      "source_location": "L16",
       "id": "components_ui_elements_stat",
       "community": 3,
       "norm_label": "stat()"
@@ -2216,7 +2495,7 @@
       "label": "RiskDots()",
       "file_type": "code",
       "source_file": "frontend/src/components/ui-elements.tsx",
-      "source_location": "L24",
+      "source_location": "L27",
       "id": "components_ui_elements_riskdots",
       "community": 3,
       "norm_label": "riskdots()"
@@ -2227,7 +2506,7 @@
       "source_file": "frontend/src/features/career/api/index.ts",
       "source_location": "L1",
       "id": "frontend_src_features_career_api_index_ts_api_index",
-      "community": 5,
+      "community": 1,
       "norm_label": "index.ts"
     },
     {
@@ -2236,7 +2515,7 @@
       "source_file": "frontend/src/features/career/api/index.ts",
       "source_location": "L4",
       "id": "api_index_fetchjobs",
-      "community": 5,
+      "community": 1,
       "norm_label": "fetchjobs()"
     },
     {
@@ -2245,7 +2524,7 @@
       "source_file": "frontend/src/features/career/api/index.ts",
       "source_location": "L5",
       "id": "api_index_grosstonet",
-      "community": 5,
+      "community": 1,
       "norm_label": "grosstonet()"
     },
     {
@@ -2254,7 +2533,7 @@
       "source_file": "frontend/src/features/career/components/career-tab.tsx",
       "source_location": "L1",
       "id": "components_career_tab",
-      "community": 5,
+      "community": 3,
       "norm_label": "career-tab.tsx"
     },
     {
@@ -2263,14 +2542,14 @@
       "source_file": "frontend/src/features/career/components/career-tab.tsx",
       "source_location": "L9",
       "id": "components_career_tab_careertab",
-      "community": 5,
+      "community": 16,
       "norm_label": "careertab()"
     },
     {
       "label": "CareerSummary()",
       "file_type": "code",
       "source_file": "frontend/src/features/career/components/career-tab.tsx",
-      "source_location": "L301",
+      "source_location": "L400",
       "id": "components_career_tab_careersummary",
       "community": 3,
       "norm_label": "careersummary()"
@@ -2288,7 +2567,7 @@
       "label": "CAT_COLORS",
       "file_type": "code",
       "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
-      "source_location": "L5",
+      "source_location": "L8",
       "id": "components_cashflow_tab_cat_colors",
       "community": 5,
       "norm_label": "cat_colors"
@@ -2297,7 +2576,7 @@
       "label": "fmtPct()",
       "file_type": "code",
       "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
-      "source_location": "L7",
+      "source_location": "L10",
       "id": "components_cashflow_tab_fmtpct",
       "community": 5,
       "norm_label": "fmtpct()"
@@ -2306,7 +2585,7 @@
       "label": "CashflowTab()",
       "file_type": "code",
       "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
-      "source_location": "L11",
+      "source_location": "L14",
       "id": "components_cashflow_tab_cashflowtab",
       "community": 5,
       "norm_label": "cashflowtab()"
@@ -2315,7 +2594,7 @@
       "label": "BudgetRow()",
       "file_type": "code",
       "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
-      "source_location": "L134",
+      "source_location": "L153",
       "id": "components_cashflow_tab_budgetrow",
       "community": 5,
       "norm_label": "budgetrow()"
@@ -2324,7 +2603,7 @@
       "label": "SankeyNode",
       "file_type": "code",
       "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
-      "source_location": "L165",
+      "source_location": "L184",
       "id": "components_cashflow_tab_sankeynode",
       "community": 5,
       "norm_label": "sankeynode"
@@ -2333,7 +2612,7 @@
       "label": "hexRgba()",
       "file_type": "code",
       "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
-      "source_location": "L172",
+      "source_location": "L191",
       "id": "components_cashflow_tab_hexrgba",
       "community": 5,
       "norm_label": "hexrgba()"
@@ -2342,7 +2621,7 @@
       "label": "ribbonPath()",
       "file_type": "code",
       "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
-      "source_location": "L179",
+      "source_location": "L198",
       "id": "components_cashflow_tab_ribbonpath",
       "community": 5,
       "norm_label": "ribbonpath()"
@@ -2351,7 +2630,7 @@
       "label": "Sankey()",
       "file_type": "code",
       "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
-      "source_location": "L183",
+      "source_location": "L202",
       "id": "components_cashflow_tab_sankey",
       "community": 5,
       "norm_label": "sankey()"
@@ -2524,7 +2803,7 @@
       "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
       "source_location": "L1",
       "id": "components_country_breakdown",
-      "community": 1,
+      "community": 16,
       "norm_label": "country-breakdown.tsx"
     },
     {
@@ -2533,7 +2812,7 @@
       "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
       "source_location": "L5",
       "id": "components_country_breakdown_row",
-      "community": 1,
+      "community": 16,
       "norm_label": "row"
     },
     {
@@ -2542,7 +2821,7 @@
       "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
       "source_location": "L11",
       "id": "components_country_breakdown_countrybreakdown",
-      "community": 1,
+      "community": 16,
       "norm_label": "countrybreakdown()"
     },
     {
@@ -2551,7 +2830,7 @@
       "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
       "source_location": "L70",
       "id": "components_country_breakdown_countrycolumn",
-      "community": 1,
+      "community": 16,
       "norm_label": "countrycolumn()"
     },
     {
@@ -2560,115 +2839,115 @@
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L1",
       "id": "components_etf_tab",
-      "community": 1,
+      "community": 16,
       "norm_label": "etf-tab.tsx"
     },
     {
       "label": "countEinzelwerte()",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
-      "source_location": "L14",
+      "source_location": "L15",
       "id": "components_etf_tab_counteinzelwerte",
-      "community": 1,
+      "community": 16,
       "norm_label": "counteinzelwerte()"
     },
     {
       "label": "intDe()",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
-      "source_location": "L18",
+      "source_location": "L19",
       "id": "components_etf_tab_intde",
-      "community": 1,
+      "community": 16,
       "norm_label": "intde()"
     },
     {
       "label": "EtfTab()",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
-      "source_location": "L20",
+      "source_location": "L21",
       "id": "components_etf_tab_etftab",
-      "community": 1,
+      "community": 16,
       "norm_label": "etftab()"
     },
     {
       "label": "PlanDetail()",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
-      "source_location": "L217",
+      "source_location": "L218",
       "id": "components_etf_tab_plandetail",
-      "community": 1,
+      "community": 16,
       "norm_label": "plandetail()"
     },
     {
       "label": "PlanStat()",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
-      "source_location": "L278",
+      "source_location": "L279",
       "id": "components_etf_tab_planstat",
-      "community": 1,
+      "community": 16,
       "norm_label": "planstat()"
     },
     {
       "label": "PortfolioPanel()",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
-      "source_location": "L291",
+      "source_location": "L292",
       "id": "components_etf_tab_portfoliopanel",
-      "community": 1,
+      "community": 16,
       "norm_label": "portfoliopanel()"
     },
     {
       "label": "EtfCards()",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
-      "source_location": "L318",
+      "source_location": "L319",
       "id": "components_etf_tab_etfcards",
-      "community": 1,
+      "community": 16,
       "norm_label": "etfcards()"
     },
     {
       "label": "RegionCompare()",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
-      "source_location": "L370",
+      "source_location": "L371",
       "id": "components_etf_tab_regioncompare",
-      "community": 1,
+      "community": 16,
       "norm_label": "regioncompare()"
     },
     {
       "label": "SimpleSidebar()",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
-      "source_location": "L442",
+      "source_location": "L443",
       "id": "components_etf_tab_simplesidebar",
-      "community": 5,
+      "community": 16,
       "norm_label": "simplesidebar()"
     },
     {
       "label": "DetailSidebar()",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
-      "source_location": "L481",
+      "source_location": "L482",
       "id": "components_etf_tab_detailsidebar",
-      "community": 5,
+      "community": 16,
       "norm_label": "detailsidebar()"
     },
     {
       "label": "TotalBar()",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
-      "source_location": "L603",
+      "source_location": "L604",
       "id": "components_etf_tab_totalbar",
-      "community": 1,
+      "community": 16,
       "norm_label": "totalbar()"
     },
     {
       "label": "DivPrefPanel()",
       "file_type": "code",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
-      "source_location": "L630",
+      "source_location": "L631",
       "id": "components_etf_tab_divprefpanel",
-      "community": 5,
+      "community": 16,
       "norm_label": "divprefpanel()"
     },
     {
@@ -2677,7 +2956,7 @@
       "source_file": "frontend/src/features/etf/components/plan-projection.tsx",
       "source_location": "L1",
       "id": "components_plan_projection",
-      "community": 1,
+      "community": 16,
       "norm_label": "plan-projection.tsx"
     },
     {
@@ -2686,7 +2965,7 @@
       "source_file": "frontend/src/features/etf/components/plan-projection.tsx",
       "source_location": "L7",
       "id": "components_plan_projection_eur",
-      "community": 1,
+      "community": 16,
       "norm_label": "eur()"
     },
     {
@@ -2695,7 +2974,7 @@
       "source_file": "frontend/src/features/etf/components/plan-projection.tsx",
       "source_location": "L13",
       "id": "components_plan_projection_tooltipstyle",
-      "community": 1,
+      "community": 16,
       "norm_label": "tooltipstyle"
     },
     {
@@ -2704,7 +2983,7 @@
       "source_file": "frontend/src/features/etf/components/plan-projection.tsx",
       "source_location": "L25",
       "id": "components_plan_projection_planprojection",
-      "community": 1,
+      "community": 16,
       "norm_label": "planprojection()"
     },
     {
@@ -2713,7 +2992,7 @@
       "source_file": "frontend/src/features/etf/components/world-map.tsx",
       "source_location": "L1",
       "id": "components_world_map",
-      "community": 1,
+      "community": 16,
       "norm_label": "world-map.tsx"
     },
     {
@@ -2722,7 +3001,7 @@
       "source_file": "frontend/src/features/etf/components/world-map.tsx",
       "source_location": "L6",
       "id": "components_world_map_tip",
-      "community": 1,
+      "community": 16,
       "norm_label": "tip"
     },
     {
@@ -2731,7 +3010,7 @@
       "source_file": "frontend/src/features/etf/components/world-map.tsx",
       "source_location": "L9",
       "id": "components_world_map_norm",
-      "community": 1,
+      "community": 16,
       "norm_label": "norm()"
     },
     {
@@ -2740,7 +3019,7 @@
       "source_file": "frontend/src/features/etf/components/world-map.tsx",
       "source_location": "L15",
       "id": "components_world_map_portfolioworldmap",
-      "community": 1,
+      "community": 16,
       "norm_label": "portfolioworldmap()"
     },
     {
@@ -2753,40 +3032,31 @@
       "norm_label": "home-page.tsx"
     },
     {
-      "label": "Feature",
+      "label": "SECTION_SCENES",
       "file_type": "code",
       "source_file": "frontend/src/features/home/components/home-page.tsx",
-      "source_location": "L23",
-      "id": "components_home_page_feature",
+      "source_location": "L11",
+      "id": "components_home_page_section_scenes",
       "community": 20,
-      "norm_label": "feature"
+      "norm_label": "section_scenes"
     },
     {
-      "label": "FEATURES",
+      "label": "useActiveSection()",
       "file_type": "code",
       "source_file": "frontend/src/features/home/components/home-page.tsx",
-      "source_location": "L36",
-      "id": "components_home_page_features",
+      "source_location": "L20",
+      "id": "components_home_page_useactivesection",
       "community": 20,
-      "norm_label": "features"
+      "norm_label": "useactivesection()"
     },
     {
       "label": "HomePage()",
       "file_type": "code",
       "source_file": "frontend/src/features/home/components/home-page.tsx",
-      "source_location": "L139",
+      "source_location": "L65",
       "id": "components_home_page_homepage",
-      "community": 5,
-      "norm_label": "homepage()"
-    },
-    {
-      "label": "FeatureDetail()",
-      "file_type": "code",
-      "source_file": "frontend/src/features/home/components/home-page.tsx",
-      "source_location": "L274",
-      "id": "components_home_page_featuredetail",
       "community": 20,
-      "norm_label": "featuredetail()"
+      "norm_label": "homepage()"
     },
     {
       "label": "illustrations.tsx",
@@ -2861,6 +3131,357 @@
       "norm_label": "artdepot()"
     },
     {
+      "label": "market-canvas.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L1",
+      "id": "components_market_canvas",
+      "community": 7,
+      "norm_label": "market-canvas.tsx"
+    },
+    {
+      "label": "RGB",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L11",
+      "id": "components_market_canvas_rgb",
+      "community": 7,
+      "norm_label": "rgb"
+    },
+    {
+      "label": "lerp()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L14",
+      "id": "components_market_canvas_lerp",
+      "community": 7,
+      "norm_label": "lerp()"
+    },
+    {
+      "label": "clamp()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L15",
+      "id": "components_market_canvas_clamp",
+      "community": 7,
+      "norm_label": "clamp()"
+    },
+    {
+      "label": "easeIO()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L16",
+      "id": "components_market_canvas_easeio",
+      "community": 7,
+      "norm_label": "easeio()"
+    },
+    {
+      "label": "readRgb()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L19",
+      "id": "components_market_canvas_readrgb",
+      "community": 7,
+      "norm_label": "readrgb()"
+    },
+    {
+      "label": "rgba()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L26",
+      "id": "components_market_canvas_rgba",
+      "community": 7,
+      "norm_label": "rgba()"
+    },
+    {
+      "label": "noise()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L29",
+      "id": "components_market_canvas_noise",
+      "community": 7,
+      "norm_label": "noise()"
+    },
+    {
+      "label": "Pal",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L38",
+      "id": "components_market_canvas_pal",
+      "community": 7,
+      "norm_label": "pal"
+    },
+    {
+      "label": "Candle",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L47",
+      "id": "components_market_canvas_candle",
+      "community": 7,
+      "norm_label": "candle"
+    },
+    {
+      "label": "makeSeries()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L54",
+      "id": "components_market_canvas_makeseries",
+      "community": 7,
+      "norm_label": "makeseries()"
+    },
+    {
+      "label": "makeCandles()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L63",
+      "id": "components_market_canvas_makecandles",
+      "community": 7,
+      "norm_label": "makecandles()"
+    },
+    {
+      "label": "makeData()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L79",
+      "id": "components_market_canvas_makedata",
+      "community": 7,
+      "norm_label": "makedata()"
+    },
+    {
+      "label": "SceneData",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L89",
+      "id": "components_market_canvas_scenedata",
+      "community": 7,
+      "norm_label": "scenedata"
+    },
+    {
+      "label": "Ctx2D",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L91",
+      "id": "components_market_canvas_ctx2d",
+      "community": 7,
+      "norm_label": "ctx2d"
+    },
+    {
+      "label": "grid()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L100",
+      "id": "components_market_canvas_grid",
+      "community": 7,
+      "norm_label": "grid()"
+    },
+    {
+      "label": "smoothPath()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L122",
+      "id": "components_market_canvas_smoothpath",
+      "community": 7,
+      "norm_label": "smoothpath()"
+    },
+    {
+      "label": "roundRectTop()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L133",
+      "id": "components_market_canvas_roundrecttop",
+      "community": 7,
+      "norm_label": "roundrecttop()"
+    },
+    {
+      "label": "roundRectBottom()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L143",
+      "id": "components_market_canvas_roundrectbottom",
+      "community": 7,
+      "norm_label": "roundrectbottom()"
+    },
+    {
+      "label": "sceneHero()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L156",
+      "id": "components_market_canvas_scenehero",
+      "community": 7,
+      "norm_label": "scenehero()"
+    },
+    {
+      "label": "sceneArea()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L206",
+      "id": "components_market_canvas_scenearea",
+      "community": 7,
+      "norm_label": "scenearea()"
+    },
+    {
+      "label": "sceneStep()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L244",
+      "id": "components_market_canvas_scenestep",
+      "community": 7,
+      "norm_label": "scenestep()"
+    },
+    {
+      "label": "sceneBars()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L291",
+      "id": "components_market_canvas_scenebars",
+      "community": 7,
+      "norm_label": "scenebars()"
+    },
+    {
+      "label": "sceneCandle()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L322",
+      "id": "components_market_canvas_scenecandle",
+      "community": 7,
+      "norm_label": "scenecandle()"
+    },
+    {
+      "label": "TICKER_SYMS",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L381",
+      "id": "components_market_canvas_ticker_syms",
+      "community": 7,
+      "norm_label": "ticker_syms"
+    },
+    {
+      "label": "sceneLine()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L382",
+      "id": "components_market_canvas_sceneline",
+      "community": 7,
+      "norm_label": "sceneline()"
+    },
+    {
+      "label": "SCENES",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L430",
+      "id": "components_market_canvas_scenes",
+      "community": 7,
+      "norm_label": "scenes"
+    },
+    {
+      "label": "readPalette()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L437",
+      "id": "components_market_canvas_readpalette",
+      "community": 7,
+      "norm_label": "readpalette()"
+    },
+    {
+      "label": "MarketCanvas()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L448",
+      "id": "components_market_canvas_marketcanvas",
+      "community": 7,
+      "norm_label": "marketcanvas()"
+    },
+    {
+      "label": "tool-card.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L1",
+      "id": "components_tool_card",
+      "community": 20,
+      "norm_label": "tool-card.tsx"
+    },
+    {
+      "label": "euro0",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L13",
+      "id": "components_tool_card_euro0",
+      "community": 20,
+      "norm_label": "euro0"
+    },
+    {
+      "label": "fmtEur()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L14",
+      "id": "components_tool_card_fmteur",
+      "community": 20,
+      "norm_label": "fmteur()"
+    },
+    {
+      "label": "fmtPct()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L15",
+      "id": "components_tool_card_fmtpct",
+      "community": 20,
+      "norm_label": "fmtpct()"
+    },
+    {
+      "label": "SubTone",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L17",
+      "id": "components_tool_card_subtone",
+      "community": 20,
+      "norm_label": "subtone"
+    },
+    {
+      "label": "Kpi",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L18",
+      "id": "components_tool_card_kpi",
+      "community": 20,
+      "norm_label": "kpi"
+    },
+    {
+      "label": "Tool",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L24",
+      "id": "components_tool_card_tool",
+      "community": 20,
+      "norm_label": "tool"
+    },
+    {
+      "label": "compound()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L36",
+      "id": "components_tool_card_compound",
+      "community": 20,
+      "norm_label": "compound()"
+    },
+    {
+      "label": "TOOLS",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L46",
+      "id": "components_tool_card_tools",
+      "community": 20,
+      "norm_label": "tools"
+    },
+    {
+      "label": "ToolCard()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L159",
+      "id": "components_tool_card_toolcard",
+      "community": 16,
+      "norm_label": "toolcard()"
+    },
+    {
       "label": "index.ts",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/api/index.ts",
@@ -2897,10 +3518,19 @@
       "norm_label": "simulation-tab.tsx"
     },
     {
+      "label": "GOAL_ICONS",
+      "file_type": "code",
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L32",
+      "id": "components_simulation_tab_goal_icons",
+      "community": 3,
+      "norm_label": "goal_icons"
+    },
+    {
       "label": "SimulationTab()",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L22",
+      "source_location": "L40",
       "id": "components_simulation_tab_simulationtab",
       "community": 3,
       "norm_label": "simulationtab()"
@@ -2909,16 +3539,43 @@
       "label": "Milestones()",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L489",
+      "source_location": "L561",
       "id": "components_simulation_tab_milestones",
       "community": 3,
       "norm_label": "milestones()"
     },
     {
+      "label": "GOAL_META",
+      "file_type": "code",
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L658",
+      "id": "components_simulation_tab_goal_meta",
+      "community": 3,
+      "norm_label": "goal_meta"
+    },
+    {
+      "label": "GOAL_PRESETS",
+      "file_type": "code",
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L664",
+      "id": "components_simulation_tab_goal_presets",
+      "community": 3,
+      "norm_label": "goal_presets"
+    },
+    {
+      "label": "GoalsSection()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L671",
+      "id": "components_simulation_tab_goalssection",
+      "community": 3,
+      "norm_label": "goalssection()"
+    },
+    {
       "label": "tooltipStyle",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L574",
+      "source_location": "L771",
       "id": "components_simulation_tab_tooltipstyle",
       "community": 3,
       "norm_label": "tooltipstyle"
@@ -2927,7 +3584,7 @@
       "label": "useChartData()",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L582",
+      "source_location": "L781",
       "id": "components_simulation_tab_usechartdata",
       "community": 3,
       "norm_label": "usechartdata()"
@@ -2936,28 +3593,28 @@
       "label": "yTick()",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L597",
+      "source_location": "L797",
       "id": "components_simulation_tab_ytick",
       "community": 3,
       "norm_label": "ytick()"
     },
     {
-      "label": "WealthChart()",
+      "label": "PortfolioTooltip()",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L601",
-      "id": "components_simulation_tab_wealthchart",
+      "source_location": "L801",
+      "id": "components_simulation_tab_portfoliotooltip",
       "community": 3,
-      "norm_label": "wealthchart()"
+      "norm_label": "portfoliotooltip()"
     },
     {
-      "label": "BreakdownChart()",
+      "label": "PortfolioChart()",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L662",
-      "id": "components_simulation_tab_breakdownchart",
+      "source_location": "L865",
+      "id": "components_simulation_tab_portfoliochart",
       "community": 3,
-      "norm_label": "breakdownchart()"
+      "norm_label": "portfoliochart()"
     },
     {
       "label": "api-client.ts",
@@ -3014,10 +3671,46 @@
       "norm_label": "stage"
     },
     {
-      "label": "SimulationInput",
+      "label": "GoalType",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L12",
+      "id": "types_index_goaltype",
+      "community": 1,
+      "norm_label": "goaltype"
+    },
+    {
+      "label": "GoalIcon",
+      "file_type": "code",
+      "source_file": "frontend/src/types/index.ts",
+      "source_location": "L13",
+      "id": "types_index_goalicon",
+      "community": 1,
+      "norm_label": "goalicon"
+    },
+    {
+      "label": "Goal",
+      "file_type": "code",
+      "source_file": "frontend/src/types/index.ts",
+      "source_location": "L15",
+      "id": "types_index_goal",
+      "community": 3,
+      "norm_label": "goal"
+    },
+    {
+      "label": "GoalProgress",
+      "file_type": "code",
+      "source_file": "frontend/src/types/index.ts",
+      "source_location": "L25",
+      "id": "types_index_goalprogress",
+      "community": 1,
+      "norm_label": "goalprogress"
+    },
+    {
+      "label": "SimulationInput",
+      "file_type": "code",
+      "source_file": "frontend/src/types/index.ts",
+      "source_location": "L30",
       "id": "types_index_simulationinput",
       "community": 5,
       "norm_label": "simulationinput"
@@ -3026,7 +3719,7 @@
       "label": "SimulationRow",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L39",
+      "source_location": "L61",
       "id": "types_index_simulationrow",
       "community": 1,
       "norm_label": "simulationrow"
@@ -3035,7 +3728,7 @@
       "label": "SimulationResult",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L53",
+      "source_location": "L76",
       "id": "types_index_simulationresult",
       "community": 1,
       "norm_label": "simulationresult"
@@ -3044,7 +3737,7 @@
       "label": "Etf",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L63",
+      "source_location": "L87",
       "id": "types_index_etf",
       "community": 1,
       "norm_label": "etf"
@@ -3053,7 +3746,7 @@
       "label": "EtfBounds",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L77",
+      "source_location": "L101",
       "id": "types_index_etfbounds",
       "community": 5,
       "norm_label": "etfbounds"
@@ -3062,7 +3755,7 @@
       "label": "PlanPosition",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L83",
+      "source_location": "L107",
       "id": "types_index_planposition",
       "community": 1,
       "norm_label": "planposition"
@@ -3071,7 +3764,7 @@
       "label": "EtfPlan",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L88",
+      "source_location": "L112",
       "id": "types_index_etfplan",
       "community": 1,
       "norm_label": "etfplan"
@@ -3080,16 +3773,16 @@
       "label": "EtfAllocation",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L98",
+      "source_location": "L122",
       "id": "types_index_etfallocation",
-      "community": 1,
+      "community": 16,
       "norm_label": "etfallocation"
     },
     {
       "label": "ResolvedPlan",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L103",
+      "source_location": "L127",
       "id": "types_index_resolvedplan",
       "community": 1,
       "norm_label": "resolvedplan"
@@ -3098,7 +3791,7 @@
       "label": "SimpleAlloc",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L112",
+      "source_location": "L136",
       "id": "types_index_simplealloc",
       "community": 5,
       "norm_label": "simplealloc"
@@ -3107,7 +3800,7 @@
       "label": "RegionWeight",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L118",
+      "source_location": "L142",
       "id": "types_index_regionweight",
       "community": 5,
       "norm_label": "regionweight"
@@ -3116,7 +3809,7 @@
       "label": "RecommendationRequest",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L123",
+      "source_location": "L147",
       "id": "types_index_recommendationrequest",
       "community": 1,
       "norm_label": "recommendationrequest"
@@ -3125,7 +3818,7 @@
       "label": "Recommendation",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L130",
+      "source_location": "L154",
       "id": "types_index_recommendation",
       "community": 1,
       "norm_label": "recommendation"
@@ -3134,7 +3827,7 @@
       "label": "Region",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L140",
+      "source_location": "L164",
       "id": "types_index_region",
       "community": 1,
       "norm_label": "region"
@@ -3143,7 +3836,7 @@
       "label": "RegionGroup",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L147",
+      "source_location": "L171",
       "id": "types_index_regiongroup",
       "community": 1,
       "norm_label": "regiongroup"
@@ -3152,16 +3845,16 @@
       "label": "DisplayRegion",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L152",
+      "source_location": "L176",
       "id": "types_index_displayregion",
-      "community": 1,
+      "community": 16,
       "norm_label": "displayregion"
     },
     {
       "label": "JobLevel",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L167",
+      "source_location": "L191",
       "id": "types_index_joblevel",
       "community": 1,
       "norm_label": "joblevel"
@@ -3170,25 +3863,25 @@
       "label": "Job",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L174",
+      "source_location": "L198",
       "id": "types_index_job",
-      "community": 5,
+      "community": 1,
       "norm_label": "job"
     },
     {
       "label": "Holding",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L184",
+      "source_location": "L208",
       "id": "types_index_holding",
-      "community": 1,
+      "community": 3,
       "norm_label": "holding"
     },
     {
       "label": "Portfolio",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L197",
+      "source_location": "L221",
       "id": "types_index_portfolio",
       "community": 1,
       "norm_label": "portfolio"
@@ -3197,7 +3890,7 @@
       "label": "PortfolioRow",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L201",
+      "source_location": "L225",
       "id": "types_index_portfoliorow",
       "community": 1,
       "norm_label": "portfoliorow"
@@ -3206,7 +3899,7 @@
       "label": "CalendarPayout",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L210",
+      "source_location": "L234",
       "id": "types_index_calendarpayout",
       "community": 1,
       "norm_label": "calendarpayout"
@@ -3215,7 +3908,7 @@
       "label": "CalendarMonth",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L216",
+      "source_location": "L240",
       "id": "types_index_calendarmonth",
       "community": 1,
       "norm_label": "calendarmonth"
@@ -3224,7 +3917,7 @@
       "label": "PortfolioSimResult",
       "file_type": "code",
       "source_file": "frontend/src/types/index.ts",
-      "source_location": "L222",
+      "source_location": "L246",
       "id": "types_index_portfoliosimresult",
       "community": 1,
       "norm_label": "portfoliosimresult"
@@ -3554,6 +4247,87 @@
       "norm_label": "graphify"
     },
     {
+      "label": "PRODUCT.md",
+      "file_type": "document",
+      "source_file": "PRODUCT.md",
+      "source_location": "L1",
+      "id": "product",
+      "community": 6,
+      "norm_label": "product.md"
+    },
+    {
+      "label": "Product",
+      "file_type": "document",
+      "source_file": "PRODUCT.md",
+      "source_location": "L1",
+      "id": "product_product",
+      "community": 6,
+      "norm_label": "product"
+    },
+    {
+      "label": "Register",
+      "file_type": "document",
+      "source_file": "PRODUCT.md",
+      "source_location": "L3",
+      "id": "product_register",
+      "community": 6,
+      "norm_label": "register"
+    },
+    {
+      "label": "Users",
+      "file_type": "document",
+      "source_file": "PRODUCT.md",
+      "source_location": "L7",
+      "id": "product_users",
+      "community": 6,
+      "norm_label": "users"
+    },
+    {
+      "label": "Product Purpose",
+      "file_type": "document",
+      "source_file": "PRODUCT.md",
+      "source_location": "L10",
+      "id": "product_product_purpose",
+      "community": 6,
+      "norm_label": "product purpose"
+    },
+    {
+      "label": "Brand Personality",
+      "file_type": "document",
+      "source_file": "PRODUCT.md",
+      "source_location": "L13",
+      "id": "product_brand_personality",
+      "community": 6,
+      "norm_label": "brand personality"
+    },
+    {
+      "label": "Anti-references",
+      "file_type": "document",
+      "source_file": "PRODUCT.md",
+      "source_location": "L16",
+      "id": "product_anti_references",
+      "community": 6,
+      "norm_label": "anti-references"
+    },
+    {
+      "label": "Design Principles",
+      "file_type": "document",
+      "source_file": "PRODUCT.md",
+      "source_location": "L19",
+      "id": "product_design_principles",
+      "community": 6,
+      "norm_label": "design principles"
+    },
+    {
+      "label": "Accessibility & Inclusion",
+      "file_type": "document",
+      "source_file": "PRODUCT.md",
+      "source_location": "L26",
+      "id": "product_accessibility_inclusion",
+      "community": 6,
+      "norm_label": "accessibility & inclusion"
+    },
+    {
       "label": "README.md",
       "file_type": "document",
       "source_file": "README.md",
@@ -3615,6 +4389,69 @@
       "id": "readme_tests",
       "community": 31,
       "norm_label": "tests"
+    },
+    {
+      "label": "WealthChart()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L646",
+      "community": 3,
+      "norm_label": "wealthchart()",
+      "id": "components_simulation_tab_wealthchart"
+    },
+    {
+      "label": "BreakdownChart()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L707",
+      "community": 3,
+      "norm_label": "breakdownchart()",
+      "id": "components_simulation_tab_breakdownchart"
+    },
+    {
+      "label": "Pill",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L24",
+      "community": 20,
+      "norm_label": "pill",
+      "id": "components_tool_card_pill"
+    },
+    {
+      "label": "ToolBuild",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L29",
+      "community": 20,
+      "norm_label": "toolbuild",
+      "id": "components_tool_card_toolbuild"
+    },
+    {
+      "label": "Feature",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L23",
+      "community": 20,
+      "norm_label": "feature",
+      "id": "components_home_page_feature"
+    },
+    {
+      "label": "FEATURES",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L36",
+      "community": 20,
+      "norm_label": "features",
+      "id": "components_home_page_features"
+    },
+    {
+      "label": "FeatureDetail()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L274",
+      "community": 20,
+      "norm_label": "featuredetail()",
+      "id": "components_home_page_featuredetail"
     },
     {
       "label": "index.html (Finanzplaner App Shell)",
@@ -5291,6 +6128,26 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/simulation/SimulationModels.kt",
+      "source_location": "L53",
+      "weight": 1.0,
+      "source": "simulation_simulationmodels",
+      "target": "simulation_simulationmodels_goal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/simulation/SimulationModels.kt",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "simulation_simulationmodels",
+      "target": "simulation_simulationmodels_goalprogress",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/simulation/SimulationModels.kt",
       "source_location": "L7",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -5451,6 +6308,16 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "backend/src/test/kotlin/com/finanzplaner/simulation/SimulationCalculatorTest.kt",
+      "source_location": "L92",
+      "weight": 1.0,
+      "source": "simulation_simulationcalculatortest_simulationcalculatortest",
+      "target": "simulation_simulationcalculatortest_simulationcalculatortest_business_zieht_kapital_ab_und_waechst_als_firmenwert_weiter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/kotlin/com/finanzplaner/simulation/SimulationCalculatorTest.kt",
       "source_location": "L9",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -5481,11 +6348,51 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "backend/src/test/kotlin/com/finanzplaner/simulation/SimulationCalculatorTest.kt",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "simulation_simulationcalculatortest_simulationcalculatortest",
+      "target": "simulation_simulationcalculatortest_simulationcalculatortest_purchase_mindert_das_gesamtvermoegen_im_ereignisjahr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/kotlin/com/finanzplaner/simulation/SimulationCalculatorTest.kt",
+      "source_location": "L104",
+      "weight": 1.0,
+      "source": "simulation_simulationcalculatortest_simulationcalculatortest",
+      "target": "simulation_simulationcalculatortest_simulationcalculatortest_target_goal_liefert_reachedmonth",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/kotlin/com/finanzplaner/simulation/SimulationCalculatorTest.kt",
       "source_location": "L47",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "simulation_simulationcalculatortest_simulationcalculatortest",
       "target": "simulation_simulationcalculatortest_simulationcalculatortest_targetwealthmonth_wird_gesetzt_wenn_ziel_erreichbar"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/kotlin/com/finanzplaner/simulation/SimulationCalculatorTest.kt",
+      "source_location": "L60",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "simulation_simulationcalculatortest_simulationcalculatortest",
+      "target": "simulation_simulationcalculatortest_simulationcalculatortest_teilfreistellung_reduziert_die_gezahlte_steuer"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/kotlin/com/finanzplaner/simulation/SimulationCalculatorTest.kt",
+      "source_location": "L47",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "simulation_simulationcalculatortest_simulationcalculatortest",
+      "target": "simulation_simulationcalculatortest_simulationcalculatortest_thesaurierend_mit_vorabpauschale_erzeugt_steuer_und_mindert_endwert"
     },
     {
       "relation": "contains",
@@ -5613,9 +6520,9 @@
       "source_file": "frontend/package.json",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_package_dependencies",
-      "target": "frontend_package_dependencies_react_simple_maps",
-      "confidence_score": 1.0
+      "target": "frontend_package_dependencies_react_simple_maps"
     },
     {
       "relation": "contains",
@@ -5633,9 +6540,9 @@
       "source_file": "frontend/package.json",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_package_dependencies",
-      "target": "frontend_package_dependencies_world_atlas",
-      "confidence_score": 1.0
+      "target": "frontend_package_dependencies_world_atlas"
     },
     {
       "relation": "contains",
@@ -5673,9 +6580,9 @@
       "source_file": "frontend/package.json",
       "source_location": "L22",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_package_devdependencies",
-      "target": "frontend_package_devdependencies_types_react_simple_maps",
-      "confidence_score": 1.0
+      "target": "frontend_package_devdependencies_types_react_simple_maps"
     },
     {
       "relation": "contains",
@@ -5922,6 +6829,28 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "app_app",
+      "target": "components_tab_backdrop"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/app.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_app",
+      "target": "components_tab_backdrop_tabbackdrop"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/app.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_app",
       "target": "icons_index"
     },
     {
@@ -5995,6 +6924,28 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/app.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_app",
+      "target": "icons_index_iconmoon"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/app.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_app",
+      "target": "icons_index_iconsun"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/app.tsx",
       "source_location": "L2",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -6016,10 +6967,10 @@
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
       "source_file": "frontend/src/app/app.tsx",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_app_shell",
       "target": "app_provider_useapp"
     },
@@ -6100,6 +7051,16 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/provider.tsx",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "app_provider",
+      "target": "app_provider_careerfounding",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L9",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -6160,6 +7121,26 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/provider.tsx",
+      "source_location": "L91",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_provider",
+      "target": "app_provider_initialtheme"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/provider.tsx",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "app_provider",
+      "target": "app_provider_linksource",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L138",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -6175,6 +7156,16 @@
       "confidence_score": 1.0,
       "source": "app_provider",
       "target": "app_provider_tabid"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/provider.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_provider",
+      "target": "app_provider_theme"
     },
     {
       "relation": "contains",
@@ -6297,6 +7288,28 @@
       "target": "app_provider"
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/tab-backdrop.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tab_backdrop",
+      "target": "app_provider"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "app_provider"
+    },
+    {
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -6316,6 +7329,39 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "components_home_page_feature",
+      "target": "app_provider_tabid"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/tab-backdrop.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tab_backdrop",
+      "target": "app_provider_tabid"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "app_provider_tabid"
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L34",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card_tool",
       "target": "app_provider_tabid"
     },
     {
@@ -6531,6 +7577,28 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "app_provider_useapp"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L222",
+      "weight": 1.0,
+      "source": "components_tool_card_toolcard",
+      "target": "app_provider_useapp"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L7",
       "weight": 1.0,
@@ -6603,6 +7671,187 @@
       "confidence_score": 1.0,
       "source": "components_simulation_tab",
       "target": "app_provider_nextid"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/animated-number.tsx",
+      "source_location": "L116",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_animated_number",
+      "target": "components_animated_number_animatednumber"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/animated-number.tsx",
+      "source_location": "L94",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_animated_number",
+      "target": "components_animated_number_counter"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/animated-number.tsx",
+      "source_location": "L57",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_animated_number",
+      "target": "components_animated_number_parse"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/animated-number.tsx",
+      "source_location": "L45",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_animated_number",
+      "target": "components_animated_number_parsed"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/animated-number.tsx",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_animated_number",
+      "target": "components_animated_number_usecountup"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/animated-number.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_animated_number",
+      "target": "components_animated_number_useprefersreducedmotion"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_cashflow_tab",
+      "target": "components_animated_number"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_etf_tab",
+      "target": "components_animated_number"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "components_animated_number"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui-elements.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_ui_elements",
+      "target": "components_animated_number"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/animated-number.tsx",
+      "source_location": "L95",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_animated_number_counter",
+      "target": "components_animated_number_useprefersreducedmotion"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/animated-number.tsx",
+      "source_location": "L96",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_animated_number_counter",
+      "target": "components_animated_number_usecountup"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/animated-number.tsx",
+      "source_location": "L117",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_animated_number_animatednumber",
+      "target": "components_animated_number_parse"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_cashflow_tab",
+      "target": "components_animated_number_animatednumber"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_etf_tab",
+      "target": "components_animated_number_animatednumber"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "components_animated_number_animatednumber"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ui-elements.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_ui_elements",
+      "target": "components_animated_number_animatednumber"
     },
     {
       "relation": "imports_from",
@@ -6846,9 +8095,9 @@
       "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_country_breakdown",
-      "target": "icons_index",
-      "confidence_score": 1.0
+      "target": "icons_index"
     },
     {
       "relation": "imports_from",
@@ -6903,6 +8152,17 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "components_simulation_tab",
+      "target": "icons_index"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
       "target": "icons_index"
     },
     {
@@ -6989,6 +8249,16 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/components/icons/index.tsx",
+      "source_location": "L200",
+      "weight": 1.0,
+      "source": "icons_index",
+      "target": "icons_index_iconcar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/icons/index.tsx",
       "source_location": "L35",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -7069,11 +8339,31 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/components/icons/index.tsx",
+      "source_location": "L220",
+      "weight": 1.0,
+      "source": "icons_index",
+      "target": "icons_index_iconlink",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/icons/index.tsx",
       "source_location": "L26",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "icons_index",
       "target": "icons_index_iconlogo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/icons/index.tsx",
+      "source_location": "L63",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "icons_index",
+      "target": "icons_index_iconmoon"
     },
     {
       "relation": "contains",
@@ -7099,11 +8389,31 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/components/icons/index.tsx",
+      "source_location": "L209",
+      "weight": 1.0,
+      "source": "icons_index",
+      "target": "icons_index_iconrocket",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/icons/index.tsx",
       "source_location": "L44",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "icons_index",
       "target": "icons_index_iconshield"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/icons/index.tsx",
+      "source_location": "L55",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "icons_index",
+      "target": "icons_index_iconsun"
     },
     {
       "relation": "contains",
@@ -7216,6 +8526,17 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/components/icons/index.tsx",
+      "source_location": "L201",
+      "weight": 1.0,
+      "source": "icons_index_iconcar",
+      "target": "icons_index_base",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/icons/index.tsx",
       "source_location": "L36",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -7304,10 +8625,32 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/components/icons/index.tsx",
+      "source_location": "L221",
+      "weight": 1.0,
+      "source": "icons_index_iconlink",
+      "target": "icons_index_base",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/icons/index.tsx",
       "source_location": "L27",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "icons_index_iconlogo",
+      "target": "icons_index_base"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/icons/index.tsx",
+      "source_location": "L64",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "icons_index_iconmoon",
       "target": "icons_index_base"
     },
     {
@@ -7326,10 +8669,32 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/components/icons/index.tsx",
+      "source_location": "L210",
+      "weight": 1.0,
+      "source": "icons_index_iconrocket",
+      "target": "icons_index_base",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/icons/index.tsx",
       "source_location": "L45",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "icons_index_iconshield",
+      "target": "icons_index_base"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/icons/index.tsx",
+      "source_location": "L56",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "icons_index_iconsun",
       "target": "icons_index_base"
     },
     {
@@ -7380,6 +8745,17 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "components_simulation_tab",
+      "target": "icons_index_iconhome",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L2",
       "weight": 1.0,
@@ -7424,11 +8800,33 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "icons_index_iconchart"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L2",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "components_home_page",
+      "target": "icons_index_iconbriefcase"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
       "target": "icons_index_iconbriefcase"
     },
     {
@@ -7446,11 +8844,33 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "icons_index_iconflow"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L2",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "components_home_page",
+      "target": "icons_index_iconglobe"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
       "target": "icons_index_iconglobe"
     },
     {
@@ -7473,6 +8893,17 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "components_home_page",
+      "target": "icons_index_iconwallet"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
       "target": "icons_index_iconwallet"
     },
     {
@@ -7567,6 +8998,17 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "icons_index_iconarrowright"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/features/career/components/career-tab.tsx",
       "source_location": "L5",
       "weight": 1.0,
@@ -7644,12 +9086,78 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "components_simulation_tab",
+      "target": "icons_index_iconcar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/career-tab.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "components_career_tab",
+      "target": "icons_index_iconrocket",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "components_simulation_tab",
+      "target": "icons_index_iconrocket",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/career-tab.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "components_career_tab",
+      "target": "icons_index_iconlink",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "components_cashflow_tab",
+      "target": "icons_index_iconlink",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "components_simulation_tab",
+      "target": "icons_index_iconlink",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_country_breakdown",
-      "target": "icons_index_flagbadge",
-      "confidence_score": 1.0
+      "target": "icons_index_flagbadge"
     },
     {
       "relation": "imports",
@@ -7661,6 +9169,76 @@
       "confidence_score": 1.0,
       "source": "components_etf_tab",
       "target": "icons_index_flagbadge"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/tab-backdrop.tsx",
+      "source_location": "L55",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tab_backdrop",
+      "target": "components_tab_backdrop_careerscene"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/tab-backdrop.tsx",
+      "source_location": "L97",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tab_backdrop",
+      "target": "components_tab_backdrop_cashflowscene"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/tab-backdrop.tsx",
+      "source_location": "L163",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tab_backdrop",
+      "target": "components_tab_backdrop_depotscene"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/tab-backdrop.tsx",
+      "source_location": "L124",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tab_backdrop",
+      "target": "components_tab_backdrop_etfscene"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/tab-backdrop.tsx",
+      "source_location": "L217",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tab_backdrop",
+      "target": "components_tab_backdrop_scenes"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/tab-backdrop.tsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tab_backdrop",
+      "target": "components_tab_backdrop_simscene"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/tab-backdrop.tsx",
+      "source_location": "L225",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tab_backdrop",
+      "target": "components_tab_backdrop_tabbackdrop"
     },
     {
       "relation": "imports_from",
@@ -7926,9 +9504,31 @@
       "source_file": "frontend/src/features/career/components/career-tab.tsx",
       "source_location": "L7",
       "weight": 1.0,
+      "source": "components_career_tab",
+      "target": "types_index_goal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/career-tab.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
       "confidence_score": 1.0,
       "source": "components_career_tab",
       "target": "types_index_job"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/career-tab.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "components_career_tab",
+      "target": "types_index_simulationinput",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -8042,6 +9642,28 @@
       "confidence_score": 1.0,
       "source": "components_cashflow_tab",
       "target": "components_cashflow_tab_sankeynode"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "components_cashflow_tab",
+      "target": "types_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "components_cashflow_tab",
+      "target": "types_index_simulationinput",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -8738,9 +10360,9 @@
       "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_country_breakdown",
-      "target": "components_country_breakdown_countrybreakdown",
-      "confidence_score": 1.0
+      "target": "components_country_breakdown_countrybreakdown"
     },
     {
       "relation": "contains",
@@ -8748,9 +10370,9 @@
       "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
       "source_location": "L70",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_country_breakdown",
-      "target": "components_country_breakdown_countrycolumn",
-      "confidence_score": 1.0
+      "target": "components_country_breakdown_countrycolumn"
     },
     {
       "relation": "contains",
@@ -8758,9 +10380,9 @@
       "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_country_breakdown",
-      "target": "components_country_breakdown_row",
-      "confidence_score": 1.0
+      "target": "components_country_breakdown_row"
     },
     {
       "relation": "imports_from",
@@ -8769,9 +10391,9 @@
       "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_country_breakdown",
-      "target": "types_index",
-      "confidence_score": 1.0
+      "target": "types_index"
     },
     {
       "relation": "imports",
@@ -8780,9 +10402,9 @@
       "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_country_breakdown",
-      "target": "types_index_displayregion",
-      "confidence_score": 1.0
+      "target": "types_index_displayregion"
     },
     {
       "relation": "imports_from",
@@ -8791,9 +10413,9 @@
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_etf_tab",
-      "target": "components_country_breakdown",
-      "confidence_score": 1.0
+      "target": "components_country_breakdown"
     },
     {
       "relation": "imports",
@@ -8802,9 +10424,9 @@
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_etf_tab",
-      "target": "components_country_breakdown_countrybreakdown",
-      "confidence_score": 1.0
+      "target": "components_country_breakdown_countrybreakdown"
     },
     {
       "relation": "contains",
@@ -8812,9 +10434,9 @@
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_etf_tab",
-      "target": "components_etf_tab_counteinzelwerte",
-      "confidence_score": 1.0
+      "target": "components_etf_tab_counteinzelwerte"
     },
     {
       "relation": "contains",
@@ -8862,9 +10484,9 @@
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_etf_tab",
-      "target": "components_etf_tab_intde",
-      "confidence_score": 1.0
+      "target": "components_etf_tab_intde"
     },
     {
       "relation": "contains",
@@ -8882,9 +10504,9 @@
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L278",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_etf_tab",
-      "target": "components_etf_tab_planstat",
-      "confidence_score": 1.0
+      "target": "components_etf_tab_planstat"
     },
     {
       "relation": "contains",
@@ -8892,9 +10514,9 @@
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L291",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_etf_tab",
-      "target": "components_etf_tab_portfoliopanel",
-      "confidence_score": 1.0
+      "target": "components_etf_tab_portfoliopanel"
     },
     {
       "relation": "contains",
@@ -8933,9 +10555,9 @@
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_etf_tab",
-      "target": "components_plan_projection",
-      "confidence_score": 1.0
+      "target": "components_plan_projection"
     },
     {
       "relation": "imports",
@@ -8944,9 +10566,9 @@
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_etf_tab",
-      "target": "components_plan_projection_planprojection",
-      "confidence_score": 1.0
+      "target": "components_plan_projection_planprojection"
     },
     {
       "relation": "imports_from",
@@ -8955,9 +10577,9 @@
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_etf_tab",
-      "target": "components_world_map",
-      "confidence_score": 1.0
+      "target": "components_world_map"
     },
     {
       "relation": "imports",
@@ -8966,9 +10588,9 @@
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_etf_tab",
-      "target": "components_world_map_portfolioworldmap",
-      "confidence_score": 1.0
+      "target": "components_world_map_portfolioworldmap"
     },
     {
       "relation": "imports_from",
@@ -9065,9 +10687,9 @@
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L170",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_etf_tab_etftab",
-      "target": "components_etf_tab_counteinzelwerte",
-      "confidence_score": 1.0
+      "target": "components_etf_tab_counteinzelwerte"
     },
     {
       "relation": "calls",
@@ -9076,9 +10698,9 @@
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L229",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_etf_tab_plandetail",
-      "target": "components_etf_tab_counteinzelwerte",
-      "confidence_score": 1.0
+      "target": "components_etf_tab_counteinzelwerte"
     },
     {
       "relation": "calls",
@@ -9087,9 +10709,9 @@
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L258",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_etf_tab_plandetail",
-      "target": "components_etf_tab_intde",
-      "confidence_score": 1.0
+      "target": "components_etf_tab_intde"
     },
     {
       "relation": "calls",
@@ -9098,9 +10720,9 @@
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L307",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_etf_tab_portfoliopanel",
-      "target": "components_etf_tab_intde",
-      "confidence_score": 1.0
+      "target": "components_etf_tab_intde"
     },
     {
       "relation": "contains",
@@ -9108,9 +10730,9 @@
       "source_file": "frontend/src/features/etf/components/plan-projection.tsx",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_plan_projection",
-      "target": "components_plan_projection_eur",
-      "confidence_score": 1.0
+      "target": "components_plan_projection_eur"
     },
     {
       "relation": "contains",
@@ -9118,9 +10740,9 @@
       "source_file": "frontend/src/features/etf/components/plan-projection.tsx",
       "source_location": "L25",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_plan_projection",
-      "target": "components_plan_projection_planprojection",
-      "confidence_score": 1.0
+      "target": "components_plan_projection_planprojection"
     },
     {
       "relation": "contains",
@@ -9128,9 +10750,9 @@
       "source_file": "frontend/src/features/etf/components/plan-projection.tsx",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_plan_projection",
-      "target": "components_plan_projection_tooltipstyle",
-      "confidence_score": 1.0
+      "target": "components_plan_projection_tooltipstyle"
     },
     {
       "relation": "calls",
@@ -9139,9 +10761,9 @@
       "source_file": "frontend/src/features/etf/components/plan-projection.tsx",
       "source_location": "L75",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_plan_projection_planprojection",
-      "target": "components_plan_projection_eur",
-      "confidence_score": 1.0
+      "target": "components_plan_projection_eur"
     },
     {
       "relation": "contains",
@@ -9149,9 +10771,9 @@
       "source_file": "frontend/src/features/etf/components/world-map.tsx",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_world_map",
-      "target": "components_world_map_norm",
-      "confidence_score": 1.0
+      "target": "components_world_map_norm"
     },
     {
       "relation": "contains",
@@ -9159,9 +10781,9 @@
       "source_file": "frontend/src/features/etf/components/world-map.tsx",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_world_map",
-      "target": "components_world_map_portfolioworldmap",
-      "confidence_score": 1.0
+      "target": "components_world_map_portfolioworldmap"
     },
     {
       "relation": "contains",
@@ -9169,9 +10791,9 @@
       "source_file": "frontend/src/features/etf/components/world-map.tsx",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_world_map",
-      "target": "components_world_map_tip",
-      "confidence_score": 1.0
+      "target": "components_world_map_tip"
     },
     {
       "relation": "imports_from",
@@ -9180,9 +10802,9 @@
       "source_file": "frontend/src/features/etf/components/world-map.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_world_map",
-      "target": "types_index",
-      "confidence_score": 1.0
+      "target": "types_index"
     },
     {
       "relation": "imports",
@@ -9191,9 +10813,9 @@
       "source_file": "frontend/src/features/etf/components/world-map.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_world_map",
-      "target": "types_index_displayregion",
-      "confidence_score": 1.0
+      "target": "types_index_displayregion"
     },
     {
       "relation": "contains",
@@ -9234,6 +10856,26 @@
       "confidence_score": 1.0,
       "source": "components_home_page",
       "target": "components_home_page_homepage"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_home_page",
+      "target": "components_home_page_section_scenes"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_home_page",
+      "target": "components_home_page_useactivesection"
     },
     {
       "relation": "imports_from",
@@ -9313,6 +10955,72 @@
       "target": "components_illustrations_herovisual"
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_home_page",
+      "target": "components_market_canvas"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_home_page",
+      "target": "components_market_canvas_marketcanvas"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_home_page",
+      "target": "components_tool_card"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_home_page",
+      "target": "components_tool_card_toolcard"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_home_page",
+      "target": "components_tool_card_tools"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_home_page_homepage",
+      "target": "components_home_page_useactivesection"
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/features/home/components/illustrations.tsx",
@@ -9381,6 +11089,737 @@
       "confidence_score": 1.0,
       "source": "components_illustrations",
       "target": "components_illustrations_herovisual"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "components_illustrations"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "components_illustrations_artsimulation"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "components_illustrations_artcareer"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "components_illustrations_artcashflow"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "components_illustrations_artetf"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "components_illustrations_artdepot"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L47",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_candle"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_clamp"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L91",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_ctx2d"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_easeio"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L100",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_grid"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_lerp"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L63",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_makecandles"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L79",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_makedata"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L54",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_makeseries"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L437",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_marketcanvas"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L29",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_noise"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L38",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_pal"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L437",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_readpalette"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_readrgb"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_rgb"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_rgba"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L143",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_roundrectbottom"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L133",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_roundrecttop"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L206",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_scenearea"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L291",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_scenebars"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L322",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_scenecandle"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L89",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_scenedata"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L156",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_scenehero"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L382",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_sceneline"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L430",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_scenes"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L244",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_scenestep"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L122",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_smoothpath"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L381",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas",
+      "target": "components_market_canvas_ticker_syms"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L69",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_makecandles",
+      "target": "components_market_canvas_clamp"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L58",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_makeseries",
+      "target": "components_market_canvas_clamp"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L332",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_scenecandle",
+      "target": "components_market_canvas_clamp"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L439",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_readpalette",
+      "target": "components_market_canvas_readrgb"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L102",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_grid",
+      "target": "components_market_canvas_rgba"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L299",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_scenebars",
+      "target": "components_market_canvas_rgba"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L355",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_scenecandle",
+      "target": "components_market_canvas_rgba"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L169",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_scenehero",
+      "target": "components_market_canvas_rgba"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L422",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_sceneline",
+      "target": "components_market_canvas_rgba"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L266",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_scenestep",
+      "target": "components_market_canvas_rgba"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L67",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_makecandles",
+      "target": "components_market_canvas_noise"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L58",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_makeseries",
+      "target": "components_market_canvas_noise"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L332",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_scenecandle",
+      "target": "components_market_canvas_noise"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L421",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_sceneline",
+      "target": "components_market_canvas_noise"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L81",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_makedata",
+      "target": "components_market_canvas_makeseries"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L84",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_makedata",
+      "target": "components_market_canvas_makecandles"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L208",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_scenearea",
+      "target": "components_market_canvas_grid"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L293",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_scenebars",
+      "target": "components_market_canvas_grid"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L324",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_scenecandle",
+      "target": "components_market_canvas_grid"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L158",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_scenehero",
+      "target": "components_market_canvas_grid"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L384",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_sceneline",
+      "target": "components_market_canvas_grid"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L246",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_scenestep",
+      "target": "components_market_canvas_grid"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L313",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_scenebars",
+      "target": "components_market_canvas_roundrecttop"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L316",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_scenebars",
+      "target": "components_market_canvas_roundrectbottom"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/market-canvas.tsx",
+      "source_location": "L452",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_market_canvas_marketcanvas",
+      "target": "components_market_canvas_readpalette"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L49",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "components_tool_card_compound"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "components_tool_card_euro0"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "components_tool_card_fmteur"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "components_tool_card_fmtpct"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "components_tool_card_kpi"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "components_tool_card_pill"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "components_tool_card_subtone"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L33",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "components_tool_card_tool"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L29",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "components_tool_card_toolbuild"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L221",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "components_tool_card_toolcard"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L59",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "components_tool_card_tools"
     },
     {
       "relation": "contains",
@@ -9515,11 +11954,71 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "components_simulation_tab",
+      "target": "components_simulation_tab_goal_icons",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L658",
+      "weight": 1.0,
+      "source": "components_simulation_tab",
+      "target": "components_simulation_tab_goal_meta",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L664",
+      "weight": 1.0,
+      "source": "components_simulation_tab",
+      "target": "components_simulation_tab_goal_presets",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L671",
+      "weight": 1.0,
+      "source": "components_simulation_tab",
+      "target": "components_simulation_tab_goalssection",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
       "source_location": "L489",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "components_simulation_tab",
       "target": "components_simulation_tab_milestones"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L687",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_simulation_tab",
+      "target": "components_simulation_tab_portfoliochart"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L647",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_simulation_tab",
+      "target": "components_simulation_tab_portfoliotooltip"
     },
     {
       "relation": "contains",
@@ -9581,6 +12080,39 @@
       "confidence_score": 1.0,
       "source": "components_simulation_tab",
       "target": "types_index"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "components_simulation_tab",
+      "target": "types_index_goal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "components_simulation_tab",
+      "target": "types_index_goalicon",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "components_simulation_tab",
+      "target": "types_index_goaltype",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports",
@@ -9697,6 +12229,17 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L688",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_simulation_tab_portfoliochart",
+      "target": "components_simulation_tab_usechartdata"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
       "source_location": "L601",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -9709,9 +12252,9 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L643",
+      "source_location": "L662",
       "weight": 1.0,
-      "source": "components_simulation_tab_wealthchart",
+      "source": "components_simulation_tab_portfoliotooltip",
       "target": "utils_format_fmt"
     },
     {
@@ -9720,9 +12263,9 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L715",
+      "source_location": "L753",
       "weight": 1.0,
-      "source": "components_simulation_tab_breakdownchart",
+      "source": "components_simulation_tab_portfoliochart",
       "target": "utils_format_fmt"
     },
     {
@@ -9814,6 +12357,46 @@
       "confidence_score": 1.0,
       "source": "types_index",
       "target": "types_index_etfplan"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/types/index.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "types_index",
+      "target": "types_index_goal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/types/index.ts",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "types_index",
+      "target": "types_index_goalicon",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/types/index.ts",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "types_index",
+      "target": "types_index_goalprogress",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/types/index.ts",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "types_index",
+      "target": "types_index_goaltype",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -10046,6 +12629,28 @@
       "target": "utils_format_rowlabel"
     },
     {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L715",
+      "weight": 1.0,
+      "source": "components_simulation_tab_breakdownchart",
+      "target": "utils_format_fmt"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
+      "source_location": "L643",
+      "weight": 1.0,
+      "source": "components_simulation_tab_wealthchart",
+      "target": "utils_format_fmt"
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/tsconfig.json",
@@ -10201,9 +12806,9 @@
       "source_file": "frontend/tsconfig.json",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_tsconfig_compileroptions",
-      "target": "frontend_tsconfig_compileroptions_resolvejsonmodule",
-      "confidence_score": 1.0
+      "target": "frontend_tsconfig_compileroptions_resolvejsonmodule"
     },
     {
       "relation": "contains",
@@ -10318,6 +12923,86 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "PRODUCT.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "product",
+      "target": "product_product"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PRODUCT.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "product_product",
+      "target": "product_accessibility_inclusion"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PRODUCT.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "product_product",
+      "target": "product_anti_references"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PRODUCT.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "product_product",
+      "target": "product_brand_personality"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PRODUCT.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "product_product",
+      "target": "product_design_principles"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PRODUCT.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "product_product",
+      "target": "product_product_purpose"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PRODUCT.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "product_product",
+      "target": "product_register"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "PRODUCT.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "product_product",
+      "target": "product_users"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "README.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -10424,5 +13109,5 @@
       "source_file": "js/etf/region-picker.js"
     }
   ],
-  "built_at_commit": "0c436531fb66c427529b9bb8829ee7ef5f3743c7"
+  "built_at_commit": "671998653b4f99531e152b1ed1a892384d700d67"
 }

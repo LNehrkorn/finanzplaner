@@ -1,6 +1,6 @@
 import { AppProvider, useApp, type TabId } from "./provider";
 import { TabBackdrop } from "@/components/tab-backdrop";
-import { IconBriefcase, IconChart, IconFlow, IconGlobe, IconHome, IconLogo, IconWallet } from "@/components/icons";
+import { IconBriefcase, IconChart, IconFlow, IconGlobe, IconHome, IconLogo, IconMoon, IconSun, IconWallet } from "@/components/icons";
 import { HomePage } from "@/features/home/components/home-page";
 import { SimulationTab } from "@/features/simulation/components/simulation-tab";
 import { CareerTab } from "@/features/career/components/career-tab";
@@ -18,7 +18,8 @@ const TABS: { id: TabId; icon: React.ReactNode; label: string }[] = [
 ];
 
 function Shell() {
-  const { tab, setTab } = useApp();
+  const { tab, setTab, theme, toggleTheme } = useApp();
+  const dark = theme === "dark";
 
   return (
     <div className="app">
@@ -41,6 +42,16 @@ function Shell() {
             </button>
           ))}
         </div>
+
+        <button
+          className="theme-toggle"
+          onClick={toggleTheme}
+          aria-label={dark ? "Helles Design aktivieren" : "Dunkles Design aktivieren"}
+          aria-pressed={dark}
+        >
+          {dark ? <IconSun size={18} /> : <IconMoon size={18} />}
+          <span>{dark ? "Helles Design" : "Dunkles Design"}</span>
+        </button>
 
         <div className="rail-foot">Vereinfachte Schätzungen —<br />keine Anlageberatung.</div>
       </nav>

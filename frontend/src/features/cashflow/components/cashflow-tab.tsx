@@ -1,7 +1,9 @@
+import { useEffect } from "react";
 import { fmtFull } from "@/utils/format";
 import { AnimatedNumber } from "@/components/animated-number";
-import { IconTransfer } from "@/components/icons";
+import { IconLink, IconTransfer } from "@/components/icons";
 import { nextId, useApp, type BudgetItem } from "@/app/provider";
+import type { SimulationInput } from "@/types";
 
 const CAT_COLORS = ["#0284c7", "#7c3aed", "#db2777", "#ea580c", "#dc2626", "#ca8a04", "#4f46e5", "#0d9488"];
 
@@ -10,7 +12,7 @@ function fmtPct(n: number): string {
 }
 
 export function CashflowTab() {
-  const { budget, setBudget, setSimInput, setTab } = useApp();
+  const { budget, setBudget, setSimInput, setTab, linkSource, setLinkSource } = useApp();
 
   const totalInc = budget.incomes.reduce((s, i) => s + i.amount, 0);
   const totalExp = budget.expenses.reduce((s, e) => s + e.amount, 0);
@@ -38,17 +40,24 @@ export function CashflowTab() {
       [kind]: [...prev[kind], { id: nextId(), label: kind === "incomes" ? "Neue Einnahme" : "Neue Ausgabe", amount: 0 }],
     }));
 
-  function transferSavings() {
-    if (savings <= 0) return;
+  function buildSim(prev: SimulationInput): SimulationInput {
     const etfAmount = Math.round(savings * 0.8);
     const tgAmt = savings - etfAmount;
-    setSimInput((prev) =>
-      prev
-        ? { ...prev, netSalary: totalInc, savingsRate: savings, etfAmount, hasTg: tgAmt > 0, tgAmount: tgAmt }
-        : prev
-    );
+    return { ...prev, netSalary: totalInc, savingsRate: savings, etfAmount, hasTg: tgAmt > 0, tgAmount: tgAmt };
+  }
+
+  function transferSavings() {
+    if (savings <= 0) return;
+    setSimInput((prev) => (prev ? buildSim(prev) : prev));
     setTab("sim");
   }
+
+  // Live-Verknüpfung: Sparrate/Netto bei jeder Cashflow-Änderung in die Simulation spiegeln.
+  useEffect(() => {
+    if (linkSource !== "cashflow" || savings <= 0) return;
+    setSimInput((prev) => (prev ? buildSim(prev) : prev));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [budget, linkSource, savings, totalInc]);
 
   return (
     <div>
@@ -92,8 +101,18 @@ export function CashflowTab() {
           <button className="btn primary" onClick={transferSavings} disabled={savings <= 0}>
             <IconTransfer size={15} /> Sparrate in Simulation
           </button>
-          <div className="hint" style={{ textAlign: "center", marginTop: -6 }}>
-            Überträgt die berechnete Sparrate
+          <button
+            className={`btn ${linkSource === "cashflow" ? "primary" : "ghost-accent"}`}
+            style={{ marginTop: 8 }}
+            disabled={savings <= 0 && linkSource !== "cashflow"}
+            onClick={() => setLinkSource(linkSource === "cashflow" ? "none" : "cashflow")}
+          >
+            <IconLink size={15} /> {linkSource === "cashflow" ? "Verknüpft — trennen" : "Live mit Simulation verknüpfen"}
+          </button>
+          <div className="hint" style={{ textAlign: "center", marginTop: -2 }}>
+            {linkSource === "cashflow"
+              ? "Sparrate fließt automatisch in die Simulation."
+              : "Überträgt die berechnete Sparrate — einmalig oder live."}
           </div>
         </aside>
 

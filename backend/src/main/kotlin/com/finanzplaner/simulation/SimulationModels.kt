@@ -29,6 +29,10 @@ data class SimulationInput(
     val taxEnabled: Boolean = false,
     val usePauschbetrag: Boolean = true,
     val pauschbetrag: Double = 1000.0,
+    val teilfreistellung: Boolean = false, // 30 % Teilfreistellung fuer Aktien-ETFs
+    val vorabpauschale: Boolean = false,   // jaehrliche Vorabpauschale einberechnen
+    val basiszins: Double = 2.53,          // Basiszins fuer die Vorabpauschale (% p.a.)
+    val goals: List<Goal> = emptyList(),   // Sparziele, grosse Kaeufe und Gruendungen
 )
 
 data class Stage(
@@ -38,11 +42,35 @@ data class Stage(
     val tgAmount: Double,
 )
 
+/**
+ * Sparziel, grosser Kauf oder Firmengruendung.
+ *
+ * - [type] = "target":   reines Sparziel — es wird ermittelt, wann das Gesamtvermoegen [amount] erreicht.
+ * - [type] = "purchase": einmaliger Kauf — im Jahr [year] wird [amount] dem Vermoegen entnommen (Geld weg).
+ * - [type] = "business": Gruendung — im Jahr [year] wird [amount] entnommen und waechst danach mit
+ *                        [annualReturn] % p.a. als eigener Firmenwert weiter (zaehlt zum Gesamtvermoegen).
+ */
+data class Goal(
+    val id: Int,
+    val name: String,
+    val type: String,                  // "target" | "purchase" | "business"
+    val icon: String = "custom",       // "haus" | "auto" | "business" | "target" | "custom"
+    val amount: Double,
+    val year: Int = 0,                 // Ereignisjahr (purchase/business)
+    val annualReturn: Double = 0.0,    // nur business: Firmen-Rendite % p.a.
+)
+
+data class GoalProgress(
+    val id: Int,
+    val reachedMonth: Int?,            // erster Monat, in dem das Ziel erreicht wurde; null = nicht erreicht
+)
+
 data class SimulationRow(
     val month: Int,          // absoluter Monat (0 = Start)
     val yr: Double,          // month / 12
     val etf: Double,
     val tg: Double,
+    val biz: Double,         // Summe der Firmenwerte (Gruendungen)
     val inv: Double,
     val div: Double,
     val withdrawn: Double,
@@ -59,4 +87,5 @@ data class SimulationResult(
     val tgCapMonth: Int? = null,
     val divGoalMonth: Int? = null,
     val targetWealthMonth: Int? = null,
+    val goalProgress: List<GoalProgress> = emptyList(),
 )
