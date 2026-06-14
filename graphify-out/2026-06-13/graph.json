@@ -1705,7 +1705,7 @@
       "source_file": "frontend/src/app/app.tsx",
       "source_location": "L1",
       "id": "app_app",
-      "community": 20,
+      "community": 5,
       "norm_label": "app.tsx"
     },
     {
@@ -1714,7 +1714,7 @@
       "source_file": "frontend/src/app/app.tsx",
       "source_location": "L10",
       "id": "app_app_tabs",
-      "community": 20,
+      "community": 5,
       "norm_label": "tabs"
     },
     {
@@ -1723,7 +1723,7 @@
       "source_file": "frontend/src/app/app.tsx",
       "source_location": "L19",
       "id": "app_app_shell",
-      "community": 20,
+      "community": 5,
       "norm_label": "shell()"
     },
     {
@@ -1732,7 +1732,7 @@
       "source_file": "frontend/src/app/app.tsx",
       "source_location": "L59",
       "id": "app_app_app",
-      "community": 20,
+      "community": 5,
       "norm_label": "app()"
     },
     {
@@ -1741,7 +1741,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L1",
       "id": "app_provider",
-      "community": 5,
+      "community": 1,
       "norm_label": "provider.tsx"
     },
     {
@@ -1750,7 +1750,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L6",
       "id": "app_provider_tabid",
-      "community": 5,
+      "community": 20,
       "norm_label": "tabid"
     },
     {
@@ -1759,7 +1759,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L9",
       "id": "app_provider_careerstage",
-      "community": 1,
+      "community": 3,
       "norm_label": "careerstage"
     },
     {
@@ -1768,7 +1768,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L18",
       "id": "app_provider_careerstate",
-      "community": 5,
+      "community": 1,
       "norm_label": "careerstate"
     },
     {
@@ -1786,7 +1786,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L32",
       "id": "app_provider_budgetstate",
-      "community": 5,
+      "community": 1,
       "norm_label": "budgetstate"
     },
     {
@@ -1795,7 +1795,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L38",
       "id": "app_provider_etfuistate",
-      "community": 5,
+      "community": 1,
       "norm_label": "etfuistate"
     },
     {
@@ -1804,7 +1804,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L46",
       "id": "app_provider_appstate",
-      "community": 5,
+      "community": 1,
       "norm_label": "appstate"
     },
     {
@@ -1813,7 +1813,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L67",
       "id": "app_provider_ctx",
-      "community": 5,
+      "community": 1,
       "norm_label": "ctx"
     },
     {
@@ -1822,7 +1822,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L69",
       "id": "app_provider_useapp",
-      "community": 20,
+      "community": 5,
       "norm_label": "useapp()"
     },
     {
@@ -1831,7 +1831,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L76",
       "id": "app_provider_clampreturn",
-      "community": 5,
+      "community": 1,
       "norm_label": "clampreturn()"
     },
     {
@@ -1840,7 +1840,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L81",
       "id": "app_provider_clampdividend",
-      "community": 5,
+      "community": 1,
       "norm_label": "clampdividend()"
     },
     {
@@ -1849,7 +1849,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L86",
       "id": "app_provider_appprovider",
-      "community": 5,
+      "community": 1,
       "norm_label": "appprovider()"
     },
     {
@@ -1858,7 +1858,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L138",
       "id": "app_provider_nextid",
-      "community": 1,
+      "community": 3,
       "norm_label": "nextid()"
     },
     {
@@ -2227,7 +2227,7 @@
       "source_file": "frontend/src/features/career/components/career-tab.tsx",
       "source_location": "L1",
       "id": "components_career_tab",
-      "community": 1,
+      "community": 3,
       "norm_label": "career-tab.tsx"
     },
     {
@@ -2236,7 +2236,7 @@
       "source_file": "frontend/src/features/career/components/career-tab.tsx",
       "source_location": "L9",
       "id": "components_career_tab_careertab",
-      "community": 20,
+      "community": 5,
       "norm_label": "careertab()"
     },
     {
@@ -2506,7 +2506,7 @@
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L10",
       "id": "components_etf_tab_etftab",
-      "community": 20,
+      "community": 5,
       "norm_label": "etftab()"
     },
     {
@@ -2582,10 +2582,19 @@
       "norm_label": "home-page.tsx"
     },
     {
+      "label": "Feature",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L23",
+      "id": "components_home_page_feature",
+      "community": 20,
+      "norm_label": "feature"
+    },
+    {
       "label": "FEATURES",
       "file_type": "code",
       "source_file": "frontend/src/features/home/components/home-page.tsx",
-      "source_location": "L13",
+      "source_location": "L36",
       "id": "components_home_page_features",
       "community": 20,
       "norm_label": "features"
@@ -2594,10 +2603,91 @@
       "label": "HomePage()",
       "file_type": "code",
       "source_file": "frontend/src/features/home/components/home-page.tsx",
-      "source_location": "L46",
+      "source_location": "L139",
       "id": "components_home_page_homepage",
-      "community": 20,
+      "community": 5,
       "norm_label": "homepage()"
+    },
+    {
+      "label": "FeatureDetail()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L274",
+      "id": "components_home_page_featuredetail",
+      "community": 20,
+      "norm_label": "featuredetail()"
+    },
+    {
+      "label": "illustrations.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/illustrations.tsx",
+      "source_location": "L1",
+      "id": "components_illustrations",
+      "community": 20,
+      "norm_label": "illustrations.tsx"
+    },
+    {
+      "label": "HeroVisual()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/illustrations.tsx",
+      "source_location": "L8",
+      "id": "components_illustrations_herovisual",
+      "community": 20,
+      "norm_label": "herovisual()"
+    },
+    {
+      "label": "HeroSparkline()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/illustrations.tsx",
+      "source_location": "L80",
+      "id": "components_illustrations_herosparkline",
+      "community": 20,
+      "norm_label": "herosparkline()"
+    },
+    {
+      "label": "ArtSimulation()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/illustrations.tsx",
+      "source_location": "L130",
+      "id": "components_illustrations_artsimulation",
+      "community": 20,
+      "norm_label": "artsimulation()"
+    },
+    {
+      "label": "ArtCareer()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/illustrations.tsx",
+      "source_location": "L170",
+      "id": "components_illustrations_artcareer",
+      "community": 20,
+      "norm_label": "artcareer()"
+    },
+    {
+      "label": "ArtCashflow()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/illustrations.tsx",
+      "source_location": "L207",
+      "id": "components_illustrations_artcashflow",
+      "community": 20,
+      "norm_label": "artcashflow()"
+    },
+    {
+      "label": "ArtEtf()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/illustrations.tsx",
+      "source_location": "L240",
+      "id": "components_illustrations_artetf",
+      "community": 20,
+      "norm_label": "artetf()"
+    },
+    {
+      "label": "ArtDepot()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/illustrations.tsx",
+      "source_location": "L269",
+      "id": "components_illustrations_artdepot",
+      "community": 20,
+      "norm_label": "artdepot()"
     },
     {
       "label": "index.ts",
@@ -2641,7 +2731,7 @@
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
       "source_location": "L22",
       "id": "components_simulation_tab_simulationtab",
-      "community": 20,
+      "community": 3,
       "norm_label": "simulationtab()"
     },
     {
@@ -2731,7 +2821,7 @@
       "source_file": "frontend/src/main.tsx",
       "source_location": "L1",
       "id": "src_main",
-      "community": 20,
+      "community": 5,
       "norm_label": "main.tsx"
     },
     {
@@ -2758,7 +2848,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L12",
       "id": "types_index_simulationinput",
-      "community": 5,
+      "community": 1,
       "norm_label": "simulationinput"
     },
     {
@@ -2785,7 +2875,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L63",
       "id": "types_index_etf",
-      "community": 3,
+      "community": 1,
       "norm_label": "etf"
     },
     {
@@ -2794,7 +2884,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L77",
       "id": "types_index_etfbounds",
-      "community": 5,
+      "community": 1,
       "norm_label": "etfbounds"
     },
     {
@@ -2839,7 +2929,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L112",
       "id": "types_index_simplealloc",
-      "community": 5,
+      "community": 1,
       "norm_label": "simplealloc"
     },
     {
@@ -2848,7 +2938,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L118",
       "id": "types_index_regionweight",
-      "community": 5,
+      "community": 1,
       "norm_label": "regionweight"
     },
     {
@@ -2920,7 +3010,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L178",
       "id": "types_index_holding",
-      "community": 3,
+      "community": 1,
       "norm_label": "holding"
     },
     {
@@ -5576,9 +5666,9 @@
       "source_file": "frontend/src/app/app.tsx",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_app",
-      "target": "components_home_page",
-      "confidence_score": 1.0
+      "target": "components_home_page"
     },
     {
       "relation": "imports",
@@ -5587,9 +5677,9 @@
       "source_file": "frontend/src/app/app.tsx",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_app",
-      "target": "components_home_page_homepage",
-      "confidence_score": 1.0
+      "target": "components_home_page_homepage"
     },
     {
       "relation": "imports_from",
@@ -5675,9 +5765,9 @@
       "source_file": "frontend/src/app/app.tsx",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_app",
-      "target": "icons_index_iconhome",
-      "confidence_score": 1.0
+      "target": "icons_index_iconhome"
     },
     {
       "relation": "imports",
@@ -5981,9 +6071,9 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
-      "target": "app_provider",
-      "confidence_score": 1.0
+      "target": "app_provider"
     },
     {
       "relation": "imports_from",
@@ -6003,7 +6093,18 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
+      "target": "app_provider_tabid"
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "components_home_page_feature",
       "target": "app_provider_tabid",
       "confidence_score": 1.0
     },
@@ -6179,9 +6280,9 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
-      "target": "app_provider_useapp",
-      "confidence_score": 1.0
+      "target": "app_provider_useapp"
     },
     {
       "relation": "calls",
@@ -6557,7 +6658,18 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
+      "target": "icons_index"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/illustrations.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "components_illustrations",
       "target": "icons_index",
       "confidence_score": 1.0
     },
@@ -6628,9 +6740,9 @@
       "source_file": "frontend/src/components/icons/index.tsx",
       "source_location": "L52",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "icons_index",
-      "target": "icons_index_iconbolt",
-      "confidence_score": 1.0
+      "target": "icons_index_iconbolt"
     },
     {
       "relation": "contains",
@@ -6708,9 +6820,9 @@
       "source_file": "frontend/src/components/icons/index.tsx",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "icons_index",
-      "target": "icons_index_iconhome",
-      "confidence_score": 1.0
+      "target": "icons_index_iconhome"
     },
     {
       "relation": "contains",
@@ -6768,9 +6880,9 @@
       "source_file": "frontend/src/components/icons/index.tsx",
       "source_location": "L44",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "icons_index",
-      "target": "icons_index_iconshield",
-      "confidence_score": 1.0
+      "target": "icons_index_iconshield"
     },
     {
       "relation": "contains",
@@ -6852,9 +6964,9 @@
       "source_file": "frontend/src/components/icons/index.tsx",
       "source_location": "L53",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "icons_index_iconbolt",
-      "target": "icons_index_base",
-      "confidence_score": 1.0
+      "target": "icons_index_base"
     },
     {
       "relation": "calls",
@@ -6940,9 +7052,9 @@
       "source_file": "frontend/src/components/icons/index.tsx",
       "source_location": "L36",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "icons_index_iconhome",
-      "target": "icons_index_base",
-      "confidence_score": 1.0
+      "target": "icons_index_base"
     },
     {
       "relation": "calls",
@@ -6995,9 +7107,9 @@
       "source_file": "frontend/src/components/icons/index.tsx",
       "source_location": "L45",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "icons_index_iconshield",
-      "target": "icons_index_base",
-      "confidence_score": 1.0
+      "target": "icons_index_base"
     },
     {
       "relation": "calls",
@@ -7050,7 +7162,18 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
+      "target": "icons_index_iconshield"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/illustrations.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "components_illustrations",
       "target": "icons_index_iconshield",
       "confidence_score": 1.0
     },
@@ -7061,9 +7184,9 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
-      "target": "icons_index_iconbolt",
-      "confidence_score": 1.0
+      "target": "icons_index_iconbolt"
     },
     {
       "relation": "imports",
@@ -7072,9 +7195,9 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
-      "target": "icons_index_iconchart",
-      "confidence_score": 1.0
+      "target": "icons_index_iconchart"
     },
     {
       "relation": "imports",
@@ -7083,9 +7206,9 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
-      "target": "icons_index_iconbriefcase",
-      "confidence_score": 1.0
+      "target": "icons_index_iconbriefcase"
     },
     {
       "relation": "imports",
@@ -7094,9 +7217,9 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
-      "target": "icons_index_iconflow",
-      "confidence_score": 1.0
+      "target": "icons_index_iconflow"
     },
     {
       "relation": "imports",
@@ -7105,9 +7228,9 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
-      "target": "icons_index_iconglobe",
-      "confidence_score": 1.0
+      "target": "icons_index_iconglobe"
     },
     {
       "relation": "imports",
@@ -7127,9 +7250,9 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
-      "target": "icons_index_iconwallet",
-      "confidence_score": 1.0
+      "target": "icons_index_iconwallet"
     },
     {
       "relation": "imports",
@@ -7141,6 +7264,17 @@
       "confidence_score": 1.0,
       "source": "components_simulation_tab",
       "target": "icons_index_iconbank"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/illustrations.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "components_illustrations",
+      "target": "icons_index_iconcoins",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports",
@@ -7193,7 +7327,18 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
+      "target": "icons_index_iconarrowright"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/illustrations.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "components_illustrations",
       "target": "icons_index_iconarrowright",
       "confidence_score": 1.0
     },
@@ -7251,6 +7396,17 @@
       "confidence_score": 1.0,
       "source": "components_depot_tab",
       "target": "icons_index_iconcheck"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "components_home_page",
+      "target": "icons_index_iconcheck",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports",
@@ -8516,11 +8672,31 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/features/home/components/home-page.tsx",
-      "source_location": "L13",
+      "source_location": "L23",
       "weight": 1.0,
       "source": "components_home_page",
-      "target": "components_home_page_features",
+      "target": "components_home_page_feature",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L274",
+      "weight": 1.0,
+      "source": "components_home_page",
+      "target": "components_home_page_featuredetail",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_home_page",
+      "target": "components_home_page_features"
     },
     {
       "relation": "contains",
@@ -8528,8 +8704,155 @@
       "source_file": "frontend/src/features/home/components/home-page.tsx",
       "source_location": "L46",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_home_page",
-      "target": "components_home_page_homepage",
+      "target": "components_home_page_homepage"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "components_home_page",
+      "target": "components_illustrations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "components_home_page",
+      "target": "components_illustrations_artcareer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "components_home_page",
+      "target": "components_illustrations_artcashflow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "components_home_page",
+      "target": "components_illustrations_artdepot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "components_home_page",
+      "target": "components_illustrations_artetf",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "components_home_page",
+      "target": "components_illustrations_artsimulation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/home-page.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "components_home_page",
+      "target": "components_illustrations_herovisual",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/illustrations.tsx",
+      "source_location": "L170",
+      "weight": 1.0,
+      "source": "components_illustrations",
+      "target": "components_illustrations_artcareer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/illustrations.tsx",
+      "source_location": "L207",
+      "weight": 1.0,
+      "source": "components_illustrations",
+      "target": "components_illustrations_artcashflow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/illustrations.tsx",
+      "source_location": "L269",
+      "weight": 1.0,
+      "source": "components_illustrations",
+      "target": "components_illustrations_artdepot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/illustrations.tsx",
+      "source_location": "L240",
+      "weight": 1.0,
+      "source": "components_illustrations",
+      "target": "components_illustrations_artetf",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/illustrations.tsx",
+      "source_location": "L130",
+      "weight": 1.0,
+      "source": "components_illustrations",
+      "target": "components_illustrations_artsimulation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/illustrations.tsx",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "components_illustrations",
+      "target": "components_illustrations_herosparkline",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/illustrations.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "components_illustrations",
+      "target": "components_illustrations_herovisual",
       "confidence_score": 1.0
     },
     {

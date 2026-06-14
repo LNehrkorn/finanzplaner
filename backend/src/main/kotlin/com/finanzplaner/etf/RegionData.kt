@@ -56,31 +56,52 @@ object RegionData {
 
     val BY_KEY: Map<String, Region> = GROUPS.flatMap { it.regions }.associateBy { it.key }
 
-    /** Anzeige-Regionen fuer die Ziel/Ist-Verteilung im Frontend. */
-    data class DisplayRegion(val key: String, val code: String, val label: String, val color: String)
+    /**
+     * Anzeige-Regionen fuer die Ziel/Ist-Verteilung und die Weltkarte im Frontend.
+     *
+     * @param iso ISO-3166-1 numerisch (als String) — matcht die `id` im world-atlas
+     *        TopoJSON; `null` bei Aggregat-Buckets (eu_x/em_x), die nicht auf der Karte liegen.
+     * @param group "dev" (Industrieland) oder "em" (Schwellenland).
+     * @param geo geografische Grossregion fuer die kontinentale Aufschluesselung.
+     */
+    data class DisplayRegion(
+        val key: String,
+        val code: String,
+        val label: String,
+        val color: String,
+        val iso: String? = null,
+        val group: String? = null,
+        val geo: String? = null,
+    )
 
     val DISPLAY: List<DisplayRegion> = listOf(
-        DisplayRegion("usa", "US", "USA", "#34d399"),
-        DisplayRegion("jp", "JP", "Japan", "#2dd4bf"),
-        DisplayRegion("cn", "CN", "China", "#f87171"),
-        DisplayRegion("gb", "GB", "Großbritannien", "#fbbf24"),
-        DisplayRegion("in_", "IN", "Indien", "#fb923c"),
-        DisplayRegion("tw", "TW", "Taiwan", "#60a5fa"),
-        DisplayRegion("fr", "FR", "Frankreich", "#a78bfa"),
-        DisplayRegion("kr", "KR", "Südkorea", "#4ade80"),
-        DisplayRegion("ca", "CA", "Kanada", "#facc15"),
-        DisplayRegion("ch", "CH", "Schweiz", "#e879f9"),
-        DisplayRegion("de", "DE", "Deutschland", "#38bdf8"),
-        DisplayRegion("au", "AU", "Australien", "#86efac"),
-        DisplayRegion("nl", "NL", "Niederlande", "#fdba74"),
-        DisplayRegion("br", "BR", "Brasilien", "#a3e635"),
-        DisplayRegion("sa", "SA", "Saudi-Arabien", "#2dd4bf"),
-        DisplayRegion("za", "ZA", "Südafrika", "#94a3b8"),
-        DisplayRegion("mx", "MX", "Mexiko", "#f87171"),
-        DisplayRegion("dk", "DK", "Dänemark", "#7dd3fc"),
-        DisplayRegion("se", "SE", "Schweden", "#fbbf24"),
-        DisplayRegion("id", "ID", "Indonesien", "#f59e0b"),
-        DisplayRegion("eu_x", "globe", "Europa (Sonstige)", "#64748b"),
-        DisplayRegion("em_x", "globe", "Schwellenl. (Sonst.)", "#475569"),
+        DisplayRegion("usa", "US", "USA", "#34d399", "840", "dev", "Nordamerika"),
+        DisplayRegion("jp", "JP", "Japan", "#2dd4bf", "392", "dev", "Asien-Pazifik"),
+        DisplayRegion("cn", "CN", "China", "#f87171", "156", "em", "Asien-Pazifik"),
+        DisplayRegion("gb", "GB", "Großbritannien", "#fbbf24", "826", "dev", "Europa"),
+        DisplayRegion("in_", "IN", "Indien", "#fb923c", "356", "em", "Asien-Pazifik"),
+        DisplayRegion("tw", "TW", "Taiwan", "#60a5fa", "158", "em", "Asien-Pazifik"),
+        DisplayRegion("fr", "FR", "Frankreich", "#a78bfa", "250", "dev", "Europa"),
+        DisplayRegion("kr", "KR", "Südkorea", "#4ade80", "410", "em", "Asien-Pazifik"),
+        DisplayRegion("ca", "CA", "Kanada", "#facc15", "124", "dev", "Nordamerika"),
+        DisplayRegion("ch", "CH", "Schweiz", "#e879f9", "756", "dev", "Europa"),
+        DisplayRegion("de", "DE", "Deutschland", "#38bdf8", "276", "dev", "Europa"),
+        DisplayRegion("au", "AU", "Australien", "#86efac", "36", "dev", "Asien-Pazifik"),
+        DisplayRegion("nl", "NL", "Niederlande", "#fdba74", "528", "dev", "Europa"),
+        DisplayRegion("br", "BR", "Brasilien", "#a3e635", "76", "em", "Lateinamerika"),
+        DisplayRegion("sa", "SA", "Saudi-Arabien", "#2dd4bf", "682", "em", "Naher Osten & Afrika"),
+        DisplayRegion("za", "ZA", "Südafrika", "#94a3b8", "710", "em", "Naher Osten & Afrika"),
+        DisplayRegion("mx", "MX", "Mexiko", "#f87171", "484", "em", "Lateinamerika"),
+        DisplayRegion("dk", "DK", "Dänemark", "#7dd3fc", "208", "dev", "Europa"),
+        DisplayRegion("se", "SE", "Schweden", "#fbbf24", "752", "dev", "Europa"),
+        DisplayRegion("id", "ID", "Indonesien", "#f59e0b", "360", "em", "Asien-Pazifik"),
+        DisplayRegion("es", "ES", "Spanien", "#fca5a5", "724", "dev", "Europa"),
+        DisplayRegion("it", "IT", "Italien", "#5eead4", "380", "dev", "Europa"),
+        DisplayRegion("fi", "FI", "Finnland", "#93c5fd", "246", "dev", "Europa"),
+        DisplayRegion("at", "AT", "Österreich", "#d8b4fe", "40", "dev", "Europa"),
+        DisplayRegion("sg", "SG", "Singapur", "#fda4af", "702", "dev", "Asien-Pazifik"),
+        DisplayRegion("hk", "HK", "Hongkong", "#f0abfc", "344", "dev", "Asien-Pazifik"),
+        DisplayRegion("eu_x", "globe", "Europa (übrige)", "#64748b", null, "dev", "Europa"),
+        DisplayRegion("em_x", "globe", "Schwellenländer (übrige)", "#475569", null, "em", null),
     )
 }

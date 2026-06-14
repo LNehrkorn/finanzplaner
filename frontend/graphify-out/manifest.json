@@ -1,12 +1,12 @@
 {
   "package.json": {
-    "mtime": 1781292299.2033675,
-    "ast_hash": "970499cd273868fe8fd009af3030ee45",
+    "mtime": 1781354054.1919732,
+    "ast_hash": "304c639485de05a8671342fcadfd383b",
     "semantic_hash": ""
   },
   "src/app/app.tsx": {
-    "mtime": 1781297496.3092744,
-    "ast_hash": "39abcd18a2330294ee631c519a855d46",
+    "mtime": 1781359880.69865,
+    "ast_hash": "52f6b3ab08770fa0e9bd713720fe73d5",
     "semantic_hash": ""
   },
   "src/app/provider.tsx": {
@@ -25,8 +25,8 @@
     "semantic_hash": ""
   },
   "src/components/ui-elements.tsx": {
-    "mtime": 1781292346.5165746,
-    "ast_hash": "f42963e9d48cd66bc24878a62a51537d",
+    "mtime": 1781359890.8361406,
+    "ast_hash": "3523b795106a76797b17abbeeb2ef97e",
     "semantic_hash": ""
   },
   "src/features/career/api/index.ts": {
@@ -40,8 +40,8 @@
     "semantic_hash": ""
   },
   "src/features/cashflow/components/cashflow-tab.tsx": {
-    "mtime": 1781300184.488208,
-    "ast_hash": "e850f67bd1be85167b3c31ddd7bf3595",
+    "mtime": 1781359928.3577056,
+    "ast_hash": "066b7a7c819fa855d776053c176a6bb7",
     "semantic_hash": ""
   },
   "src/features/depot/api/index.ts": {
@@ -60,13 +60,13 @@
     "semantic_hash": ""
   },
   "src/features/etf/components/etf-tab.tsx": {
-    "mtime": 1781340397.7424169,
-    "ast_hash": "884c627f21dc3af2b2fcc6c763008735",
+    "mtime": 1781359914.0133798,
+    "ast_hash": "552ace022a92343974b50497127df3a1",
     "semantic_hash": ""
   },
   "src/features/home/components/home-page.tsx": {
-    "mtime": 1781337982.4794,
-    "ast_hash": "eaee8e8165bdb0cd2d96fc7ca5354006",
+    "mtime": 1781372249.2376199,
+    "ast_hash": "3356f539ee992f6b37f36e31294a1073",
     "semantic_hash": ""
   },
   "src/features/home/components/illustrations.tsx": {
@@ -95,8 +95,8 @@
     "semantic_hash": ""
   },
   "src/types/index.ts": {
-    "mtime": 1781274178.1193547,
-    "ast_hash": "eb33edfaf3d0daf9b936a19d7407156a",
+    "mtime": 1781354516.614511,
+    "ast_hash": "c0d707f7b3bb34bba43cd906685d3f73",
     "semantic_hash": ""
   },
   "src/utils/format.ts": {
@@ -105,8 +105,8 @@
     "semantic_hash": ""
   },
   "tsconfig.json": {
-    "mtime": 1781292263.671216,
-    "ast_hash": "5e5908a32c706cb2b6dcc0e3971cf299",
+    "mtime": 1781354656.4133222,
+    "ast_hash": "afafaf67ba73d74827cbf8b27bc5bf70",
     "semantic_hash": ""
   },
   "vite.config.ts": {
@@ -117,6 +117,36 @@
   "index.html": {
     "mtime": 1781297576.0863383,
     "ast_hash": "e103e24b9bfba9c4b02100bfbe1eebe0",
+    "semantic_hash": ""
+  },
+  "src/components/animated-number.tsx": {
+    "mtime": 1781360808.3233542,
+    "ast_hash": "973d39464f75f71384a0fae9dd004499",
+    "semantic_hash": ""
+  },
+  "src/components/tab-backdrop.tsx": {
+    "mtime": 1781372176.9260106,
+    "ast_hash": "b0e0c6fa690f1af356fcd0effe3cb69a",
+    "semantic_hash": ""
+  },
+  "src/features/etf/components/country-breakdown.tsx": {
+    "mtime": 1781354689.5519893,
+    "ast_hash": "12d6b21c06ec9c4141896dc396d4cb63",
+    "semantic_hash": ""
+  },
+  "src/features/etf/components/plan-projection.tsx": {
+    "mtime": 1781354646.394446,
+    "ast_hash": "406ffc94b6f0cb19967066df439788f5",
+    "semantic_hash": ""
+  },
+  "src/features/etf/components/world-map.tsx": {
+    "mtime": 1781354866.3926153,
+    "ast_hash": "b2bc6271d953dbe134043ea26d9ca6af",
+    "semantic_hash": ""
+  },
+  "src/features/home/components/market-scene.tsx": {
+    "mtime": 1781372197.780234,
+    "ast_hash": "084ec21e018bed2e088ed641e5b3331c",
     "semantic_hash": ""
   }
 }

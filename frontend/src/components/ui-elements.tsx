@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { AnimatedNumber } from "./animated-number";
 
 export function Collapsible({ title, children, defaultOpen = false }: { title: string; children: React.ReactNode; defaultOpen?: boolean }) {
   const [open, setOpen] = useState(defaultOpen);
@@ -16,7 +17,9 @@ export function Stat({ label, value, tone }: { label: string; value: string; ton
   return (
     <div className="stat">
       <div className="slbl">{label}</div>
-      <div className={`sval ${tone ?? ""}`}>{value}</div>
+      <div className={`sval ${tone ?? ""}`}>
+        <AnimatedNumber text={value} />
+      </div>
     </div>
   );
 }

@@ -1,12 +1,12 @@
 {
   ".claude/launch.json": {
-    "mtime": 1781272554.9748373,
-    "ast_hash": "5c87cb656b51b4a5c487d89bca0c809a",
+    "mtime": 1781338611.6652877,
+    "ast_hash": "7c9708e6532d7b71a7c2a3e3b3b7f4a6",
     "semantic_hash": ""
   },
   ".claude/settings.local.json": {
-    "mtime": 1781299437.1098588,
-    "ast_hash": "2264670408425d1012a611463e107989",
+    "mtime": 1781338875.9817429,
+    "ast_hash": "431f8f5319685e813dccae023a06bece",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -190,8 +190,8 @@
     "semantic_hash": ""
   },
   "frontend/src/features/cashflow/components/cashflow-tab.tsx": {
-    "mtime": 1781297573.9333396,
-    "ast_hash": "8ec06d481540b78d795e7bf6254a0899",
+    "mtime": 1781300184.488208,
+    "ast_hash": "e850f67bd1be85167b3c31ddd7bf3595",
     "semantic_hash": ""
   },
   "frontend/src/features/depot/api/index.ts": {
@@ -240,8 +240,13 @@
     "semantic_hash": ""
   },
   "frontend/src/features/home/components/home-page.tsx": {
-    "mtime": 1781297519.2596867,
-    "ast_hash": "2add8da4192292b321857b7ec8f2eb5c",
+    "mtime": 1781337982.4794,
+    "ast_hash": "eaee8e8165bdb0cd2d96fc7ca5354006",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/home/components/illustrations.tsx": {
+    "mtime": 1781338523.51309,
+    "ast_hash": "d3f818845506c4368c883307a359b6b2",
     "semantic_hash": ""
   }
 }

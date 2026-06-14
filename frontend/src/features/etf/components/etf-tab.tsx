@@ -1,11 +1,22 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { fetchDisplayRegions, fetchEtfPlans, fetchRegionGroups, recommendEtfs } from "../api";
+import { PlanProjection } from "./plan-projection";
+import { PortfolioWorldMap } from "./world-map";
+import { CountryBreakdown } from "./country-breakdown";
 import { RangeField } from "@/components/form-fields";
 import { RiskDots } from "@/components/ui-elements";
+import { AnimatedNumber } from "@/components/animated-number";
 import { MONTH_NAMES } from "@/utils/format";
 import { FlagBadge, IconBarChart, IconInfo, IconTransfer } from "@/components/icons";
 import { clampDividend, clampReturn, useApp } from "@/app/provider";
 import type { DisplayRegion, EtfAllocation, Recommendation, RegionGroup, ResolvedPlan } from "@/types";
+
+/** Gewichtete Anzahl der über einen Plan abgebildeten Einzelwerte. */
+function countEinzelwerte(results: EtfAllocation[]): number {
+  return Math.round(results.reduce((s, { etf, alloc }) => s + (etf.holdings * alloc) / 100, 0));
+}
+
+const intDe = (n: number) => n.toLocaleString("de-DE");
 
 export function EtfTab() {
   const { etfUi, setEtfUi, bounds, setSimInput, setTab } = useApp();
@@ -65,7 +76,7 @@ export function EtfTab() {
     <div>
       <div className="page-head">
         <h2>ETF-Empfehlung</h2>
-        <p>In Deutschland verfügbare UCITS-ETFs — passend zu deinem Plan</p>
+        <p>In Deutschland verfügbare UCITS-ETFs — wähle einen Plan oder stelle deine Wunsch-Aufteilung selbst zusammen</p>
       </div>
 
       <div className="layout">
@@ -99,7 +110,7 @@ export function EtfTab() {
           <div className="note-box">
             <IconInfo size={15} />
             <span>
-              Empfehlungen basieren auf {`${34}`} realen, an deutschen Börsen gehandelten, sparplanfähigen UCITS-ETFs.
+              Empfehlungen basieren auf rund 70 realen, an deutschen Börsen gehandelten, sparplanfähigen UCITS-ETFs.
               Alle Angaben sind Näherungswerte — keine Anlageberatung.
             </span>
           </div>
@@ -137,6 +148,15 @@ export function EtfTab() {
                       </span>
                       <RiskDots level={p.plan.riskLevel} />
                     </div>
+                    <div className="plan-foot">
+                      <span className="chip">
+                        <b>{p.plan.positions.length}</b> ETF{p.plan.positions.length > 1 ? "s" : ""}
+                      </span>
+                      <span className="chip">
+                        ~<b>{intDe(countEinzelwerte(p.results))}</b> Einzelwerte
+                      </span>
+                      <span className="chip ghost">{p.plan.horizonYears}+ Jahre</span>
+                    </div>
                   </button>
                 ))}
               </div>
@@ -145,31 +165,37 @@ export function EtfTab() {
           {etfUi.view !== "plans" &&
             (reco && !reco.empty && reco.results.length > 0 ? (
               <>
+                <PortfolioPanel
+                  exposure={reco.actual}
+                  displayRegions={displayRegions}
+                  einzelwerte={countEinzelwerte(reco.results)}
+                  title="Geografische Verteilung deiner Empfehlung"
+                />
+                <RegionCompare target={reco.target} actual={reco.actual} displayRegions={displayRegions} />
                 <EtfCards results={reco.results} />
                 <div className="ptf-summary">
                   <div>
                     <div className="k">Ø TER (gewichtet)</div>
-                    <div className="v" style={{ color: "var(--accent)" }}>{reco.blendedTer.toFixed(2).replace(".", ",")} % p.a.</div>
+                    <div className="v" style={{ color: "var(--accent)" }}><AnimatedNumber text={`${reco.blendedTer.toFixed(2).replace(".", ",")} % p.a.`} /></div>
                   </div>
                   <div>
                     <div className="k">Erwartete Rendite</div>
-                    <div className="v" style={{ color: "var(--text)" }}>~{reco.blendedReturn.toFixed(1).replace(".", ",")} % p.a.</div>
+                    <div className="v" style={{ color: "var(--text)" }}><AnimatedNumber text={`~${reco.blendedReturn.toFixed(1).replace(".", ",")} % p.a.`} /></div>
                   </div>
                   <div>
                     <div className="k">Erwartete Dividende</div>
                     <div className="v" style={{ color: "var(--green)" }}>
-                      {reco.blendedDiv > 0 ? reco.blendedDiv.toFixed(1).replace(".", ",") + " % p.a." : "Thesaurierend"}
+                      <AnimatedNumber text={reco.blendedDiv > 0 ? reco.blendedDiv.toFixed(1).replace(".", ",") + " % p.a." : "Thesaurierend"} />
                     </div>
                   </div>
                   <div>
                     <div className="k">Anzahl ETFs</div>
-                    <div className="v">{reco.results.length}</div>
+                    <div className="v"><AnimatedNumber text={String(reco.results.length)} /></div>
                   </div>
                   <button className="btn primary sm" style={{ marginLeft: "auto", alignSelf: "center" }} onClick={() => applyToSim(reco.blendedReturn, reco.blendedDiv)}>
                     <IconTransfer size={13} /> In Simulation
                   </button>
                 </div>
-                <RegionCompare target={reco.target} actual={reco.actual} displayRegions={displayRegions} />
               </>
             ) : (
               <div className="etf-empty">
@@ -187,7 +213,7 @@ export function EtfTab() {
   );
 }
 
-// ── Plan-Detail ──────────────────────────────────────────────────────────────
+// ── Plan-Detail (Herzstück) ──────────────────────────────────────────────────
 
 function PlanDetail({
   resolved,
@@ -201,6 +227,8 @@ function PlanDetail({
   onApply: () => void;
 }) {
   const { plan } = resolved;
+  const einzelwerte = countEinzelwerte(resolved.results);
+
   return (
     <div>
       <div className="info-bar">
@@ -215,29 +243,73 @@ function PlanDetail({
         </span>
       </div>
 
-      <EtfCards results={resolved.results} />
-
-      <div className="ptf-summary">
-        <div>
-          <div className="k">Ø TER (gewichtet)</div>
-          <div className="v" style={{ color: "var(--accent)" }}>{resolved.blendedTer.toFixed(2).replace(".", ",")} % p.a.</div>
+      <div className="plan-hero">
+        <div className="ph-chart">
+          <PlanProjection annualReturn={resolved.blendedReturn} horizonYears={plan.horizonYears} />
         </div>
-        <div>
-          <div className="k">Erwartete Rendite</div>
-          <div className="v">~{resolved.blendedReturn.toFixed(1).replace(".", ",")} % p.a.</div>
+        <div className="ph-stats">
+          <PlanStat k="Erwartete Rendite" v={`~${resolved.blendedReturn.toFixed(1).replace(".", ",")} %`} sub="p.a." tone="var(--text)" />
+          <PlanStat
+            k="Dividende"
+            v={resolved.blendedDiv > 0 ? `~${resolved.blendedDiv.toFixed(1).replace(".", ",")} %` : "Thesaur."}
+            sub={resolved.blendedDiv > 0 ? "p.a." : "—"}
+            tone="var(--green)"
+          />
+          <PlanStat k="Ø TER" v={`${resolved.blendedTer.toFixed(2).replace(".", ",")} %`} sub="p.a." tone="var(--accent)" />
+          <PlanStat k="Abgebildete Einzelwerte" v={`~${intDe(einzelwerte)}`} sub={`aus ${resolved.results.length} ETF${resolved.results.length > 1 ? "s" : ""}`} tone="var(--text)" />
+          <button className="btn primary sm ph-apply" onClick={onApply}>
+            <IconTransfer size={13} /> Rendite &amp; Dividende in Simulation
+          </button>
         </div>
-        <div>
-          <div className="k">Erwartete Dividende</div>
-          <div className="v" style={{ color: "var(--green)" }}>
-            {resolved.blendedDiv > 0 ? `~${resolved.blendedDiv.toFixed(1).replace(".", ",")} % p.a.` : "Thesaurierend"}
-          </div>
-        </div>
-        <button className="btn primary sm" style={{ marginLeft: "auto", alignSelf: "center" }} onClick={onApply}>
-          <IconTransfer size={13} /> Rendite &amp; Dividende in Simulation
-        </button>
       </div>
 
-      <RegionCompare target={resolved.regionSplit} actual={null} displayRegions={displayRegions} />
+      <PortfolioPanel
+        exposure={resolved.regionSplit}
+        displayRegions={displayRegions}
+        einzelwerte={einzelwerte}
+        title="Geografische Verteilung des Portfolios"
+      />
+
+      <div className="sec-head">Enthaltene ETFs</div>
+      <EtfCards results={resolved.results} />
+    </div>
+  );
+}
+
+function PlanStat({ k, v, sub, tone }: { k: string; v: string; sub: string; tone: string }) {
+  return (
+    <div className="plan-stat">
+      <div className="ps-k">{k}</div>
+      <div className="ps-v" style={{ color: tone }}>
+        <AnimatedNumber text={v} /> <span className="ps-sub">{sub}</span>
+      </div>
+    </div>
+  );
+}
+
+// ── Portfolio-Panel: Weltkarte + Länder-/Regionen-Aufschlüsselung ─────────────
+
+function PortfolioPanel({
+  exposure,
+  displayRegions,
+  einzelwerte,
+  title,
+}: {
+  exposure: Record<string, number>;
+  displayRegions: DisplayRegion[];
+  einzelwerte: number;
+  title: string;
+}) {
+  return (
+    <div className="portfolio-panel">
+      <div className="pp-bar">
+        <div className="rc-title" style={{ margin: 0 }}>{title}</div>
+        <span className="pp-count">
+          <IconBarChart size={13} /> ~{intDe(einzelwerte)} abgebildete Einzelwerte
+        </span>
+      </div>
+      <PortfolioWorldMap exposure={exposure} displayRegions={displayRegions} />
+      <CountryBreakdown exposure={exposure} displayRegions={displayRegions} />
     </div>
   );
 }
@@ -250,13 +322,14 @@ function EtfCards({ results }: { results: EtfAllocation[] }) {
       {results.map(({ etf, alloc }, i) => (
         <div className="etf-card" key={etf.ticker} style={{ animationDelay: `${i * 0.05}s` }}>
           <div className="etf-card-top">
-            <div>
-              <span className="etf-ticker">{etf.ticker}</span>
-              <span className="etf-isin">{etf.isin}</span>
-            </div>
+            <div className="etf-name">{etf.name}</div>
             <div className="etf-alloc">{alloc}%</div>
           </div>
-          <div className="etf-name">{etf.name}</div>
+          <div className="etf-sub">
+            <span className="etf-isin">{etf.isin}</span>
+            <span className="etf-dot">·</span>
+            <span className="etf-holdings">{intDe(etf.holdings)} Einzelwerte</span>
+          </div>
           <div className="etf-meta">
             <span className="pill">
               <span className="pl">TER</span>
@@ -293,7 +366,7 @@ function EtfCards({ results }: { results: EtfAllocation[] }) {
   );
 }
 
-// ── Regionale Verteilung ─────────────────────────────────────────────────────
+// ── Ziel/Ist-Vergleich (nur im Empfehlungs-Modus) ────────────────────────────
 
 function RegionCompare({
   target,
@@ -316,7 +389,7 @@ function RegionCompare({
   return (
     <div className="region-compare">
       <div className="rc-title">
-        Regionale Verteilung
+        Ziel vs. tatsächliche Gewichtung
         {actual && (
           <div className="rc-legend">
             <span className="it">

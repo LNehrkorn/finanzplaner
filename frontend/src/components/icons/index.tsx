@@ -52,6 +52,17 @@ export const IconShield = ({ size }: IconProps) =>
 export const IconBolt = ({ size }: IconProps) =>
   base(size, <path d="M13 2L5 13.5h6L11 22l8-11.5h-6L13 2z" />);
 
+export const IconSun = ({ size }: IconProps) =>
+  base(size, (
+    <>
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+    </>
+  ));
+
+export const IconMoon = ({ size }: IconProps) =>
+  base(size, <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />);
+
 export const IconChart = ({ size }: IconProps) =>
   base(size, (
     <>
@@ -183,6 +194,34 @@ export const IconBarChart = ({ size }: IconProps) =>
       <path d="M5 20V12" />
       <path d="M12 20V6" />
       <path d="M19 20v-4" />
+    </>
+  ));
+
+export const IconCar = ({ size }: IconProps) =>
+  base(size, (
+    <>
+      <path d="M3 13l2-5.5A2 2 0 0 1 6.9 6h10.2a2 2 0 0 1 1.9 1.5L21 13" />
+      <path d="M3 13h18v4a1 1 0 0 1-1 1h-1a2 2 0 0 1-4 0H9a2 2 0 0 1-4 0H4a1 1 0 0 1-1-1z" />
+      <path d="M7 16h.01M17 16h.01" />
+    </>
+  ));
+
+export const IconRocket = ({ size }: IconProps) =>
+  base(size, (
+    <>
+      <path d="M5 15c-1 1-1.5 4-1.5 4s3-.5 4-1.5" />
+      <path d="M9 13.5C9 8 12 4 18 3c1 6-3 9-8.5 9z" />
+      <path d="M9 13.5L9 18l3-1.5" />
+      <path d="M10.5 12L6 12l1.5-3" />
+      <circle cx="14.5" cy="7.5" r="1.2" />
+    </>
+  ));
+
+export const IconLink = ({ size }: IconProps) =>
+  base(size, (
+    <>
+      <path d="M9 12a3 3 0 0 1 3-3h3a3 3 0 0 1 0 6h-1.5" />
+      <path d="M15 12a3 3 0 0 1-3 3H9a3 3 0 0 1 0-6h1.5" />
     </>
   ));
 

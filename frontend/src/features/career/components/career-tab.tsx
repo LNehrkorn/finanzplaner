@@ -2,12 +2,12 @@ import { useEffect, useRef, useState } from "react";
 import { fetchJobs, grossToNet } from "../api";
 import { NumField } from "@/components/form-fields";
 import { fmt } from "@/utils/format";
-import { IconArrowRight, IconTransfer } from "@/components/icons";
+import { IconArrowRight, IconLink, IconRocket, IconTransfer } from "@/components/icons";
 import { nextId, useApp, type CareerStage } from "@/app/provider";
-import type { Job } from "@/types";
+import type { Goal, Job, SimulationInput } from "@/types";
 
 export function CareerTab() {
-  const { career, setCareer, setSimInput, setTab } = useApp();
+  const { career, setCareer, setSimInput, setTab, linkSource, setLinkSource } = useApp();
   const [jobs, setJobs] = useState<Job[]>([]);
   const [error, setError] = useState<string | null>(null);
   const netTimers = useRef<Record<number, number>>({});
@@ -95,36 +95,78 @@ export function CareerTab() {
     }, 250);
   }
 
-  function transferToSim() {
-    if (career.stages.length === 0) return;
+  // Gründungen → business-Goals; vorhandene Sim-Ziele/-Käufe bleiben erhalten.
+  function foundingGoals(prev: SimulationInput): Goal[] {
+    const fromFoundings: Goal[] = career.foundings.map((f) => ({
+      id: f.id,
+      name: f.label || "Gründung",
+      type: "business",
+      icon: "business",
+      amount: f.amount,
+      year: f.yearStart,
+      annualReturn: f.annualReturn,
+    }));
+    const others = (prev.goals ?? []).filter((g) => g.type !== "business");
+    return [...others, ...fromFoundings];
+  }
+
+  function buildSim(prev: SimulationInput): SimulationInput {
+    const goals = foundingGoals(prev);
     const sorted = [...career.stages].sort((a, b) => a.yearStart - b.yearStart);
+    if (sorted.length === 0) return { ...prev, goals };
     const withAmounts = sorted.map((s) => {
       const savingsAmt = Math.round((s.netMonthly * s.savingsPct) / 100);
       const etfAmt = Math.round((savingsAmt * career.etfPct) / 100);
       return { ...s, savingsAmt, etfAmt, tgAmt: savingsAmt - etfAmt };
     });
     const first = withAmounts[0];
+    return {
+      ...prev,
+      netSalary: first.netMonthly,
+      savingsRate: first.savingsAmt,
+      etfAmount: first.etfAmt,
+      hasTg: first.tgAmt > 0,
+      tgAmount: first.tgAmt,
+      stages: withAmounts.slice(1).map((s, i) => ({
+        id: i + 1,
+        year: s.yearStart,
+        etfAmount: s.etfAmt,
+        tgAmount: s.tgAmt,
+      })),
+      goals,
+    };
+  }
 
-    setSimInput((prev) =>
-      prev
-        ? {
-            ...prev,
-            netSalary: first.netMonthly,
-            savingsRate: first.savingsAmt,
-            etfAmount: first.etfAmt,
-            hasTg: first.tgAmt > 0,
-            tgAmount: first.tgAmt,
-            stages: withAmounts.slice(1).map((s, i) => ({
-              id: i + 1,
-              year: s.yearStart,
-              etfAmount: s.etfAmt,
-              tgAmount: s.tgAmt,
-            })),
-          }
-        : prev
-    );
+  function transferToSim() {
+    if (career.stages.length === 0 && career.foundings.length === 0) return;
+    setSimInput((prev) => (prev ? buildSim(prev) : prev));
     setTab("sim");
   }
+
+  // Live-Verknüpfung: bei jeder Karriere-Änderung die Simulation spiegeln.
+  useEffect(() => {
+    if (linkSource !== "career") return;
+    setSimInput((prev) => (prev ? buildSim(prev) : prev));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [career, linkSource]);
+
+  const addFounding = () =>
+    setCareer((p) => ({
+      ...p,
+      foundings: [...p.foundings, { id: nextId(), label: "Gründung", yearStart: 5, amount: 30000, annualReturn: 12 }],
+    }));
+  const updateFounding = (id: number, key: "label" | "yearStart" | "amount" | "annualReturn", val: string | number) =>
+    setCareer((p) => ({
+      ...p,
+      foundings: p.foundings.map((f) => {
+        if (f.id !== id) return f;
+        if (key === "label") return { ...f, label: String(val) };
+        if (key === "yearStart") return { ...f, yearStart: Math.min(Math.max(0, Number(val) || 0), 49) };
+        return { ...f, [key]: Math.max(0, Number(val) || 0) };
+      }),
+    }));
+  const removeFounding = (id: number) =>
+    setCareer((p) => ({ ...p, foundings: p.foundings.filter((f) => f.id !== id) }));
 
   const sorted = [...career.stages].sort((a, b) => a.yearStart - b.yearStart);
   const tgPct = 100 - career.etfPct;
@@ -182,11 +224,68 @@ export function CareerTab() {
             </button>
           </section>
 
+          <section className="panel">
+            <div className="sec-title">Gründung / Selbstständigkeit</div>
+            {career.foundings.length === 0 ? (
+              <div className="hint" style={{ marginBottom: 10 }}>
+                Optional: Kapital für eine Firmengründung. Es wird dem Ersparten entnommen und wächst mit
+                eigener Rendite weiter.
+              </div>
+            ) : (
+              career.foundings.map((f) => (
+                <div className="founding-row" key={f.id}>
+                  <div className="founding-head">
+                    <span className="founding-ic"><IconRocket size={15} /></span>
+                    <input
+                      className="text-input"
+                      value={f.label}
+                      placeholder="Bezeichnung"
+                      onChange={(e) => updateFounding(f.id, "label", e.target.value)}
+                    />
+                    <button className="icon-btn" title="Entfernen" onClick={() => removeFounding(f.id)}>✕</button>
+                  </div>
+                  <NumField
+                    label="Ab Jahr"
+                    value={f.yearStart}
+                    onChange={(v) => updateFounding(f.id, "yearStart", v)}
+                    step={1}
+                  />
+                  <NumField
+                    label="Kapitaleinsatz"
+                    value={f.amount}
+                    onChange={(v) => updateFounding(f.id, "amount", v)}
+                    suffix="€"
+                    step={1000}
+                  />
+                  <NumField
+                    label="Erwartete Rendite"
+                    value={f.annualReturn}
+                    onChange={(v) => updateFounding(f.id, "annualReturn", v)}
+                    suffix="% p.a."
+                    step={1}
+                  />
+                </div>
+              ))
+            )}
+            <button className="btn ghost-accent" onClick={addFounding}>
+              <IconRocket size={14} /> Gründung hinzufügen
+            </button>
+          </section>
+
           <button className="btn primary" onClick={transferToSim}>
             <IconTransfer size={15} /> In Simulation übertragen
           </button>
-          <div className="hint" style={{ textAlign: "center", marginTop: -6 }}>
-            Überträgt alle Stufen als Etappen-Sparraten
+          <button
+            className={`btn ${linkSource === "career" ? "primary" : "ghost-accent"}`}
+            style={{ marginTop: 8 }}
+            onClick={() => setLinkSource(linkSource === "career" ? "none" : "career")}
+          >
+            <IconLink size={15} /> {linkSource === "career" ? "Verknüpft — trennen" : "Live mit Simulation verknüpfen"}
+          </button>
+          <div className="hint" style={{ textAlign: "center", marginTop: -2 }}>
+            {linkSource === "career"
+              ? "Änderungen fließen automatisch in die Simulation."
+              : "Überträgt Stufen & Gründungen — einmalig oder live verknüpft."}
           </div>
         </aside>
 

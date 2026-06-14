@@ -1,11 +1,11 @@
-# Graph Report - finanzplaner  (2026-06-12)
+# Graph Report - finanzplaner  (2026-06-13)
 
 ## Corpus Check
-- 48 files · ~19,556 words
+- 49 files · ~21,716 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 372 nodes · 578 edges · 37 communities (25 shown, 12 thin omitted)
+- 382 nodes · 600 edges · 37 communities (25 shown, 12 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 13 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
@@ -72,8 +72,8 @@
   frontend/src/features/etf/components/etf-tab.tsx → frontend/src/app/provider.tsx
 - `Shell()` --calls--> `useApp()`  [EXTRACTED]
   frontend/src/app/app.tsx → frontend/src/app/provider.tsx
-- `CashflowTab()` --calls--> `useApp()`  [EXTRACTED]
-  frontend/src/features/cashflow/components/cashflow-tab.tsx → frontend/src/app/provider.tsx
+- `SimulationTab()` --calls--> `useApp()`  [EXTRACTED]
+  frontend/src/features/simulation/components/simulation-tab.tsx → frontend/src/app/provider.tsx
 
 ## Import Cycles
 - None detected.
@@ -86,8 +86,8 @@
 ## Communities (37 total, 12 thin omitted)
 
 ### Community 1 - "Community 1"
-Cohesion: 0.07
-Nodes (40): calcSimulation(), fetchDefaults(), fetchDisplayRegions(), fetchEtfBounds(), fetchEtfCatalog(), fetchEtfPlans(), fetchJobs(), fetchPortfolio() (+32 more)
+Cohesion: 0.06
+Nodes (52): calcSimulation(), fetchDefaults(), fetchDisplayRegions(), fetchEtfBounds(), fetchEtfCatalog(), fetchEtfPlans(), fetchJobs(), fetchPortfolio() (+44 more)
 
 ### Community 2 - "Legacy ETF Module (etf.js)"
 Cohesion: 0.29
@@ -95,11 +95,11 @@ Nodes (6): Antwortregeln (immer einhalten), graphify, Laufende Projekte, Nutzer,
 
 ### Community 3 - "ETF Recommendation Engine"
 Cohesion: 0.10
-Nodes (24): CareerSummary(), DepotTab(), tooltipStyle, Check(), NumField(), NumFieldProps, RangeField(), RangeFieldProps (+16 more)
+Nodes (25): CareerStage, nextId(), CareerSummary(), DepotTab(), tooltipStyle, Check(), NumField(), NumFieldProps (+17 more)
 
 ### Community 5 - "Community 5"
-Cohesion: 0.11
-Nodes (20): AppProvider(), AppState, BudgetItem, BudgetState, CareerState, clampDividend(), clampReturn(), Ctx (+12 more)
+Cohesion: 0.16
+Nodes (14): App(), Shell(), TABS, BudgetItem, useApp(), CareerTab(), CashflowTab(), CAT_COLORS (+6 more)
 
 ### Community 8 - "Community 8"
 Cohesion: 0.10
@@ -118,8 +118,8 @@ Cohesion: 0.26
 Nodes (9): Double, Etf, List, Map, Recommendation, RecommendationRequest, String, DoubleArray (+1 more)
 
 ### Community 20 - "Community 20"
-Cohesion: 0.13
-Nodes (32): App(), Shell(), TABS, useApp(), CareerTab(), EtfTab(), FEATURES, HomePage() (+24 more)
+Cohesion: 0.12
+Nodes (32): TabId, Feature, FEATURES, ArtCareer(), ArtCashflow(), ArtDepot(), ArtEtf(), ArtSimulation() (+24 more)
 
 ### Community 21 - "Community 21"
 Cohesion: 0.18
@@ -185,10 +185,8 @@ Nodes (4): SimulationInput, SimulationResult, SimulationRow, Stage
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `useApp()` connect `Community 20` to `Community 1`, `ETF Recommendation Engine`, `Community 5`?**
-  _High betweenness centrality (0.006) - this node is a cross-community bridge._
-- **Why does `fmt()` connect `ETF Recommendation Engine` to `Community 1`, `Community 20`?**
-  _High betweenness centrality (0.002) - this node is a cross-community bridge._
+- **Why does `useApp()` connect `Community 5` to `Community 1`, `ETF Recommendation Engine`, `Community 20`?**
+  _High betweenness centrality (0.008) - this node is a cross-community bridge._
 - **Are the 8 inferred relationships involving `getJson()` (e.g. with `fetchDefaults()` and `fetchDisplayRegions()`) actually correct?**
   _`getJson()` has 8 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 5 inferred relationships involving `sendJson()` (e.g. with `calcSimulation()` and `grossToNet()`) actually correct?**
@@ -196,6 +194,8 @@ _Questions this graph is uniquely positioned to answer:_
 - **What connects `version`, `configurations`, `allow` to the rest of the system?**
   _134 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 1` be split into smaller, more focused modules?**
-  _Cohesion score 0.07239819004524888 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06001984126984127 - nodes in this community are weakly interconnected._
 - **Should `ETF Recommendation Engine` be split into smaller, more focused modules?**
-  _Cohesion score 0.10160427807486631 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.10476190476190476 - nodes in this community are weakly interconnected._
+- **Should `Community 8` be split into smaller, more focused modules?**
+  _Cohesion score 0.1 - nodes in this community are weakly interconnected._

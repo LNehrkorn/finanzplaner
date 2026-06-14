@@ -9,6 +9,24 @@ export interface Stage {
   tgAmount: number;
 }
 
+export type GoalType = "target" | "purchase" | "business";
+export type GoalIcon = "haus" | "auto" | "business" | "target" | "custom";
+
+export interface Goal {
+  id: number;
+  name: string;
+  type: GoalType;
+  icon: GoalIcon;
+  amount: number;
+  year: number;          // Ereignisjahr (purchase/business)
+  annualReturn: number;  // nur business: Firmen-Rendite % p.a.
+}
+
+export interface GoalProgress {
+  id: number;
+  reachedMonth: number | null;
+}
+
 export interface SimulationInput {
   netSalary: number;
   savingsRate: number;
@@ -34,6 +52,10 @@ export interface SimulationInput {
   taxEnabled: boolean;
   usePauschbetrag: boolean;
   pauschbetrag: number;
+  teilfreistellung: boolean;
+  vorabpauschale: boolean;
+  basiszins: number;
+  goals: Goal[];
 }
 
 export interface SimulationRow {
@@ -41,6 +63,7 @@ export interface SimulationRow {
   yr: number;
   etf: number;
   tg: number;
+  biz: number;
   inv: number;
   div: number;
   withdrawn: number;
@@ -56,6 +79,7 @@ export interface SimulationResult {
   tgCapMonth: number | null;
   divGoalMonth: number | null;
   targetWealthMonth: number | null;
+  goalProgress: GoalProgress[];
 }
 
 // ── ETF ──────────────────────────────────────────────────────────────────────
@@ -154,6 +178,12 @@ export interface DisplayRegion {
   code: string;
   label: string;
   color: string;
+  /** ISO-3166-1 numerisch (String) — matcht die TopoJSON-id; null bei Aggregaten. */
+  iso?: string | null;
+  /** "dev" (Industrieland) | "em" (Schwellenland). */
+  group?: "dev" | "em" | null;
+  /** Geografische Großregion für die kontinentale Aufschlüsselung. */
+  geo?: string | null;
 }
 
 // ── Karriere ─────────────────────────────────────────────────────────────────

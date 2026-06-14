@@ -4,6 +4,7 @@ import { fetchEtfBounds } from "@/features/etf/api";
 import type { EtfBounds, RegionWeight, SimpleAlloc, SimulationInput } from "@/types";
 
 export type TabId = "home" | "sim" | "career" | "cashflow" | "etf" | "depot";
+export type Theme = "light" | "dark";
 
 // ── Karriere ──
 export interface CareerStage {
@@ -15,12 +16,25 @@ export interface CareerStage {
   savingsPct: number;
 }
 
+/** Firmengründung / Selbstständigkeit als Ereignis im Karriereverlauf. */
+export interface CareerFounding {
+  id: number;
+  label: string;
+  yearStart: number;
+  amount: number;        // eingesetztes Kapital
+  annualReturn: number;  // erwartete Rendite % p.a.
+}
+
 export interface CareerState {
   jobKey: string;
   stages: CareerStage[];
+  foundings: CareerFounding[];
   defaultSavingsPct: number;
   etfPct: number;
 }
+
+/** Quelle, deren Werte live in die Simulation gespiegelt werden. */
+export type LinkSource = "none" | "cashflow" | "career";
 
 // ── Budget ──
 export interface BudgetItem {
@@ -47,6 +61,9 @@ interface AppState {
   tab: TabId;
   setTab: (t: TabId) => void;
 
+  theme: Theme;
+  toggleTheme: () => void;
+
   simInput: SimulationInput | null;
   setSimInput: React.Dispatch<React.SetStateAction<SimulationInput | null>>;
 
@@ -60,6 +77,9 @@ interface AppState {
 
   etfUi: EtfUiState;
   setEtfUi: React.Dispatch<React.SetStateAction<EtfUiState>>;
+
+  linkSource: LinkSource;
+  setLinkSource: (s: LinkSource) => void;
 
   error: string | null;
 }
@@ -83,8 +103,25 @@ export function clampDividend(v: number, b: EtfBounds | null): number {
   return Math.min(Math.max(v, 0), b.maxDividend);
 }
 
+/** Initiales Theme: gespeicherte Wahl, sonst System-Präferenz. */
+function initialTheme(): Theme {
+  const saved = localStorage.getItem("finext-theme");
+  if (saved === "light" || saved === "dark") return saved;
+  return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+}
+
 export function AppProvider({ children }: { children: React.ReactNode }) {
   const [tab, setTab] = useState<TabId>("home");
+  const [theme, setTheme] = useState<Theme>(initialTheme);
+
+  // Theme auf <html> spiegeln und persistieren.
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    localStorage.setItem("finext-theme", theme);
+  }, [theme]);
+
+  const toggleTheme = () => setTheme((t) => (t === "dark" ? "light" : "dark"));
+
   const [simInput, setSimInput] = useState<SimulationInput | null>(null);
   const [bounds, setBounds] = useState<EtfBounds | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -92,9 +129,12 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const [career, setCareer] = useState<CareerState>({
     jobKey: "fiae",
     stages: [],
+    foundings: [],
     defaultSavingsPct: 20,
     etfPct: 80,
   });
+
+  const [linkSource, setLinkSource] = useState<LinkSource>("none");
 
   const [budget, setBudget] = useState<BudgetState>({
     incomes: [{ id: 1, label: "Netto-Gehalt", amount: 2500 }],
@@ -127,7 +167,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   return (
     <Ctx.Provider
-      value={{ tab, setTab, simInput, setSimInput, bounds, career, setCareer, budget, setBudget, etfUi, setEtfUi, error }}
+      value={{ tab, setTab, theme, toggleTheme, simInput, setSimInput, bounds, career, setCareer, budget, setBudget, etfUi, setEtfUi, linkSource, setLinkSource, error }}
     >
       {children}
     </Ctx.Provider>
