@@ -21,6 +21,7 @@ export function NumField({ label, value, onChange, suffix, step, min, max, hint 
           min={min}
           max={max}
           onChange={(e) => onChange(Number(e.target.value) || 0)}
+          style={suffix ? { paddingRight: `${suffix.length * 7 + 16}px` } : undefined}
         />
         {suffix && <span className="sfx">{suffix}</span>}
       </div>
