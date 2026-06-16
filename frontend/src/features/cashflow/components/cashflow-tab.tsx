@@ -12,7 +12,7 @@ function fmtPct(n: number): string {
 }
 
 export function CashflowTab() {
-  const { budget, setBudget, setSimInput, setTab, linkSource, setLinkSource } = useApp();
+  const { budget, setBudget, setSimInput, setTab, linkSource, setLinkSource, linkNetToCashflow } = useApp();
 
   const totalInc = budget.incomes.reduce((s, i) => s + i.amount, 0);
   const totalExp = budget.expenses.reduce((s, e) => s + e.amount, 0);
@@ -66,6 +66,18 @@ export function CashflowTab() {
         <p>Einnahmen, Ausgaben und Sparrate im Überblick</p>
       </div>
 
+      {linkNetToCashflow && (
+        <div className="link-banner">
+          <span className="lb-ic"><IconLink size={16} /></span>
+          <div className="lb-text">
+            <strong>Netto-Gehalt</strong> kommt live aus dem <strong>Brutto-Netto-Rechner</strong> (Karriere).
+          </div>
+          <button className="lb-jump" onClick={() => setTab("career")}>
+            Rechner öffnen
+          </button>
+        </div>
+      )}
+
       <div className="layout">
         <aside className="sidebar">
           <section className="panel">
@@ -74,6 +86,7 @@ export function CashflowTab() {
               <BudgetRow
                 key={item.id}
                 item={item}
+                linked={item.source === "netcalc"}
                 onChange={(k, v) => updateItem("incomes", item.id, k, v)}
                 onRemove={() => removeItem("incomes", item.id)}
               />
@@ -152,10 +165,12 @@ export function CashflowTab() {
 
 function BudgetRow({
   item,
+  linked = false,
   onChange,
   onRemove,
 }: {
   item: BudgetItem;
+  linked?: boolean;
   onChange: (key: "label" | "amount", val: string) => void;
   onRemove: () => void;
 }) {
@@ -169,8 +184,16 @@ function BudgetRow({
         onChange={(e) => onChange("label", e.target.value)}
       />
       <div className="input-wrap">
-        <input type="number" value={item.amount} min={0} step={10} onChange={(e) => onChange("amount", e.target.value)} />
-        <span className="sfx">€/Mo.</span>
+        <input
+          type="number"
+          value={item.amount}
+          min={0}
+          step={10}
+          disabled={linked}
+          title={linked ? "Wird aus dem Brutto-Netto-Rechner gespeist" : undefined}
+          onChange={(e) => onChange("amount", e.target.value)}
+        />
+        <span className="sfx">{linked ? "🔗 €/Mo." : "€/Mo."}</span>
       </div>
       <button className="icon-btn" title="Entfernen" onClick={onRemove}>
         ✕

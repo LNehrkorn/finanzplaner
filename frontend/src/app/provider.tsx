@@ -1,10 +1,21 @@
 import { createContext, useContext, useEffect, useState } from "react";
 import { fetchDefaults } from "@/features/simulation/api";
 import { fetchEtfBounds } from "@/features/etf/api";
-import type { EtfBounds, RegionWeight, SimpleAlloc, SimulationInput } from "@/types";
+import type { EtfBounds, RegionWeight, SimpleAlloc, SimulationInput, Steuerklasse as NetSteuerklasse } from "@/types";
 
-export type TabId = "home" | "sim" | "career" | "cashflow" | "etf" | "depot";
+export type TabId = "home" | "sim" | "career" | "cashflow" | "etf" | "depot" | "withdrawal";
 export type Theme = "light" | "dark";
+
+/**
+ * Abgeleitete Simulations-Ergebnisse, die der Rentenlücke-/Entnahme-Tab als
+ * Vorbelegung übernimmt. Wird nach jeder Simulationsberechnung geschrieben.
+ */
+export interface SimSnapshot {
+  endCapital: number;     // nominales Endvermögen bei Renteneintritt (€)
+  yearsToRetirement: number;
+  inflationRate: number;  // %
+  realView: boolean;      // gewählte Ansicht (heutige Kaufkraft vs. nominal)
+}
 
 // ── Karriere ──
 export interface CareerStage {
@@ -25,12 +36,16 @@ export interface CareerFounding {
   annualReturn: number;  // erwartete Rendite % p.a.
 }
 
+export type Steuerklasse = "I" | "III" | "IV";
+
 export interface CareerState {
   jobKey: string;
   stages: CareerStage[];
   foundings: CareerFounding[];
   defaultSavingsPct: number;
   etfPct: number;
+  steuerklasse: Steuerklasse;
+  churchTaxRate: number;   // Anteil der Lohnsteuer: 0 | 0.08 | 0.09
 }
 
 /** Quelle, deren Werte live in die Simulation gespiegelt werden. */
@@ -41,11 +56,25 @@ export interface BudgetItem {
   id: number;
   label: string;
   amount: number;
+  /** "netcalc": Einnahme wird live aus dem Brutto-Netto-Rechner gespeist. */
+  source?: "netcalc";
 }
 
 export interface BudgetState {
   incomes: BudgetItem[];
   expenses: BudgetItem[];
+}
+
+// ── Brutto-Netto-Rechner (Karriere) ──
+export interface NetCalcState {
+  grossMonthly: number;
+  steuerklasse: NetSteuerklasse;
+  church: boolean;
+  churchTaxRate: number;
+  childless: boolean;
+  kvZusatz: number;
+  allowance: number;
+  net: number; // zuletzt berechnetes Netto (monatlich); 0 bis zur ersten Berechnung
 }
 
 // ── ETF-Empfehlung (UI-Zustand) ──
@@ -67,6 +96,10 @@ interface AppState {
   simInput: SimulationInput | null;
   setSimInput: React.Dispatch<React.SetStateAction<SimulationInput | null>>;
 
+  /** Letztes Simulations-Ergebnis als Vorbelegung für den Rentenlücke-Tab. */
+  simSnapshot: SimSnapshot | null;
+  setSimSnapshot: (s: SimSnapshot | null) => void;
+
   bounds: EtfBounds | null;
 
   career: CareerState;
@@ -78,8 +111,15 @@ interface AppState {
   etfUi: EtfUiState;
   setEtfUi: React.Dispatch<React.SetStateAction<EtfUiState>>;
 
+  netCalc: NetCalcState;
+  setNetCalc: React.Dispatch<React.SetStateAction<NetCalcState>>;
+
   linkSource: LinkSource;
   setLinkSource: (s: LinkSource) => void;
+
+  /** Live-Verknüpfung Brutto-Netto-Rechner → Cashflow (Netto-Gehalt-Einnahme). */
+  linkNetToCashflow: boolean;
+  setLinkNetToCashflow: (v: boolean) => void;
 
   error: string | null;
 }
@@ -110,9 +150,103 @@ function initialTheme(): Theme {
   return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
 }
 
+// ── Persistenz: Tool-Werte überleben Tab-Wechsel und Reload ──
+const LS = {
+  career: "finext-career",
+  budget: "finext-budget",
+  etfUi: "finext-etfUi",
+  netCalc: "finext-netcalc",
+  linkSource: "finext-linksource",
+  linkNet: "finext-linknet",
+  simInput: "finext-siminput",
+} as const;
+
+function loadJSON<T>(key: string): T | null {
+  try {
+    const s = localStorage.getItem(key);
+    return s ? (JSON.parse(s) as T) : null;
+  } catch {
+    return null;
+  }
+}
+
+const DEFAULT_CAREER: CareerState = {
+  jobKey: "fiae",
+  stages: [],
+  foundings: [],
+  defaultSavingsPct: 20,
+  etfPct: 80,
+  steuerklasse: "I",
+  churchTaxRate: 0,
+};
+
+const DEFAULT_BUDGET: BudgetState = {
+  incomes: [{ id: 1, label: "Netto-Gehalt", amount: 2500 }],
+  expenses: [
+    { id: 2, label: "Miete / Nebenkosten", amount: 900 },
+    { id: 3, label: "Lebensmittel", amount: 350 },
+    { id: 4, label: "Transport", amount: 150 },
+    { id: 5, label: "Versicherungen", amount: 180 },
+    { id: 6, label: "Freizeit & Ausgehen", amount: 200 },
+    { id: 7, label: "Sonstiges", amount: 120 },
+  ],
+};
+
+const DEFAULT_ETFUI: EtfUiState = {
+  view: "plans",
+  selectedPlanId: null,
+  simpleAlloc: { dev: 80, em: 15, sc: 5 },
+  regions: [],
+  divPref: 0,
+};
+
+const DEFAULT_NETCALC: NetCalcState = {
+  grossMonthly: 4000,
+  steuerklasse: "I",
+  church: false,
+  churchTaxRate: 0.09,
+  childless: false,
+  kvZusatz: 2.5,
+  allowance: 0,
+  net: 0,
+};
+
+// ── Routing: jeder Tab ist über eine eigene URL erreichbar ──
+const TAB_PATHS: Record<TabId, string> = {
+  home: "/",
+  career: "/karriere",
+  cashflow: "/cashflow",
+  etf: "/etf-empfehlung",
+  sim: "/simulation",
+  withdrawal: "/rentenluecke",
+  depot: "/depot",
+};
+
+const PATH_TABS: Record<string, TabId> = Object.fromEntries(
+  Object.entries(TAB_PATHS).map(([tab, path]) => [path, tab as TabId])
+);
+
+function tabFromPath(path: string): TabId {
+  return PATH_TABS[path.replace(/\/+$/, "") || "/"] ?? "home";
+}
+
 export function AppProvider({ children }: { children: React.ReactNode }) {
-  const [tab, setTab] = useState<TabId>("home");
+  const [tab, setTabState] = useState<TabId>(() => tabFromPath(window.location.pathname));
   const [theme, setTheme] = useState<Theme>(initialTheme);
+
+  // Tab-Wechsel als Navigation: aktualisiert State und schreibt die URL in die History.
+  const setTab = (t: TabId) => {
+    setTabState(t);
+    const path = TAB_PATHS[t];
+    if (window.location.pathname !== path) window.history.pushState({ tab: t }, "", path);
+  };
+
+  // Vor/Zurück im Browser spiegelt den aktiven Tab.
+  useEffect(() => {
+    const onPop = () => setTabState(tabFromPath(window.location.pathname));
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, []);
 
   // Theme auf <html> spiegeln und persistieren.
   useEffect(() => {
@@ -123,51 +257,74 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const toggleTheme = () => setTheme((t) => (t === "dark" ? "light" : "dark"));
 
   const [simInput, setSimInput] = useState<SimulationInput | null>(null);
+  const [simSnapshot, setSimSnapshot] = useState<SimSnapshot | null>(null);
   const [bounds, setBounds] = useState<EtfBounds | null>(null);
   const [error, setError] = useState<string | null>(null);
 
-  const [career, setCareer] = useState<CareerState>({
-    jobKey: "fiae",
-    stages: [],
-    foundings: [],
-    defaultSavingsPct: 20,
-    etfPct: 80,
-  });
+  const [career, setCareer] = useState<CareerState>(() => loadJSON<CareerState>(LS.career) ?? DEFAULT_CAREER);
+  const [linkSource, setLinkSource] = useState<LinkSource>(() => loadJSON<LinkSource>(LS.linkSource) ?? "none");
+  const [budget, setBudget] = useState<BudgetState>(() => loadJSON<BudgetState>(LS.budget) ?? DEFAULT_BUDGET);
+  const [etfUi, setEtfUi] = useState<EtfUiState>(() => loadJSON<EtfUiState>(LS.etfUi) ?? DEFAULT_ETFUI);
+  const [netCalc, setNetCalc] = useState<NetCalcState>(() => ({ ...DEFAULT_NETCALC, ...(loadJSON<NetCalcState>(LS.netCalc) ?? {}) }));
+  const [linkNetToCashflow, setLinkNetToCashflow] = useState<boolean>(() => loadJSON<boolean>(LS.linkNet) ?? false);
 
-  const [linkSource, setLinkSource] = useState<LinkSource>("none");
-
-  const [budget, setBudget] = useState<BudgetState>({
-    incomes: [{ id: 1, label: "Netto-Gehalt", amount: 2500 }],
-    expenses: [
-      { id: 2, label: "Miete / Nebenkosten", amount: 900 },
-      { id: 3, label: "Lebensmittel", amount: 350 },
-      { id: 4, label: "Transport", amount: 150 },
-      { id: 5, label: "Versicherungen", amount: 180 },
-      { id: 6, label: "Freizeit & Ausgehen", amount: 200 },
-      { id: 7, label: "Sonstiges", amount: 120 },
-    ],
-  });
-
-  const [etfUi, setEtfUi] = useState<EtfUiState>({
-    view: "plans",
-    selectedPlanId: null,
-    simpleAlloc: { dev: 80, em: 15, sc: 5 },
-    regions: [],
-    divPref: 0,
-  });
-
+  // Backend-Defaults laden; gespeicherten Simulationsstand bevorzugen (über Defaults gemerged → neue Felder bleiben gesetzt).
   useEffect(() => {
     Promise.all([fetchDefaults(), fetchEtfBounds()])
       .then(([defaults, b]) => {
-        setSimInput({ ...defaults, etfReturn: clampReturn(defaults.etfReturn, b) });
+        const stored = loadJSON<SimulationInput>(LS.simInput);
+        const base = stored
+          ? { ...defaults, ...stored }
+          : { ...defaults, etfReturn: clampReturn(defaults.etfReturn, b) };
+        setSimInput(base);
         setBounds(b);
+        // ID-Zähler über alle geladenen IDs heben (Persistenz → Kollisionsschutz für nextId).
+        const ids = [
+          ...career.stages.map((s) => s.id),
+          ...career.foundings.map((f) => f.id),
+          ...budget.incomes.map((i) => i.id),
+          ...budget.expenses.map((e) => e.id),
+          ...(base.goals ?? []).map((g) => g.id),
+          ...(base.stages ?? []).map((s) => s.id),
+          ...(base.specialFlows ?? []).map((f) => f.id),
+        ];
+        if (ids.length) ensureIdAbove(Math.max(...ids));
       })
       .catch((e) => setError(String(e)));
   }, []);
 
+  // Persistenz: jede Änderung in localStorage spiegeln.
+  useEffect(() => { localStorage.setItem(LS.career, JSON.stringify(career)); }, [career]);
+  useEffect(() => { localStorage.setItem(LS.budget, JSON.stringify(budget)); }, [budget]);
+  useEffect(() => { localStorage.setItem(LS.etfUi, JSON.stringify(etfUi)); }, [etfUi]);
+  useEffect(() => { localStorage.setItem(LS.netCalc, JSON.stringify(netCalc)); }, [netCalc]);
+  useEffect(() => { localStorage.setItem(LS.linkSource, JSON.stringify(linkSource)); }, [linkSource]);
+  useEffect(() => { localStorage.setItem(LS.linkNet, JSON.stringify(linkNetToCashflow)); }, [linkNetToCashflow]);
+  useEffect(() => { if (simInput) localStorage.setItem(LS.simInput, JSON.stringify(simInput)); }, [simInput]);
+
+  // Live-Verknüpfung Rechner → Cashflow: das berechnete Netto in die markierte "Netto-Gehalt"-Einnahme spiegeln.
+  useEffect(() => {
+    if (!linkNetToCashflow) return;
+    const net = Math.round(netCalc.net);
+    if (net <= 0) return;
+    setBudget((prev) => {
+      const hasFlag = prev.incomes.some((i) => i.source === "netcalc");
+      if (hasFlag) {
+        return { ...prev, incomes: prev.incomes.map((i) => (i.source === "netcalc" ? { ...i, amount: net } : i)) };
+      }
+      // Beim ersten Verknüpfen: passende Gehalts-Einnahme markieren, sonst die erste.
+      const idx = prev.incomes.findIndex((i) => /netto|gehalt|lohn/i.test(i.label));
+      const target = idx >= 0 ? idx : 0;
+      return {
+        ...prev,
+        incomes: prev.incomes.map((i, k) => (k === target ? { ...i, amount: net, source: "netcalc" as const } : i)),
+      };
+    });
+  }, [netCalc.net, linkNetToCashflow]);
+
   return (
     <Ctx.Provider
-      value={{ tab, setTab, theme, toggleTheme, simInput, setSimInput, bounds, career, setCareer, budget, setBudget, etfUi, setEtfUi, linkSource, setLinkSource, error }}
+      value={{ tab, setTab, theme, toggleTheme, simInput, setSimInput, simSnapshot, setSimSnapshot, bounds, career, setCareer, budget, setBudget, etfUi, setEtfUi, netCalc, setNetCalc, linkSource, setLinkSource, linkNetToCashflow, setLinkNetToCashflow, error }}
     >
       {children}
     </Ctx.Provider>
@@ -177,4 +334,9 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 let idCounter = 100;
 export function nextId(): number {
   return ++idCounter;
+}
+
+/** Hebt den ID-Zähler über [n], damit neue IDs nicht mit aus localStorage geladenen kollidieren. */
+export function ensureIdAbove(n: number): void {
+  if (Number.isFinite(n) && n >= idCounter) idCounter = Math.floor(n) + 1;
 }

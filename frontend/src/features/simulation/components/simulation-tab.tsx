@@ -12,10 +12,12 @@ import {
   YAxis,
 } from "recharts";
 import { calcSimulation } from "../api";
+import { ScenarioCompare } from "./scenario-compare";
 import { Check, NumField, RangeField, Toggle } from "@/components/form-fields";
 import { Collapsible, Stat } from "@/components/ui-elements";
 import { fmt, pctOf, rowLabel } from "@/utils/format";
 import {
+  IconArrowRight,
   IconBank,
   IconCar,
   IconCoins,
@@ -23,11 +25,41 @@ import {
   IconLink,
   IconRocket,
   IconTarget,
+  IconTransfer,
+  IconWallet,
 } from "@/components/icons";
 import { clampDividend, clampReturn, nextId, useApp } from "@/app/provider";
-import type { Goal, GoalIcon, GoalType, SimulationInput, SimulationResult } from "@/types";
+import type {
+  EmployeeStockPlan,
+  Goal,
+  GoalIcon,
+  GoalType,
+  GrantFrequency,
+  GrantType,
+  SimulationInput,
+  SimulationResult,
+  SpecialFlow,
+  SpecialFlowIcon,
+} from "@/types";
 
 const BIZ_COLOR = "#7c3aed";
+const STOCK_COLOR = "#d97706";
+
+const DEFAULT_STOCK_PLAN: EmployeeStockPlan = {
+  grantType: "fixedAmount",
+  grantValue: 5000,
+  grantFrequency: "yearly",
+  vestingMonths: 0,
+  sellIntervalMonths: 12,
+  sellPercentPerEvent: 50,
+  allocPortfolioPct: 100,
+  allocTagesgeldPct: 0,
+  allocPayoutPct: 0,
+  employerMatchEnabled: false,
+  employerMatchPercent: 50,
+  employerMatchCapAnnual: null,
+  expReturn: 7,
+};
 
 const GOAL_ICONS: Record<GoalIcon, (p: { size?: number }) => React.ReactNode> = {
   haus: IconHome,
@@ -38,9 +70,11 @@ const GOAL_ICONS: Record<GoalIcon, (p: { size?: number }) => React.ReactNode> = 
 };
 
 export function SimulationTab() {
-  const { simInput: input, setSimInput, bounds, error: appError, linkSource, setLinkSource, setTab } = useApp();
+  const { simInput: input, setSimInput, setSimSnapshot, bounds, error: appError, linkSource, setLinkSource, setTab } = useApp();
   const [result, setResult] = useState<SimulationResult | null>(null);
   const [error, setError] = useState<string | null>(null);
+  // Default = heutige Kaufkraft (real) gemaess Transparenz-Anspruch.
+  const [realView, setRealView] = useState(true);
 
   useEffect(() => {
     if (!input) return;
@@ -52,6 +86,19 @@ export function SimulationTab() {
       cancelled = true;
     };
   }, [input]);
+
+  // Abgeleitete Werte in den Store spiegeln, damit der Rentenlücke-Tab sie übernehmen kann.
+  useEffect(() => {
+    if (!input || !result) return;
+    const lastRow = result.rows[result.rows.length - 1];
+    if (!lastRow) return;
+    setSimSnapshot({
+      endCapital: lastRow.tot,
+      yearsToRetirement: input.years,
+      inflationRate: input.inflationRate,
+      realView,
+    });
+  }, [input, result, realView, setSimSnapshot]);
 
   const set = <K extends keyof SimulationInput>(key: K, val: SimulationInput[K]) =>
     setSimInput((prev) => (prev ? { ...prev, [key]: val } : prev));
@@ -67,6 +114,8 @@ export function SimulationTab() {
   if (!input) return <div className="muted">Lade Defaults…</div>;
 
   const last = result?.rows[result.rows.length - 1];
+  // Abzinsungsfaktor der letzten Zeile fuer die Kennzahlen (1 in Nominal-Ansicht).
+  const rf = realView && last ? last.realFactor : 1;
   const showDiv = input.type === "dist";
   const showWithdraw = showDiv && (input.divThresh || input.reinv !== "full");
   const showTax = showDiv && input.taxEnabled;
@@ -106,6 +155,12 @@ export function SimulationTab() {
   const updateGoal = (id: number, patch: Partial<Goal>) =>
     set("goals", goals.map((g) => (g.id === id ? { ...g, ...patch } : g)));
   const removeGoal = (id: number) => set("goals", goals.filter((g) => g.id !== id));
+
+  const flows = input.specialFlows ?? [];
+  const addFlow = (f: Omit<SpecialFlow, "id">) => set("specialFlows", [...flows, { ...f, id: nextId() }]);
+  const updateFlow = (id: number, patch: Partial<SpecialFlow>) =>
+    set("specialFlows", flows.map((f) => (f.id === id ? { ...f, ...patch } : f)));
+  const removeFlow = (id: number) => set("specialFlows", flows.filter((f) => f.id !== id));
 
   return (
     <div>
@@ -149,21 +204,40 @@ export function SimulationTab() {
           hint={input.netSalary > 0 ? `${pctOf(input.savingsRate, input.netSalary)} vom Netto` : undefined}
         />
 
+        <NumField
+          label="Startkapital / Rücklagen"
+          value={input.startCapital}
+          onChange={(v) => set("startCapital", Math.max(0, v))}
+          suffix="€"
+          step={1000}
+          hint="Bereits vorhandenes Vermögen zu Beginn"
+        />
+
         <div className="sim-ctrl">
-          <span className="ctrl-label">Aufteilung</span>
-          <div className="split-inputs">
-            <NumField label="ETF" value={input.etfAmount} onChange={(v) => set("etfAmount", v)} suffix="€" step={50} />
-            {input.hasTg && (
-              <NumField label="Tagesgeld" value={input.tgAmount} onChange={(v) => set("tgAmount", v)} suffix="€" step={50} />
-            )}
-          </div>
-          {input.hasTg && (
-            <div className="split-bar" title={`ETF ${Math.round(etfPct)}% · Tagesgeld ${Math.round(100 - etfPct)}%`}>
-              <div className="seg-etf" style={{ width: `${etfPct}%` }} />
-              <div className="seg-tg" style={{ width: `${100 - etfPct}%` }} />
-            </div>
+          {input.hasTg ? (
+            <>
+              <span className="ctrl-label">Aufteilung</span>
+              <div className="split-inputs">
+                <NumField label="ETF" value={input.etfAmount} onChange={(v) => set("etfAmount", v)} suffix="€" step={50} />
+                <NumField label="Tagesgeld" value={input.tgAmount} onChange={(v) => set("tgAmount", v)} suffix="€" step={50} />
+              </div>
+              <div className="split-bar" title={`ETF ${Math.round(etfPct)}% · Tagesgeld ${Math.round(100 - etfPct)}%`}>
+                <div className="seg-etf" style={{ width: `${etfPct}%` }} />
+                <div className="seg-tg" style={{ width: `${100 - etfPct}%` }} />
+              </div>
+            </>
+          ) : (
+            <NumField
+              label="ETF-Sparrate"
+              value={input.etfAmount}
+              onChange={(v) => set("etfAmount", v)}
+              suffix="€ / Monat"
+              step={50}
+            />
           )}
-          <Check label="Tagesgeld besparen" checked={input.hasTg} onChange={(v) => set("hasTg", v)} />
+          <div style={{ marginTop: 10 }}>
+            <Check label="Tagesgeld besparen" checked={input.hasTg} onChange={(v) => set("hasTg", v)} />
+          </div>
           {splitWarn && <div className="hint warn">Summe weicht von der Sparrate ab</div>}
         </div>
 
@@ -201,16 +275,74 @@ export function SimulationTab() {
               onChange={(v) => set("type", v)}
             />
           </div>
+          <div style={{ marginTop: 10 }}>
+            <Check
+              label="Rendite-Unsicherheit zeigen"
+              checked={input.montecarlo}
+              onChange={(v) => set("montecarlo", v)}
+            />
+            {input.montecarlo && (
+              <div style={{ marginTop: 6 }}>
+                <RangeField
+                  label="Renditeschwankung (σ)"
+                  value={input.returnStdDev}
+                  onChange={(v) => set("returnStdDev", v)}
+                  min={5}
+                  max={25}
+                  step={1}
+                  display={`± ${input.returnStdDev} % p.a.`}
+                />
+                <div className="hint">400 Simulationen mit zufälliger Jahresrendite — Band = 10.–90. Perzentil.</div>
+              </div>
+            )}
+          </div>
         </div>
       </section>
 
+      {/* ── Ansicht: Nominal vs. heutige Kaufkraft ── */}
+      <div className="panel view-bar">
+        <div className="view-toggle">
+          <span className="ctrl-label">Ansicht</span>
+          <Toggle
+            options={[
+              { value: "real", label: "Heutige Kaufkraft" },
+              { value: "nominal", label: "Nominal" },
+            ]}
+            value={realView ? "real" : "nominal"}
+            onChange={(v) => setRealView(v === "real")}
+          />
+        </div>
+        <div className="view-infl">
+          <NumField
+            label="Inflation"
+            value={input.inflationRate}
+            onChange={(v) => set("inflationRate", v)}
+            suffix="% p.a."
+            step={0.1}
+            min={0}
+            max={15}
+          />
+        </div>
+        <div className="hint view-hint">
+          {realView
+            ? "Alle Beträge auf heutige Kaufkraft abgezinst — was das Vermögen in heutigem Geld wert ist."
+            : "Nominale Beträge ohne Inflationsbereinigung (künftige Euro-Beträge)."}
+        </div>
+      </div>
+
       {/* ── Kennzahlen ── */}
       <div className="stats">
-        <Stat label="Endvermögen" value={last ? fmt(last.tot) : "—"} tone="accent" />
-        <Stat label="Eingezahltes Kapital" value={last ? fmt(last.inv) : "—"} tone="muted" />
-        <Stat label="Gesamtgewinn" value={last ? fmt(last.tot - last.inv) : "—"} tone="green" />
+        <Stat label={realView ? "Endvermögen (heutige Kaufkraft)" : "Endvermögen"} value={last ? fmt(last.tot * rf) : "—"} tone="accent" />
+        <Stat label="Eingezahltes Kapital" value={last ? fmt(last.inv * rf) : "—"} tone="muted" />
+        <Stat label="Gesamtgewinn" value={last ? fmt((last.tot - last.inv) * rf) : "—"} tone="green" />
+        {last && last.biz > 0 && (
+          <Stat label="davon Unternehmen (Gründungen)" value={fmt(last.biz * rf)} tone="gold" />
+        )}
+        {last && last.stock > 0 && (
+          <Stat label="davon Mitarbeiteraktien" value={fmt(last.stock * rf)} tone="gold" />
+        )}
         {showDiv ? (
-          <Stat label="Ausschüttungen gesamt (brutto)" value={last ? fmt(last.div) : "—"} tone="gold" />
+          <Stat label="Ausschüttungen gesamt (brutto)" value={last ? fmt(last.div * rf) : "—"} tone="gold" />
         ) : (
           <Stat
             label="Rendite-Faktor"
@@ -221,18 +353,26 @@ export function SimulationTab() {
         {showDiv && (
           <Stat
             label={showTax ? "Monatl. Dividende netto (Ende)" : "Monatl. Dividende (Ende)"}
-            value={last ? fmt(showTax ? last.lastMonthlyDivNet : last.lastMonthlyDiv) + " / Mo." : "—"}
+            value={last ? fmt((showTax ? last.lastMonthlyDivNet : last.lastMonthlyDiv) * rf) + " / Mo." : "—"}
             tone="green"
           />
         )}
-        {showWithdraw && <Stat label="Entnom. Dividenden ges." value={last ? fmt(last.withdrawn) : "—"} tone="gold" />}
-        {showTaxPaid && <Stat label="Gezahlte Steuern ges." value={last ? fmt(last.taxPaid) : "—"} tone="red" />}
+        {showWithdraw && <Stat label="Entnom. Dividenden ges." value={last ? fmt(last.withdrawn * rf) : "—"} tone="gold" />}
+        {showTaxPaid && <Stat label="Gezahlte Steuern ges." value={last ? fmt(last.taxPaid * rf) : "—"} tone="red" />}
       </div>
+
+      {last && (input.startCapital > 0 || (input.goals?.length ?? 0) > 0 || (input.specialFlows?.length ?? 0) > 0) && (
+        <p className="stats-note">
+          Das <strong>Endvermögen</strong> ist dein Gesamtwert am Ende des Horizonts: ETF, Tagesgeld und Firmenwerte aus
+          Gründungen zusammengerechnet. Käufe (z. B. Häuser) und Sonderausgaben sind bereits abgezogen, Startkapital und
+          Zuflüsse (z. B. Erbe) enthalten.
+        </p>
+      )}
 
       {result && <Milestones input={input} result={result} onJump={(y) => set("years", Math.min(Math.max(y, 1), 50))} />}
 
       {/* ── Großer Graph ── */}
-      {result && <PortfolioChart input={input} result={result} />}
+      {result && <PortfolioChart input={input} result={result} realView={realView} />}
 
       {/* ── Detail-Einstellungen ── */}
       <div className="sim-details">
@@ -521,6 +661,22 @@ export function SimulationTab() {
           <GoalsSection goals={goals} result={result} onAdd={addGoal} onUpdate={updateGoal} onRemove={removeGoal} />
         </Collapsible>
 
+        <Collapsible title="Sonderzahlungen">
+          <SpecialFlowsSection flows={flows} onAdd={addFlow} onUpdate={updateFlow} onRemove={removeFlow} />
+        </Collapsible>
+
+        <Collapsible title="Mitarbeiteraktien">
+          <EmployeeStockSection
+            plan={input.employeeStock}
+            grossSalary={input.grossSalary}
+            onToggle={(on) => set("employeeStock", on ? DEFAULT_STOCK_PLAN : null)}
+            onChange={(patch) =>
+              set("employeeStock", { ...(input.employeeStock ?? DEFAULT_STOCK_PLAN), ...patch })
+            }
+            onGross={(v) => set("grossSalary", Math.max(0, v))}
+          />
+        </Collapsible>
+
         <Collapsible title="Ziel-Vermögen">
           <Check
             label="Ziel-Vermögen aktivieren"
@@ -547,6 +703,29 @@ export function SimulationTab() {
           )}
         </Collapsible>
       </div>
+
+      {input && (
+        <section className="panel wd-panel">
+          <div className="sec-title">Szenario-Vergleich</div>
+          <ScenarioCompare base={input} realView={realView} />
+        </section>
+      )}
+
+      {result && last && (
+        <section className="panel wd-jump">
+          <div className="wd-jump-text">
+            <div className="sec-title">Entnahmephase &amp; Rentenlücke</div>
+            <p className="muted">
+              Dein Endvermögen von <strong>{fmt(last.tot)}</strong> wird automatisch in die Rentenlücke-Planung
+              übernommen — dort vergleichst du Entnahmestrategien und schließt deine Versorgungslücke.
+            </p>
+          </div>
+          <button className="wd-jump-btn" onClick={() => setTab("withdrawal")} aria-label="Zur Rentenlücke-Planung">
+            Rentenlücke planen
+            <IconArrowRight size={16} />
+          </button>
+        </section>
+      )}
 
       <p className="disclaimer">
         * Historische Renditen sind keine Garantie für zukünftige Ergebnisse. Alle Berechnungen sind vereinfachte
@@ -766,32 +945,355 @@ function GoalsSection({
   );
 }
 
+// ── Sonderzahlungen (Erbe, Bonus, Anschaffungen) ──────────────────────────────
+
+const FLOW_ICONS: Record<SpecialFlowIcon, (p: { size?: number }) => React.ReactNode> = {
+  erbe: IconWallet,
+  bonus: IconCoins,
+  haus: IconHome,
+  auto: IconCar,
+  custom: IconTransfer,
+};
+
+const FLOW_PRESETS: { label: string; make: () => Omit<SpecialFlow, "id"> }[] = [
+  { label: "Erbe", make: () => ({ name: "Erbschaft", amount: 50000, year: 10, month: 0, recurring: false, intervalMonths: 12, icon: "erbe" }) },
+  { label: "Bonus", make: () => ({ name: "Bonus", amount: 5000, year: 1, month: 0, recurring: true, intervalMonths: 12, icon: "bonus" }) },
+  { label: "Anschaffung", make: () => ({ name: "Anschaffung", amount: -20000, year: 5, month: 0, recurring: false, intervalMonths: 12, icon: "custom" }) },
+];
+
+function SpecialFlowsSection({
+  flows,
+  onAdd,
+  onUpdate,
+  onRemove,
+}: {
+  flows: SpecialFlow[];
+  onAdd: (f: Omit<SpecialFlow, "id">) => void;
+  onUpdate: (id: number, patch: Partial<SpecialFlow>) => void;
+  onRemove: (id: number) => void;
+}) {
+  return (
+    <div className="goals">
+      {flows.length === 0 ? (
+        <div className="stages-empty">
+          Keine Sonderzahlungen. Zuflüsse (Erbe, Bonus) erhöhen das Depot, Abflüsse (Anschaffung) werden entnommen —
+          jeweils im gewählten Jahr, optional wiederkehrend.
+        </div>
+      ) : (
+        flows.map((f) => {
+          const isIn = f.amount >= 0;
+          const col = isIn ? "var(--green)" : "var(--red)";
+          const mag = Math.abs(f.amount);
+          const Icon = FLOW_ICONS[f.icon] ?? IconTransfer;
+          const setDir = (dir: "in" | "out") => onUpdate(f.id, { amount: (dir === "in" ? 1 : -1) * mag });
+          const setMag = (v: number) => onUpdate(f.id, { amount: (isIn ? 1 : -1) * Math.max(0, v) });
+          return (
+            <div className="goal-row" key={f.id} style={{ borderLeft: `3px solid ${col}` }}>
+              <div className="goal-head">
+                <span className="goal-ic" style={{ background: col + "1c", color: col }}>
+                  <Icon size={16} />
+                </span>
+                <input
+                  className="goal-name"
+                  value={f.name}
+                  placeholder="Bezeichnung"
+                  onChange={(e) => onUpdate(f.id, { name: e.target.value })}
+                />
+                <span className="goal-tag" style={{ color: col }}>{isIn ? "Zufluss" : "Abfluss"}</span>
+                <button className="icon-btn" title="Entfernen" onClick={() => onRemove(f.id)}>✕</button>
+              </div>
+              <div style={{ marginBottom: 10 }}>
+                <Toggle
+                  options={[
+                    { value: "in", label: "Zufluss (+)" },
+                    { value: "out", label: "Abfluss (−)" },
+                  ]}
+                  value={isIn ? "in" : "out"}
+                  onChange={setDir}
+                />
+              </div>
+              <div className="goal-fields">
+                <NumField label="Betrag" value={mag} onChange={setMag} suffix="€" step={1000} />
+                <NumField
+                  label="Im Jahr"
+                  value={f.year}
+                  onChange={(v) => onUpdate(f.id, { year: Math.min(Math.max(0, v), 49) })}
+                  step={1}
+                />
+                <NumField
+                  label="Monat"
+                  value={f.month + 1}
+                  onChange={(v) => onUpdate(f.id, { month: Math.min(Math.max(1, v), 12) - 1 })}
+                  step={1}
+                  min={1}
+                  max={12}
+                />
+              </div>
+              <div style={{ marginTop: 10 }}>
+                <Check
+                  label="Wiederkehrend"
+                  checked={f.recurring}
+                  onChange={(v) => onUpdate(f.id, { recurring: v })}
+                />
+                {f.recurring && (
+                  <div style={{ marginTop: 8 }}>
+                    <Toggle
+                      options={[
+                        { value: "12", label: "jährlich" },
+                        { value: "1", label: "monatlich" },
+                      ]}
+                      value={String(f.intervalMonths) as "12" | "1"}
+                      onChange={(v) => onUpdate(f.id, { intervalMonths: Number(v) })}
+                    />
+                  </div>
+                )}
+              </div>
+              <div className="goal-status muted" style={{ marginTop: 8 }}>
+                {isIn ? "+" : "−"}
+                {fmt(mag)} {isIn ? "fließen ins Depot" : "werden entnommen"} ab Jahr {f.year}, Monat {f.month + 1}
+                {f.recurring ? ` — wiederkehrend ${f.intervalMonths === 1 ? "monatlich" : "jährlich"}` : " (einmalig)"}.
+              </div>
+            </div>
+          );
+        })
+      )}
+      <div className="goal-add">
+        {FLOW_PRESETS.map((p) => (
+          <button key={p.label} className="btn ghost-accent" onClick={() => onAdd(p.make())}>
+            + {p.label}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+// ── Mitarbeiteraktien ─────────────────────────────────────────────────────────
+
+function EmployeeStockSection({
+  plan,
+  grossSalary,
+  onToggle,
+  onChange,
+  onGross,
+}: {
+  plan: EmployeeStockPlan | null;
+  grossSalary: number;
+  onToggle: (on: boolean) => void;
+  onChange: (patch: Partial<EmployeeStockPlan>) => void;
+  onGross: (v: number) => void;
+}) {
+  const [salaryPeriod, setSalaryPeriod] = useState<"month" | "year">("month");
+
+  if (!plan) {
+    return (
+      <div>
+        <div className="stages-empty">
+          Aktienpaket vom Arbeitgeber: Zuteilung als geldwerter Vorteil (mindert das Netto), wächst als
+          eigene Vermögensposition und wird nach Plan verkauft — Erlös wahlweise ins Depot, Tagesgeld oder
+          als Auszahlung.
+        </div>
+        <button className="btn ghost-accent" onClick={() => onToggle(true)} style={{ marginTop: 10 }}>
+          <IconCoins size={14} /> Mitarbeiteraktien aktivieren
+        </button>
+      </div>
+    );
+  }
+
+  const allocSum = plan.allocPortfolioPct + plan.allocTagesgeldPct + plan.allocPayoutPct;
+  const allocWarn = Math.abs(allocSum - 100) > 0.5;
+
+  return (
+    <div className="goals">
+      <div className="goal-row" style={{ borderLeft: `3px solid ${STOCK_COLOR}` }}>
+        <div className="goal-head">
+          <span className="goal-ic" style={{ background: STOCK_COLOR + "1c", color: STOCK_COLOR }}>
+            <IconCoins size={16} />
+          </span>
+          <span className="goal-name" style={{ fontWeight: 700 }}>Aktienpaket</span>
+          <button className="icon-btn" title="Entfernen" onClick={() => onToggle(false)}>✕</button>
+        </div>
+
+        {/* Zuteilung */}
+        <div className="field">
+          <label>Zuteilung als</label>
+          <Toggle
+            options={[
+              { value: "fixedAmount", label: "Festbetrag (€)" },
+              { value: "percentOfGross", label: "% vom Brutto" },
+            ]}
+            value={plan.grantType}
+            onChange={(v) => onChange({ grantType: v as GrantType })}
+          />
+        </div>
+        <NumField
+          label={plan.grantType === "fixedAmount" ? "Betrag je Zuteilung" : "Anteil vom Jahresbrutto"}
+          value={plan.grantValue}
+          onChange={(v) => onChange({ grantValue: Math.max(0, v) })}
+          suffix={plan.grantType === "fixedAmount" ? "€" : "%"}
+          step={plan.grantType === "fixedAmount" ? 500 : 1}
+        />
+        <div className="field" style={{ marginTop: 10 }}>
+          <label>Brutto-Gehalt (für Steuerberechnung)</label>
+          <Toggle
+            options={[
+              { value: "month", label: "pro Monat" },
+              { value: "year", label: "pro Jahr" },
+            ]}
+            value={salaryPeriod}
+            onChange={(v) => setSalaryPeriod(v as "month" | "year")}
+          />
+        </div>
+        <NumField
+          label={salaryPeriod === "year" ? "Brutto-Jahresgehalt" : "Brutto-Monatsgehalt"}
+          value={salaryPeriod === "year" ? Math.round(grossSalary * 12) : grossSalary}
+          onChange={(v) => onGross(salaryPeriod === "year" ? v / 12 : v)}
+          suffix="€"
+          step={salaryPeriod === "year" ? 1000 : 100}
+        />
+        <div className="field" style={{ marginTop: 10 }}>
+          <label>Turnus</label>
+          <Toggle
+            options={[
+              { value: "once", label: "Einmalig" },
+              { value: "yearly", label: "Jährlich" },
+              { value: "monthly", label: "Monatlich" },
+            ]}
+            value={plan.grantFrequency}
+            onChange={(v) => onChange({ grantFrequency: v as GrantFrequency })}
+          />
+        </div>
+        <NumField
+          label="Erwartete Rendite des Pakets"
+          value={plan.expReturn}
+          onChange={(v) => onChange({ expReturn: Math.max(0, v) })}
+          suffix="% p.a."
+          step={0.5}
+        />
+        {grossSalary <= 0 && (
+          <div className="hint warn" style={{ marginTop: 6 }}>
+            Ohne Brutto-Gehalt wird keine Abgabenlast berechnet — die Zuteilung fließt steuerfrei ins Paket.
+          </div>
+        )}
+
+        {/* Verkaufsplan */}
+        <div style={{ marginTop: 12, paddingTop: 12, borderTop: "1px solid rgba(var(--accent-rgb),0.18)" }}>
+          <div className="sec-title" style={{ marginBottom: 8 }}>Verkaufsplan</div>
+          <div className="goal-fields">
+            <NumField
+              label="Verkaufsintervall"
+              value={plan.sellIntervalMonths}
+              onChange={(v) => onChange({ sellIntervalMonths: Math.max(0, Math.round(v)) })}
+              suffix="Monate"
+              step={1}
+              hint="0 = sofort bei Zuteilung"
+            />
+            <NumField
+              label="Verkaufsanteil je Mal"
+              value={plan.sellPercentPerEvent}
+              onChange={(v) => onChange({ sellPercentPerEvent: Math.min(Math.max(0, v), 100) })}
+              suffix="%"
+              step={5}
+            />
+          </div>
+        </div>
+
+        {/* Drei-Wege-Allokation des Erlöses */}
+        <div style={{ marginTop: 12, paddingTop: 12, borderTop: "1px solid rgba(var(--accent-rgb),0.18)" }}>
+          <div className="sec-title" style={{ marginBottom: 8 }}>Verwendung des Erlöses</div>
+          <div className="goal-fields">
+            <NumField
+              label="ins Depot"
+              value={plan.allocPortfolioPct}
+              onChange={(v) => onChange({ allocPortfolioPct: Math.min(Math.max(0, v), 100) })}
+              suffix="%"
+              step={5}
+            />
+            <NumField
+              label="ins Tagesgeld"
+              value={plan.allocTagesgeldPct}
+              onChange={(v) => onChange({ allocTagesgeldPct: Math.min(Math.max(0, v), 100) })}
+              suffix="%"
+              step={5}
+            />
+            <NumField
+              label="Auszahlung"
+              value={plan.allocPayoutPct}
+              onChange={(v) => onChange({ allocPayoutPct: Math.min(Math.max(0, v), 100) })}
+              suffix="%"
+              step={5}
+            />
+          </div>
+          <div className={`hint ${allocWarn ? "warn" : ""}`} style={{ marginTop: 6 }}>
+            Summe: {Math.round(allocSum)} %{allocWarn ? " — sollte 100 % ergeben" : ""}
+          </div>
+        </div>
+
+        {/* Arbeitgeber-Matching */}
+        <div style={{ marginTop: 12, paddingTop: 12, borderTop: "1px solid rgba(var(--accent-rgb),0.18)" }}>
+          <Check
+            label="Arbeitgeber-Matching"
+            checked={plan.employerMatchEnabled}
+            onChange={(v) => onChange({ employerMatchEnabled: v })}
+          />
+          {plan.employerMatchEnabled && (
+            <div className="goal-fields" style={{ marginTop: 8 }}>
+              <NumField
+                label="Matching-Satz"
+                value={plan.employerMatchPercent}
+                onChange={(v) => onChange({ employerMatchPercent: Math.max(0, v) })}
+                suffix="%"
+                step={5}
+                hint="% des Mitarbeiter-Betrags"
+              />
+              <NumField
+                label="Matching-Cap (Jahr)"
+                value={plan.employerMatchCapAnnual ?? 0}
+                onChange={(v) => onChange({ employerMatchCapAnnual: v > 0 ? v : null })}
+                suffix="€"
+                step={500}
+                hint="0 = kein Limit"
+              />
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}
+
 // ── Chart ────────────────────────────────────────────────────────────────────
 
 const tooltipStyle = {
-  background: "#ffffff",
+  background: "var(--surface)",
   border: "1px solid var(--line)",
   borderRadius: 10,
   fontSize: 12.5,
-  boxShadow: "0 8px 24px rgba(21,36,59,0.12)",
+  boxShadow: "var(--shadow-lg)",
 };
 
 const TG_COLOR = "#0284c7";
 
-function useChartData(result: SimulationResult) {
-  return useMemo(
-    () =>
-      result.rows.map((r) => ({
+function useChartData(result: SimulationResult, realView: boolean) {
+  return useMemo(() => {
+    const bandByMonth = new Map(result.bands.map((b) => [b.month, b]));
+    return result.rows.map((r) => {
+      const f = realView ? r.realFactor : 1;
+      const b = bandByMonth.get(r.month);
+      return {
         label: rowLabel(r.month, result.stepMonths),
         month: r.month,
-        tot: Math.round(r.tot),
-        inv: Math.round(r.inv),
-        etf: Math.round(r.etf),
-        tg: Math.round(r.tg),
-        biz: Math.round(r.biz),
-      })),
-    [result]
-  );
+        tot: Math.round(r.tot * f),
+        inv: Math.round(r.inv * f),
+        etf: Math.round(r.etf * f),
+        tg: Math.round(r.tg * f),
+        biz: Math.round(r.biz * f),
+        stock: Math.round(r.stock * f),
+        band: b ? ([Math.round(b.p10 * f), Math.round(b.p90 * f)] as [number, number]) : undefined,
+        p50: b ? Math.round(b.p50 * f) : undefined,
+      };
+    });
+  }, [result, realView]);
 }
 
 function yTick(v: number): string {
@@ -805,17 +1307,18 @@ function PortfolioTooltip({
   showTg,
 }: {
   active?: boolean;
-  payload?: Array<{ payload: { tot: number; etf: number; tg: number; biz: number; inv: number } }>;
+  payload?: Array<{ payload: { tot: number; etf: number; tg: number; biz: number; stock: number; inv: number } }>;
   label?: string;
   showTg: boolean;
 }) {
   if (!active || !payload || !payload.length) return null;
   const r = payload[0].payload;
-  // Bestandteile in Stapel-Reihenfolge (von unten nach oben): Tagesgeld → ETF → Unternehmen
+  // Bestandteile in Stapel-Reihenfolge (von unten nach oben): Tagesgeld → ETF → Unternehmen → Mitarbeiteraktien
   const parts: { label: string; value: number; color: string }[] = [
     ...(showTg ? [{ label: "Tagesgeld", value: r.tg, color: TG_COLOR }] : []),
     { label: "ETF-Portfolio", value: r.etf, color: "var(--accent)" },
     ...(r.biz > 0 ? [{ label: "Unternehmen", value: r.biz, color: BIZ_COLOR }] : []),
+    ...(r.stock > 0 ? [{ label: "Mitarbeiteraktien", value: r.stock, color: STOCK_COLOR }] : []),
   ];
   return (
     <div style={{ ...tooltipStyle, padding: "11px 13px", minWidth: 210 }}>
@@ -856,15 +1359,17 @@ function PortfolioTooltip({
           <span style={{ width: 9, height: 0, borderTop: "2px dashed #aab6c6", display: "inline-block" }} />
           Eingezahlt
         </span>
-        <span style={{ color: "#8b99ab", fontVariantNumeric: "tabular-nums" }}>{fmt(r.inv)}</span>
+        <span style={{ color: "var(--muted)", fontVariantNumeric: "tabular-nums" }}>{fmt(r.inv)}</span>
       </div>
     </div>
   );
 }
 
-function PortfolioChart({ input, result }: { input: SimulationInput; result: SimulationResult }) {
-  const data = useChartData(result);
+function PortfolioChart({ input, result, realView }: { input: SimulationInput; result: SimulationResult; realView: boolean }) {
+  const data = useChartData(result, realView);
   const hasBiz = data.some((d) => d.biz > 0);
+  const hasStock = data.some((d) => d.stock > 0);
+  const hasBands = result.bands.length > 0;
   const eventGoals = (input.goals ?? []).filter((g) => g.type === "purchase" || g.type === "business");
   const divGoalEtfNeed =
     input.type === "dist" && input.divThresh && input.divYield > 0
@@ -873,7 +1378,10 @@ function PortfolioChart({ input, result }: { input: SimulationInput; result: Sim
 
   return (
     <div className="chart-card chart-hero">
-      <div className="chart-lbl">Vermögensentwicklung &amp; Aufteilung</div>
+      <div className="chart-lbl">
+        Vermögensentwicklung &amp; Aufteilung
+        <span className="chart-mode">{realView ? "heutige Kaufkraft" : "nominal"}</span>
+      </div>
       <ResponsiveContainer width="100%" height={520}>
         <ComposedChart data={data} margin={{ top: 8, right: 18, left: 6, bottom: 0 }}>
           <defs>
@@ -888,6 +1396,14 @@ function PortfolioChart({ input, result }: { input: SimulationInput; result: Sim
             <linearGradient id="gBiz" x1="0" y1="0" x2="0" y2="1">
               <stop offset="0%" stopColor={BIZ_COLOR} stopOpacity={0.5} />
               <stop offset="100%" stopColor={BIZ_COLOR} stopOpacity={0.3} />
+            </linearGradient>
+            <linearGradient id="gStock" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stopColor={STOCK_COLOR} stopOpacity={0.5} />
+              <stop offset="100%" stopColor={STOCK_COLOR} stopOpacity={0.3} />
+            </linearGradient>
+            <linearGradient id="gBand" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stopColor="var(--gold)" stopOpacity={0.22} />
+              <stop offset="100%" stopColor="var(--gold)" stopOpacity={0.08} />
             </linearGradient>
           </defs>
           <CartesianGrid strokeDasharray="3 3" stroke="#e4e9f0" />
@@ -932,6 +1448,43 @@ function PortfolioChart({ input, result }: { input: SimulationInput; result: Sim
               animationDuration={500}
             />
           )}
+          {hasStock && (
+            <Area
+              name="Mitarbeiteraktien"
+              type="monotone"
+              dataKey="stock"
+              stackId="w"
+              stroke={STOCK_COLOR}
+              strokeWidth={2}
+              fill="url(#gStock)"
+              dot={false}
+              animationDuration={500}
+            />
+          )}
+          {hasBands && (
+            <Area
+              name="Rendite-Korridor (10–90 %)"
+              type="monotone"
+              dataKey="band"
+              stroke="none"
+              fill="url(#gBand)"
+              dot={false}
+              activeDot={false}
+              animationDuration={500}
+            />
+          )}
+          {hasBands && (
+            <Line
+              name="Median (50 %)"
+              type="monotone"
+              dataKey="p50"
+              stroke="var(--gold)"
+              strokeWidth={2}
+              strokeDasharray="2 4"
+              dot={false}
+              animationDuration={500}
+            />
+          )}
           <Line
             name="Eingezahltes Kapital"
             type="monotone"
@@ -942,7 +1495,7 @@ function PortfolioChart({ input, result }: { input: SimulationInput; result: Sim
             dot={false}
             animationDuration={500}
           />
-          {input.hasTargetWealth && (
+          {input.hasTargetWealth && !realView && (
             <ReferenceLine
               y={input.targetWealth}
               stroke="var(--gold)"
@@ -950,7 +1503,7 @@ function PortfolioChart({ input, result }: { input: SimulationInput; result: Sim
               label={{ value: `Ziel ${fmt(input.targetWealth)}`, fill: "var(--gold)", fontSize: 11, position: "insideTopRight" }}
             />
           )}
-          {divGoalEtfNeed !== null && (
+          {divGoalEtfNeed !== null && !realView && (
             <ReferenceLine
               y={divGoalEtfNeed}
               stroke="rgba(var(--accent-rgb),0.55)"
@@ -981,6 +1534,23 @@ function PortfolioChart({ input, result }: { input: SimulationInput; result: Sim
                 stroke={col}
                 strokeDasharray="3 4"
                 label={{ value: g.name, fill: col, fontSize: 10, position: "insideTopLeft" }}
+              />
+            );
+          })}
+          {(input.specialFlows ?? []).map((f) => {
+            const col = f.amount >= 0 ? "var(--green)" : "var(--red)";
+            return (
+              <ReferenceLine
+                key={`flow-${f.id}`}
+                x={`Jahr ${f.year}`}
+                stroke={col}
+                strokeDasharray="2 3"
+                label={{
+                  value: `${f.amount >= 0 ? "+" : "−"}${f.name}`,
+                  fill: col,
+                  fontSize: 10,
+                  position: "insideBottomLeft",
+                }}
               />
             );
           })}
