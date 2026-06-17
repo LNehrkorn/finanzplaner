@@ -1,0 +1,6 @@
+# H2-Stammdaten-DB (wird beim Start erzeugt + geseedet)
+/data/*.db
+# Lokales bootRun-Log
+bootrun.log
+# Altes dateibasiertes Depot (jetzt im Browser)
+/data/portfolio.json

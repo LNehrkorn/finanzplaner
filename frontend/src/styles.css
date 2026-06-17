@@ -145,6 +145,7 @@ body {
 :root {
   --rail-w: 72px;
   --rail-w-open: 248px;
+  --content-max: 1280px;   /* einheitliche Inhaltsbreite: Startseite + alle Tool-Tabs */
 }
 
 .app { min-height: 100vh; }
@@ -269,7 +270,7 @@ body {
 
 /* ═══════════ Startseite ═══════════ */
 
-.home { max-width: 1180px; margin: 0 auto; position: relative; }
+.home { max-width: var(--content-max); margin: 0 auto; position: relative; }
 
 .hero {
   position: relative; z-index: 1;
@@ -1456,8 +1457,13 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.2); box-sha
 .content-inner {
   position: relative;
   z-index: 1;
+  max-width: var(--content-max);
+  margin-inline: auto;
   animation: tabEnter 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
+/* Opt-in Full-Bleed: ein Tab, der bewusst die volle Content-Breite braucht
+   (z. B. Welt-Karte, breite Charts), setzt `fluid` am content-inner-Wrapper. */
+.content-inner.fluid { max-width: none; }
 @keyframes tabEnter {
   from { opacity: 0; transform: translateY(10px); }
   to { opacity: 1; transform: none; }

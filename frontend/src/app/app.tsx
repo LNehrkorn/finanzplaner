@@ -20,6 +20,9 @@ const TABS: { id: TabId; icon: React.ReactNode; label: string }[] = [
   { id: "depot", icon: <IconWallet size={18} />, label: "Depot" },
 ];
 
+// Tabs, die bewusst die volle Content-Breite nutzen (Full-Bleed statt --content-max).
+const FLUID_TABS = new Set<TabId>([]);
+
 function Shell() {
   const { tab, setTab, theme, toggleTheme } = useApp();
   const dark = theme === "dark";
@@ -67,7 +70,7 @@ function Shell() {
 
       <main className="content">
         <TabBackdrop tab={tab} />
-        <div className="content-inner" key={tab}>
+        <div className={`content-inner${FLUID_TABS.has(tab) ? " fluid" : ""}`} key={tab}>
           {tab === "home" && <HomePage />}
           {tab === "sim" && <SimulationTab />}
           {tab === "career" && <CareerTab />}

@@ -1,0 +1,15 @@
+# Test-Profil: JPA-Schicht gegen H2. @DataJpaTest stellt die eingebettete
+# Datenquelle bereit; Flyway aus, das Schema generiert Hibernate aus den Entitaeten.
+spring:
+  flyway:
+    enabled: false
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false
+  jackson:
+    default-property-inclusion: always
+
+app:
+  cors:
+    allowed-origin: http://localhost:5173

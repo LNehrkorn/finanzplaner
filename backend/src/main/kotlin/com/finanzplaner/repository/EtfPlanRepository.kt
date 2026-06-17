@@ -2,18 +2,13 @@ package com.finanzplaner.repository
 
 import com.finanzplaner.model.EtfPlan
 import com.finanzplaner.model.PlanPosition
-import org.springframework.stereotype.Repository
 
 /**
- * Vordefinierte Portfolio-Plaene mit konkreten, an deutschen Boersen
- * verfuegbaren (Xetra, sparplanfaehigen) UCITS-ETFs.
+ * Kuratierte Saat der Portfolio-Plaene (in DB geseedet, gelesen ueber [EtfPlanRepository]).
  */
-@Repository
-class EtfPlanRepository {
+object EtfPlanSeed {
 
-    fun findAll(): List<EtfPlan> = ALL
-
-    private val ALL: List<EtfPlan> = listOf(
+    val all: List<EtfPlan> = listOf(
         EtfPlan(
             id = "one-etf",
             name = "Die 1-ETF-Lösung",

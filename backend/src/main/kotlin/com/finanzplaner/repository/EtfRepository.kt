@@ -1,25 +1,16 @@
 package com.finanzplaner.repository
 
 import com.finanzplaner.model.Etf
-import org.springframework.stereotype.Repository
 
 /**
- * Kuratierte Datenbank deutscher UCITS-ETFs (Xetra-handelbar, sparplanfaehig).
- * Portiert aus `legacy/js/data/etf-database.js`, erweitert um erwartete
- * Langfrist-Rendite (expReturn) und Ausschuettungs-Kalender (payoutMonths).
+ * Kuratierte Saat des ETF-Katalogs (deutsche UCITS-ETFs, Xetra-handelbar).
+ * Wird beim Start in die DB geseedet; gelesen wird ueber [EtfRepository] aus der DB.
  */
-@Repository
-class EtfRepository {
+object EtfSeed {
 
     private val Q = listOf(3, 6, 9, 12) // quartalsweise Ausschuettung
 
-    fun findAll(): List<Etf> = ALL
-
-    fun byTicker(ticker: String): Etf = byTickerMap.getValue(ticker)
-
-    fun byTickerOrNull(ticker: String): Etf? = byTickerMap[ticker]
-
-    private val ALL: List<Etf> = listOf(
+    val all: List<Etf> = listOf(
         // ── GLOBAL / WORLD ──
         Etf("XMAW", "IE00BJ0KDQ92", "Xtrackers MSCI World Swap UCITS ETF 1C", true, 0.12, 0.0, 7.0, 1500,
             "Breite Industrieländer-Abdeckung per Swap-Replikation. Sehr kosteneffizient.", emptyList(),
@@ -256,6 +247,4 @@ class EtfRepository {
             "Unternehmen aus dem strukturell wachsenden Cybersecurity-Markt.", emptyList(),
             mapOf("usa" to 70.0, "gb" to 6.0, "jp" to 5.0, "kr" to 3.0, "eu_x" to 16.0)),
     )
-
-    private val byTickerMap: Map<String, Etf> = ALL.associateBy { it.ticker }
 }

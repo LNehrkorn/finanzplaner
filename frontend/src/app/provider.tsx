@@ -161,6 +161,24 @@ const LS = {
   simInput: "finext-siminput",
 } as const;
 
+// Schema-Version der persistierten Tool-Zustände. Bei BREAKING-Strukturänderungen
+// hochzählen → alte Browserstände werden verworfen, statt zur Laufzeit zu brechen.
+// Additive Felder brauchen kein Bump (werden über Defaults gemerged).
+const SCHEMA_VERSION = "1";
+const VERSION_KEY = "finext-schema-version";
+
+// ponytail: Version-Gate statt zod-Parser pro Schema — eine Prüfung, kein Dependency.
+(function migrateStorage() {
+  try {
+    if (localStorage.getItem(VERSION_KEY) !== SCHEMA_VERSION) {
+      Object.values(LS).forEach((k) => localStorage.removeItem(k));
+      localStorage.setItem(VERSION_KEY, SCHEMA_VERSION);
+    }
+  } catch {
+    /* localStorage nicht verfügbar — Defaults greifen ohnehin */
+  }
+})();
+
 function loadJSON<T>(key: string): T | null {
   try {
     const s = localStorage.getItem(key);

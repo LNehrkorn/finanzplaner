@@ -1,10 +1,8 @@
 package com.finanzplaner.service
 
-import com.fasterxml.jackson.module.kotlin.jacksonObjectMapper
 import com.finanzplaner.model.Holding
 import com.finanzplaner.model.Portfolio
 import com.finanzplaner.repository.CareerRepository
-import com.finanzplaner.repository.PortfolioRepository
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertTrue
@@ -12,7 +10,6 @@ import kotlin.test.assertTrue
 class PortfolioServiceTest {
 
     private val service = PortfolioService(
-        PortfolioRepository(jacksonObjectMapper()),
         SimulationService(CareerService(CareerRepository())),
     )
 

@@ -3,18 +3,11 @@ package com.finanzplaner.repository
 import com.finanzplaner.model.DisplayRegion
 import com.finanzplaner.model.Region
 import com.finanzplaner.model.RegionGroup
-import org.springframework.stereotype.Repository
 
-@Repository
-class RegionRepository {
+/** Kuratierte Saat der Regionen (in DB geseedet, gelesen ueber [RegionRepository]). */
+object RegionSeed {
 
-    fun groups(): List<RegionGroup> = GROUPS
-
-    fun displayRegions(): List<DisplayRegion> = DISPLAY
-
-    fun byKey(key: String): Region? = byKeyMap[key]
-
-    private val GROUPS: List<RegionGroup> = listOf(
+    val groups: List<RegionGroup> = listOf(
         RegionGroup("Breite Kategorien", listOf(
             Region("dev", "globe", "Industrieländer (gesamt)",
                 mapOf("usa" to 0.694, "jp" to 0.061, "gb" to 0.039, "fr" to 0.035, "ca" to 0.031, "ch" to 0.029, "de" to 0.027, "au" to 0.019, "nl" to 0.015, "dk" to 0.008, "se" to 0.007, "eu_x" to 0.035)),
@@ -58,9 +51,7 @@ class RegionRepository {
         )),
     )
 
-    private val byKeyMap: Map<String, Region> = GROUPS.flatMap { it.regions }.associateBy { it.key }
-
-    private val DISPLAY: List<DisplayRegion> = listOf(
+    val display: List<DisplayRegion> = listOf(
         DisplayRegion("usa", "US", "USA", "#34d399", "840", "dev", "Nordamerika"),
         DisplayRegion("jp", "JP", "Japan", "#2dd4bf", "392", "dev", "Asien-Pazifik"),
         DisplayRegion("cn", "CN", "China", "#f87171", "156", "em", "Asien-Pazifik"),

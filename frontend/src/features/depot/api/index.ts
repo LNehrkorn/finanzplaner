@@ -1,8 +1,6 @@
-import { getJson, sendJson } from "@/lib/api-client";
+import { sendJson } from "@/lib/api-client";
 import type { Portfolio, PortfolioSimResult } from "@/types";
 
-export const fetchPortfolio = () => getJson<Portfolio>("/portfolio");
-export const savePortfolio = (portfolio: Portfolio) =>
-  sendJson<Portfolio>("PUT", "/portfolio", portfolio);
-export const simulatePortfolio = (years: number) =>
-  sendJson<PortfolioSimResult>("POST", "/portfolio/simulate", { years });
+// Depot lebt im Browser (localStorage); zur Simulation wird es mitgeschickt.
+export const simulatePortfolio = (portfolio: Portfolio, years: number) =>
+  sendJson<PortfolioSimResult>("POST", "/portfolio/simulate", { years, holdings: portfolio.holdings });

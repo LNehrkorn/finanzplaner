@@ -6,24 +6,19 @@ import com.finanzplaner.dto.PortfolioRow
 import com.finanzplaner.dto.PortfolioSimResult
 import com.finanzplaner.model.Holding
 import com.finanzplaner.model.Portfolio
-import com.finanzplaner.repository.PortfolioRepository
 import org.springframework.stereotype.Service
 import kotlin.math.max
 import kotlin.math.pow
 
 /**
- * Laedt das Depot des Nutzers (ueber [PortfolioRepository]) und simuliert
- * Wachstum + Ausschuettungs-Kalender.
+ * Reine Depot-Berechnung: simuliert Wachstum + Ausschuettungs-Kalender.
+ * Die Persistenz liegt in [PortfolioStorageService] (DB), damit diese Logik
+ * frei von Datenzugriff und unabhaengig testbar bleibt.
  */
 @Service
 class PortfolioService(
-    private val repo: PortfolioRepository,
     private val simulation: SimulationService,
 ) {
-
-    fun load(): Portfolio = repo.load()
-
-    fun save(portfolio: Portfolio): Portfolio = repo.save(portfolio)
 
     fun simulate(portfolio: Portfolio, years: Int): PortfolioSimResult {
         val clampedYears = years.coerceIn(1, 50)

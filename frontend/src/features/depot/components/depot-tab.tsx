@@ -10,7 +10,7 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
-import { fetchPortfolio, savePortfolio, simulatePortfolio } from "../api";
+import { simulatePortfolio } from "../api";
 import { fetchEtfCatalog } from "@/features/etf/api";
 import { Check, NumField, RangeField } from "@/components/form-fields";
 import { Stat } from "@/components/ui-elements";
@@ -30,6 +30,21 @@ function newId(): string {
   return Math.random().toString(36).slice(2, 10);
 }
 
+// Depot wird rein lokal gehalten (kein Server-Speichern bis zum Login-Feature).
+const DEPOT_KEY = "finext-depot";
+function loadDepot(): Portfolio {
+  try {
+    const p = JSON.parse(localStorage.getItem(DEPOT_KEY) ?? "");
+    if (p && Array.isArray(p.holdings)) return p as Portfolio;
+  } catch {
+    /* leer oder kaputt → leeres Depot */
+  }
+  return { holdings: [] };
+}
+function saveDepot(p: Portfolio) {
+  localStorage.setItem(DEPOT_KEY, JSON.stringify(p));
+}
+
 export function DepotTab() {
   const [portfolio, setPortfolio] = useState<Portfolio | null>(null);
   const [catalog, setCatalog] = useState<Etf[]>([]);
@@ -42,32 +57,24 @@ export function DepotTab() {
   const firstLoad = useRef(true);
 
   useEffect(() => {
-    Promise.all([fetchPortfolio(), fetchEtfCatalog()])
-      .then(([p, c]) => {
-        setPortfolio(p);
-        setCatalog(c);
-      })
-      .catch((e) => setError(String(e)));
+    fetchEtfCatalog().then(setCatalog).catch((e) => setError(String(e)));
+    setPortfolio(loadDepot());
   }, []);
 
-  // Auto-Speichern (debounced) + Simulation nach jeder Änderung
+  // Lokal speichern (debounced) + Simulation nach jeder Änderung
   useEffect(() => {
     if (!portfolio) return;
     if (firstLoad.current) {
       firstLoad.current = false;
-      simulatePortfolio(years).then(setSim).catch((e) => setError(String(e)));
+      simulatePortfolio(portfolio, years).then(setSim).catch((e) => setError(String(e)));
       return;
     }
     setSaveState("saving");
     window.clearTimeout(saveTimer.current);
     saveTimer.current = window.setTimeout(() => {
-      savePortfolio(portfolio)
-        .then(() => {
-          setSaveState("saved");
-          return simulatePortfolio(years);
-        })
-        .then(setSim)
-        .catch((e) => setError(String(e)));
+      saveDepot(portfolio);
+      setSaveState("saved");
+      simulatePortfolio(portfolio, years).then(setSim).catch((e) => setError(String(e)));
     }, 600);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [portfolio]);
@@ -76,7 +83,7 @@ export function DepotTab() {
   useEffect(() => {
     if (!portfolio || firstLoad.current) return;
     const t = window.setTimeout(() => {
-      simulatePortfolio(years).then(setSim).catch((e) => setError(String(e)));
+      simulatePortfolio(portfolio, years).then(setSim).catch((e) => setError(String(e)));
     }, 200);
     return () => window.clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps

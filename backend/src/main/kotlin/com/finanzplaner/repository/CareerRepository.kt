@@ -2,18 +2,14 @@ package com.finanzplaner.repository
 
 import com.finanzplaner.model.Job
 import com.finanzplaner.model.JobLevel
-import org.springframework.stereotype.Repository
 
 /**
- * Berufs-Katalog (Median-Gehaltsdaten). Portiert aus `legacy/js/data/salary-data.js`.
- * Die Brutto→Netto-Logik liegt im CareerService.
+ * Kuratierte Saat des Berufs-Katalogs (Median-Gehaltsdaten). In DB geseedet,
+ * gelesen ueber [CareerRepository]. Brutto→Netto-Logik liegt im CareerService.
  */
-@Repository
-class CareerRepository {
+object CareerSeed {
 
-    fun findAll(): List<Job> = JOBS
-
-    private val JOBS: List<Job> = listOf(
+    val all: List<Job> = listOf(
         Job(
             key = "fiae",
             name = "Fachinformatiker Anwendungsentwicklung",
