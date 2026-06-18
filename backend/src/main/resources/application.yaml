@@ -1,5 +1,6 @@
 server:
-  port: 8081
+  # Render setzt PORT dynamisch; lokal bleibt 8081 als Fallback
+  port: ${PORT:8081}
 
 spring:
   jackson:

@@ -8,7 +8,7 @@ spring:
 app:
   cors:
     # TODO: Render-URL des Test-Frontends eintragen oder per Env-Variable setzen
-    allowed-origin: ${FRONTEND_TEST_URL:https://finext-test.onrender.com}
+    allowed-origin: ${FRONTEND_TEST_URL:https://finanzplaner-xf45.onrender.com}
 
 logging:
   level:
