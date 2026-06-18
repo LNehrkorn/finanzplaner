@@ -1,16 +1,16 @@
 # Graph Report - finanzplaner  (2026-06-17)
 
 ## Corpus Check
-- 80 files · ~51,057 words
+- 110 files · ~51,736 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 808 nodes · 1303 edges · 66 communities (50 shown, 16 thin omitted)
+- 842 nodes · 1307 edges · 95 communities (45 shown, 50 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 23 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `3d060689`
+- Built from commit: `724dd6cd`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -76,8 +76,37 @@
 - [[_COMMUNITY_Community 61|Community 61]]
 - [[_COMMUNITY_Community 62|Community 62]]
 - [[_COMMUNITY_Community 63|Community 63]]
+- [[_COMMUNITY_Community 64|Community 64]]
 - [[_COMMUNITY_Community 65|Community 65]]
+- [[_COMMUNITY_Community 66|Community 66]]
 - [[_COMMUNITY_Community 67|Community 67]]
+- [[_COMMUNITY_Community 68|Community 68]]
+- [[_COMMUNITY_Community 69|Community 69]]
+- [[_COMMUNITY_Community 70|Community 70]]
+- [[_COMMUNITY_Community 71|Community 71]]
+- [[_COMMUNITY_Community 72|Community 72]]
+- [[_COMMUNITY_Community 73|Community 73]]
+- [[_COMMUNITY_Community 74|Community 74]]
+- [[_COMMUNITY_Community 75|Community 75]]
+- [[_COMMUNITY_Community 76|Community 76]]
+- [[_COMMUNITY_Community 77|Community 77]]
+- [[_COMMUNITY_Community 78|Community 78]]
+- [[_COMMUNITY_Community 79|Community 79]]
+- [[_COMMUNITY_Community 80|Community 80]]
+- [[_COMMUNITY_Community 81|Community 81]]
+- [[_COMMUNITY_Community 82|Community 82]]
+- [[_COMMUNITY_Community 83|Community 83]]
+- [[_COMMUNITY_Community 84|Community 84]]
+- [[_COMMUNITY_Community 85|Community 85]]
+- [[_COMMUNITY_Community 86|Community 86]]
+- [[_COMMUNITY_Community 87|Community 87]]
+- [[_COMMUNITY_Community 88|Community 88]]
+- [[_COMMUNITY_Community 89|Community 89]]
+- [[_COMMUNITY_Community 90|Community 90]]
+- [[_COMMUNITY_Community 91|Community 91]]
+- [[_COMMUNITY_Community 92|Community 92]]
+- [[_COMMUNITY_Community 93|Community 93]]
+- [[_COMMUNITY_Community 94|Community 94]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `SimulationServiceTest` - 27 edges
@@ -111,11 +140,11 @@
 - **ETF Recommendation Cycle: State → Engine → Renderer** — state_etf_state_e, etf_engine_computerecommendation, controllers_etf_controller_runrecommendation, etf_renderer_renderetfoutput, data_etf_database_etf_db [INFERRED 0.95]
 - **Region Allocation System: Data + State + Picker + Engine** — data_region_data_region_groups, data_region_data_region_by_key, state_etf_state_e, etf_region_picker_renderregionlist, etf_engine_buildtarget [INFERRED 0.85]
 
-## Communities (66 total, 16 thin omitted)
+## Communities (95 total, 50 thin omitted)
 
 ### Community 1 - "Community 1"
 Cohesion: 0.10
-Nodes (19): clampDividend(), clampReturn(), CountryBreakdown(), countEinzelwerte(), EtfTab(), intDe(), PlanDetail(), PortfolioPanel() (+11 more)
+Nodes (19): clampDividend(), clampReturn(), NetCalculator(), CountryBreakdown(), Row, countEinzelwerte(), EtfTab(), intDe() (+11 more)
 
 ### Community 2 - "Legacy ETF Module (etf.js)"
 Cohesion: 0.29
@@ -146,8 +175,8 @@ Cohesion: 0.09
 Nodes (21): compilerOptions, allowImportingTsExtensions, baseUrl, isolatedModules, jsx, lib, module, moduleDetection (+13 more)
 
 ### Community 16 - "Community 16"
-Cohesion: 0.13
-Nodes (12): DEFAULT_STOCK_PLAN, FLOW_ICONS, FLOW_PRESETS, GOAL_ICONS, GOAL_META, GOAL_PRESETS, SimulationTab(), tooltipStyle (+4 more)
+Cohesion: 0.14
+Nodes (11): DEFAULT_STOCK_PLAN, FLOW_ICONS, FLOW_PRESETS, GOAL_ICONS, GOAL_META, GOAL_PRESETS, SimulationTab(), tooltipStyle (+3 more)
 
 ### Community 17 - "Community 17"
 Cohesion: 0.15
@@ -158,16 +187,16 @@ Cohesion: 0.21
 Nodes (10): Double, Int, List, Long, SimulationInput, SimulationResult, DoubleArray, Long (+2 more)
 
 ### Community 20 - "Community 20"
-Cohesion: 0.07
-Nodes (58): App(), FLUID_TABS, Shell(), TABS, TabId, useApp(), CareerTab(), DetailSidebar() (+50 more)
+Cohesion: 0.06
+Nodes (60): App(), FLUID_TABS, Shell(), TABS, TabId, useApp(), CareerTab(), DetailSidebar() (+52 more)
 
 ### Community 21 - "Community 21"
 Cohesion: 0.19
 Nodes (8): Int, List, Portfolio, PortfolioSimResult, CalendarMonth, Holding, Portfolio, PortfolioService
 
 ### Community 23 - "Community 23"
-Cohesion: 0.16
-Nodes (6): DepotTab(), tooltipStyle, Etf, Holding, MONTH_NAMES, rowLabel()
+Cohesion: 0.18
+Nodes (5): DepotTab(), tooltipStyle, Holding, MONTH_NAMES, rowLabel()
 
 ### Community 24 - "Community 24"
 Cohesion: 0.15
@@ -202,16 +231,16 @@ Cohesion: 0.25
 Nodes (7): API, Daten, Features, Finanzplaner, Starten (Entwicklung), Struktur, Tests
 
 ### Community 32 - "Community 32"
-Cohesion: 0.16
-Nodes (18): calcWithdrawal(), fetchDefaults(), fetchDisplayRegions(), fetchEtfBounds(), fetchEtfCatalog(), fetchEtfPlans(), fetchPortfolio(), fetchRegionGroups() (+10 more)
+Cohesion: 0.22
+Nodes (10): calcSimulation(), calcWithdrawal(), fetchPortfolio(), savePortfolio(), simulatePortfolio(), sendJson(), Portfolio, PortfolioSimResult (+2 more)
 
 ### Community 33 - "Community 33"
 Cohesion: 0.33
 Nodes (4): Array, String, FinanzplanerApplication, main()
 
 ### Community 34 - "Community 34"
-Cohesion: 0.25
-Nodes (7): EtfAllocation, EtfBounds, Recommendation, RecommendationRequest, RegionWeight, ResolvedPlan, SimpleAlloc
+Cohesion: 0.20
+Nodes (13): fetchDefaults(), fetchDisplayRegions(), fetchEtfBounds(), fetchEtfCatalog(), fetchEtfPlans(), fetchRegionGroups(), recommendEtfs(), getJson() (+5 more)
 
 ### Community 41 - "Community 41"
 Cohesion: 0.40
@@ -220,14 +249,6 @@ Nodes (3): SimulationInput, SimulationResult, SimulationController
 ### Community 42 - "Community 42"
 Cohesion: 0.40
 Nodes (3): WithdrawalInput, WithdrawalResult, WithdrawalController
-
-### Community 43 - "Community 43"
-Cohesion: 0.20
-Nodes (7): CalendarMonth, CalendarPayout, HoldingWriteDto, PortfolioRow, PortfolioSimRequest, PortfolioSimResult, PortfolioWriteDto
-
-### Community 44 - "Community 44"
-Cohesion: 0.33
-Nodes (5): GoalProgress, SimBandPoint, SimulationInput, SimulationResult, SimulationRow
 
 ### Community 45 - "Community 45"
 Cohesion: 0.60
@@ -245,10 +266,6 @@ Nodes (3): WebConfig, CorsRegistry, WebMvcConfigurer
 Cohesion: 0.50
 Nodes (3): Int, Job, JobLevel
 
-### Community 50 - "Community 50"
-Cohesion: 0.50
-Nodes (3): WithdrawalInput, WithdrawalResult, WithdrawalRow
-
 ### Community 51 - "Community 51"
 Cohesion: 0.50
 Nodes (3): Etf, EtfPlan, PlanPosition
@@ -257,29 +274,21 @@ Nodes (3): Etf, EtfPlan, PlanPosition
 Cohesion: 0.50
 Nodes (3): DisplayRegion, Region, RegionGroup
 
-### Community 53 - "Community 53"
-Cohesion: 0.40
-Nodes (4): EmployeeStockPlan, Goal, SpecialFlow, Stage
-
-### Community 54 - "Community 54"
-Cohesion: 0.40
-Nodes (4): NetBreakdown, NetDetailRequest, NetRequest, NetResponse
-
 ### Community 56 - "Community 56"
 Cohesion: 0.10
 Nodes (19): CalendarMonth, CalendarPayout, EmployeeStockPlan, EtfPlan, GoalIcon, GoalProgress, GoalType, GrantFrequency (+11 more)
 
 ### Community 57 - "Community 57"
 Cohesion: 0.22
-Nodes (6): calcSimulation(), NumField(), SCEN_COLORS, Scenario, ScenarioCompare(), SimulationResult
+Nodes (6): nextId(), NumField(), SCEN_COLORS, Scenario, ScenarioCompare(), SimulationResult
 
 ### Community 58 - "Community 58"
-Cohesion: 0.15
-Nodes (14): BudgetItem, nextId(), AnimatedNumber(), Counter(), parse(), Parsed, useCountUp(), usePrefersReducedMotion() (+6 more)
+Cohesion: 0.16
+Nodes (13): BudgetItem, AnimatedNumber(), Counter(), parse(), Parsed, useCountUp(), usePrefersReducedMotion(), CashflowTab() (+5 more)
 
 ### Community 59 - "Community 59"
-Cohesion: 0.17
-Nodes (14): fetchJobs(), grossToNet(), grossToNetDetail(), CareerStage, NetCalcState, Steuerklasse, NetCalculator(), STEUERKLASSEN (+6 more)
+Cohesion: 0.20
+Nodes (12): fetchJobs(), grossToNet(), grossToNetDetail(), CareerStage, NetCalcState, Steuerklasse, STEUERKLASSEN, Goal (+4 more)
 
 ### Community 60 - "Community 60"
 Cohesion: 0.17
@@ -302,9 +311,9 @@ Cohesion: 0.29
 Nodes (6): Check(), NumFieldProps, RangeField(), RangeFieldProps, Toggle(), ToggleProps
 
 ## Knowledge Gaps
-- **253 isolated node(s):** `version`, `configurations`, `allow`, `holdings`, `Array` (+248 more)
+- **259 isolated node(s):** `version`, `configurations`, `allow`, `holdings`, `Array` (+254 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **16 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **50 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
@@ -314,7 +323,7 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `fmt()` connect `Community 65` to `ETF Recommendation Engine`, `Community 16`, `Community 23`, `Community 57`, `Community 59`?**
   _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **What connects `version`, `configurations`, `allow` to the rest of the system?**
-  _254 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _260 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 1` be split into smaller, more focused modules?**
   _Cohesion score 0.0960591133004926 - nodes in this community are weakly interconnected._
 - **Should `Community 5` be split into smaller, more focused modules?**

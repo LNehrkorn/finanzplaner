@@ -15,8 +15,8 @@
     "semantic_hash": ""
   },
   "backend/build.gradle.kts": {
-    "mtime": 1781639372.694434,
-    "ast_hash": "2635ab1ee56e6f926e2bdef961c81e57",
+    "mtime": 1781713080.784945,
+    "ast_hash": "25881fb40feb1739d88e94f0b884efe8",
     "semantic_hash": ""
   },
   "backend/data/portfolio.json": {
@@ -60,8 +60,8 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1781292702.6286132,
-    "ast_hash": "d6ffe242231126b4c9541761458d8493",
+    "mtime": 1781708262.607045,
+    "ast_hash": "fbc65549759043becc08362ef87b1781",
     "semantic_hash": ""
   },
   "frontend/index.html": {
@@ -75,8 +75,8 @@
     "semantic_hash": ""
   },
   "frontend/src/app/provider.tsx": {
-    "mtime": 1781637699.5195625,
-    "ast_hash": "2cbe8683f3b6cb9f80076b7d69f5885e",
+    "mtime": 1781723478.3371992,
+    "ast_hash": "7be7b37db7d5d373bab7b8a5538179ef",
     "semantic_hash": ""
   },
   "frontend/src/components/form-fields.tsx": {
@@ -110,13 +110,13 @@
     "semantic_hash": ""
   },
   "frontend/src/features/depot/api/index.ts": {
-    "mtime": 1781292493.627774,
-    "ast_hash": "5f9feee6e1acf87b839219f3b204d343",
+    "mtime": 1781708098.2160938,
+    "ast_hash": "409fb89810727593d743abc735143d26",
     "semantic_hash": ""
   },
   "frontend/src/features/depot/components/depot-tab.tsx": {
-    "mtime": 1781297551.1380372,
-    "ast_hash": "bfc4908dcbc7cd10ee811ef02c7767d5",
+    "mtime": 1781708127.989664,
+    "ast_hash": "8ba7c5ef0f5252ced2e769030d023fd9",
     "semantic_hash": ""
   },
   "frontend/src/features/etf/api/index.ts": {
@@ -240,8 +240,8 @@
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/controller/PortfolioController.kt": {
-    "mtime": 1781673983.4545808,
-    "ast_hash": "b7fc7c6e8918cb063e106e61cb6587e6",
+    "mtime": 1781707855.2780037,
+    "ast_hash": "0ce1451a2f910cbbc37208cb1fe9fba2",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/controller/SimulationController.kt": {
@@ -265,8 +265,8 @@
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt": {
-    "mtime": 1781673975.4847515,
-    "ast_hash": "f618662d7305cc356e0ff430751b5668",
+    "mtime": 1781707847.1914434,
+    "ast_hash": "d10fd99014ecfe49ef33651679889936",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/SimulationDto.kt": {
@@ -305,28 +305,23 @@
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/repository/CareerRepository.kt": {
-    "mtime": 1781637699.507559,
-    "ast_hash": "7f73aac1d27a80d6ad618c706d69ac1c",
+    "mtime": 1781707749.504686,
+    "ast_hash": "a54a754395e002cd56553065638bfe14",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/repository/EtfPlanRepository.kt": {
-    "mtime": 1781637699.507559,
-    "ast_hash": "85d9d364fa70063efa7bb284951abcfa",
+    "mtime": 1781707742.735535,
+    "ast_hash": "54b90b341b3864104f71f51beaaf39da",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/repository/EtfRepository.kt": {
-    "mtime": 1781637699.508559,
-    "ast_hash": "e0cbc0451e19a6a0c5c442882d43a010",
-    "semantic_hash": ""
-  },
-  "backend/src/main/kotlin/com/finanzplaner/repository/PortfolioRepository.kt": {
-    "mtime": 1781637699.508559,
-    "ast_hash": "6e850a2f1e59aa0bb41ad27c6c031d0f",
+    "mtime": 1781707729.3682668,
+    "ast_hash": "343d89aeab8aa00ad542a94e7e0664b8",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/repository/RegionRepository.kt": {
-    "mtime": 1781637699.50956,
-    "ast_hash": "dce7f73eb06a145bef4149220c95cfd6",
+    "mtime": 1781707766.509137,
+    "ast_hash": "c26d01ed45bb60ec179785ba789df442",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/service/CareerService.kt": {
@@ -389,54 +384,39 @@
     "ast_hash": "c518c5d4f1b1a1add11c13d9c1e0b5e9",
     "semantic_hash": ""
   },
-  "backend/src/main/kotlin/com/finanzplaner/persistence/PortfolioEntities.kt": {
-    "mtime": 1781673673.5344439,
-    "ast_hash": "9d680c5ed5fffe00079733291f01bff4",
-    "semantic_hash": ""
-  },
   "backend/src/main/kotlin/com/finanzplaner/persistence/ReferenceEntities.kt": {
     "mtime": 1781673669.5223608,
     "ast_hash": "50bf3a8fa7783a4ff3fb0e7c7c3fbd02",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/persistence/Repositories.kt": {
-    "mtime": 1781673529.010903,
-    "ast_hash": "ade4cdf275d348cc5a8997c3da54f041",
+    "mtime": 1781707691.2686534,
+    "ast_hash": "d2cd67f9e91a6193ffbc37704c35b6ab",
     "semantic_hash": ""
   },
-  "backend/src/main/kotlin/com/finanzplaner/persistence/StateEntities.kt": {
-    "mtime": 1781673512.1305397,
-    "ast_hash": "203069dc5a883e0e111a46a342caf878",
+  "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt": {
+    "mtime": 1781707955.978726,
+    "ast_hash": "aa87a34f7c616952c9ea20772f6b4672",
     "semantic_hash": ""
   },
-  "backend/src/main/resources/db/migration/V1__schema.sql": {
-    "mtime": 1781673686.5285358,
-    "ast_hash": "64285784a622f48cc5f52fc43d60629d",
+  "backend/src/test/kotlin/com/finanzplaner/repository/ReferenceDataSeederTest.kt": {
+    "mtime": 1781708013.4742644,
+    "ast_hash": "ce81a8701dcf5c8084181fcee9a9e6db",
     "semantic_hash": ""
   },
-  "backend/src/test/kotlin/com/finanzplaner/persistence/PersistenceMappingTest.kt": {
-    "mtime": 1781673550.8729937,
-    "ast_hash": "1c1270ebed77c6d0bf3b26c2bfdf05a4",
+  "backend/src/main/resources/db/migration/V1__reference_schema.sql": {
+    "mtime": 1781713349.006689,
+    "ast_hash": "2564b3e7193d3ec4b5d4128917589e69",
     "semantic_hash": ""
   },
-  "docker-compose.yml": {
-    "mtime": 1781639497.8458853,
-    "ast_hash": "397977df8f0a9002bb31ce464f8d8d2a",
+  "backend/src/main/resources/application.yaml": {
+    "mtime": 1781713089.2875247,
+    "ast_hash": "1fed9b12175cb75b7747f69cb2d3ab0c",
     "semantic_hash": ""
   },
-  "backend/src/main/kotlin/com/finanzplaner/config/PortfolioMigrationRunner.kt": {
-    "mtime": 1781673962.8778849,
-    "ast_hash": "438dca8fc8c841830e3700a9c15b26a1",
-    "semantic_hash": ""
-  },
-  "backend/src/main/kotlin/com/finanzplaner/service/PortfolioStorageService.kt": {
-    "mtime": 1781673951.2951763,
-    "ast_hash": "973d2ac0d006564cdd3f8cd120b33558",
-    "semantic_hash": ""
-  },
-  "backend/src/test/kotlin/com/finanzplaner/service/PortfolioStorageServiceTest.kt": {
-    "mtime": 1781674007.7869053,
-    "ast_hash": "ecc2da062ec8d8c44dc4ae8fc785cdcd",
+  "backend/src/test/resources/application.yaml": {
+    "mtime": 1781713141.346867,
+    "ast_hash": "43b61f0edb68b98b61913518b92676fd",
     "semantic_hash": ""
   }
 }

@@ -287,28 +287,47 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const [linkNetToCashflow, setLinkNetToCashflow] = useState<boolean>(() => loadJSON<boolean>(LS.linkNet) ?? false);
 
   // Backend-Defaults laden; gespeicherten Simulationsstand bevorzugen (über Defaults gemerged → neue Felder bleiben gesetzt).
+  // ponytail: Retry mit Backoff statt One-Shot — der Starter öffnet den Browser, bevor das Backend bereit ist;
+  // ohne Retry blieben Tabs bis zum manuellen Reload kaputt. Heilt sich selbst, sobald das Backend antwortet.
   useEffect(() => {
-    Promise.all([fetchDefaults(), fetchEtfBounds()])
-      .then(([defaults, b]) => {
-        const stored = loadJSON<SimulationInput>(LS.simInput);
-        const base = stored
-          ? { ...defaults, ...stored }
-          : { ...defaults, etfReturn: clampReturn(defaults.etfReturn, b) };
-        setSimInput(base);
-        setBounds(b);
-        // ID-Zähler über alle geladenen IDs heben (Persistenz → Kollisionsschutz für nextId).
-        const ids = [
-          ...career.stages.map((s) => s.id),
-          ...career.foundings.map((f) => f.id),
-          ...budget.incomes.map((i) => i.id),
-          ...budget.expenses.map((e) => e.id),
-          ...(base.goals ?? []).map((g) => g.id),
-          ...(base.stages ?? []).map((s) => s.id),
-          ...(base.specialFlows ?? []).map((f) => f.id),
-        ];
-        if (ids.length) ensureIdAbove(Math.max(...ids));
-      })
-      .catch((e) => setError(String(e)));
+    let cancelled = false;
+    let timer: ReturnType<typeof setTimeout>;
+
+    const attempt = (delay: number) => {
+      Promise.all([fetchDefaults(), fetchEtfBounds()])
+        .then(([defaults, b]) => {
+          if (cancelled) return;
+          const stored = loadJSON<SimulationInput>(LS.simInput);
+          const base = stored
+            ? { ...defaults, ...stored }
+            : { ...defaults, etfReturn: clampReturn(defaults.etfReturn, b) };
+          setSimInput(base);
+          setBounds(b);
+          setError(null);
+          // ID-Zähler über alle geladenen IDs heben (Persistenz → Kollisionsschutz für nextId).
+          const ids = [
+            ...career.stages.map((s) => s.id),
+            ...career.foundings.map((f) => f.id),
+            ...budget.incomes.map((i) => i.id),
+            ...budget.expenses.map((e) => e.id),
+            ...(base.goals ?? []).map((g) => g.id),
+            ...(base.stages ?? []).map((s) => s.id),
+            ...(base.specialFlows ?? []).map((f) => f.id),
+          ];
+          if (ids.length) ensureIdAbove(Math.max(...ids));
+        })
+        .catch((e) => {
+          if (cancelled) return;
+          setError(`${e} — versuche erneut zu verbinden…`);
+          timer = setTimeout(() => attempt(Math.min(delay * 1.5, 5000)), delay);
+        });
+    };
+
+    attempt(500);
+    return () => {
+      cancelled = true;
+      clearTimeout(timer);
+    };
   }, []);
 
   // Persistenz: jede Änderung in localStorage spiegeln.

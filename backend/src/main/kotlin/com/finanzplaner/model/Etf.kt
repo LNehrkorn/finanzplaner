@@ -21,16 +21,3 @@ data class Etf(
     val payoutMonths: List<Int>,
     val exp: Map<String, Double>,
 )
-
-/** Vordefinierter Portfolio-Plan mit konkreten, in DE verfuegbaren ETFs. */
-data class EtfPlan(
-    val id: String,
-    val name: String,
-    val tagline: String,
-    val description: String,
-    val riskLevel: Int,          // 1 (defensiv) … 5 (offensiv)
-    val horizonYears: Int,       // empfohlener Mindest-Anlagehorizont
-    val positions: List<PlanPosition>,
-)
-
-data class PlanPosition(val ticker: String, val weight: Int)
