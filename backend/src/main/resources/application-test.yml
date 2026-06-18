@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:finext-test;DB_CLOSE_DELAY=-1
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+
+app:
+  cors:
+    # TODO: Render-URL des Test-Frontends eintragen oder per Env-Variable setzen
+    allowed-origin: ${FRONTEND_TEST_URL:https://finext-test.onrender.com}
+
+logging:
+  level:
+    com.finanzplaner: INFO

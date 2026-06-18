@@ -1,5 +1,6 @@
-// Im Dev leitet der Vite-Proxy "/api" an das Spring-Boot-Backend (Port 8081) weiter.
-const BASE = "/api";
+// Im Dev ist VITE_API_BASE_URL leer → Vite-Proxy leitet /api weiter.
+// In Staging/Prod enthält sie die absolute Backend-URL (siehe .env.*).
+const BASE = (import.meta.env.VITE_API_BASE_URL ?? "") + "/api";
 
 export async function getJson<T>(path: string): Promise<T> {
   const res = await fetch(`${BASE}${path}`);

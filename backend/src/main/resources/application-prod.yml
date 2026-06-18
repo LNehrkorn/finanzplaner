@@ -1,0 +1,9 @@
+app:
+  cors:
+    # TODO: Produktiv-Domain des Frontends eintragen oder per Env-Variable setzen
+    allowed-origin: ${FRONTEND_PROD_URL:https://finext.onrender.com}
+
+logging:
+  level:
+    root: WARN
+    com.finanzplaner: INFO

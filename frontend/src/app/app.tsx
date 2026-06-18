@@ -1,4 +1,5 @@
 import { AppProvider, useApp, type TabId } from "./provider";
+import { ErrorBoundary } from "@/components/ErrorBoundary";
 import { TabBackdrop } from "@/components/tab-backdrop";
 import { IconBriefcase, IconChart, IconFlow, IconGlobe, IconHome, IconLogo, IconMoon, IconShield, IconSun, IconWallet } from "@/components/icons";
 import { HomePage } from "@/features/home/components/home-page";
@@ -71,13 +72,15 @@ function Shell() {
       <main className="content">
         <TabBackdrop tab={tab} />
         <div className={`content-inner${FLUID_TABS.has(tab) ? " fluid" : ""}`} key={tab}>
-          {tab === "home" && <HomePage />}
-          {tab === "sim" && <SimulationTab />}
-          {tab === "career" && <CareerTab />}
-          {tab === "cashflow" && <CashflowTab />}
-          {tab === "etf" && <EtfTab />}
-          {tab === "withdrawal" && <WithdrawalTab />}
-          {tab === "depot" && <DepotTab />}
+          <ErrorBoundary label={TABS.find((t) => t.id === tab)?.label}>
+            {tab === "home" && <HomePage />}
+            {tab === "sim" && <SimulationTab />}
+            {tab === "career" && <CareerTab />}
+            {tab === "cashflow" && <CashflowTab />}
+            {tab === "etf" && <EtfTab />}
+            {tab === "withdrawal" && <WithdrawalTab />}
+            {tab === "depot" && <DepotTab />}
+          </ErrorBoundary>
         </div>
       </main>
     </div>

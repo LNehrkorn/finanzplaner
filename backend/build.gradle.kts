@@ -25,6 +25,8 @@ dependencies {
     // Flyway verwaltet das Schema; Login/echte Persistenz später → dann auf MySQL umstellen.
     runtimeOnly("com.h2database:h2")
 
+    implementation("com.bucket4j:bucket4j-core:8.10.1")
+
     testImplementation("org.springframework.boot:spring-boot-starter-test")
     testImplementation(kotlin("test"))
 }

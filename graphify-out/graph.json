@@ -629,292 +629,508 @@
       "norm_label": "withdrawalresult"
     },
     {
-      "label": "CareerDto.kt",
+      "label": "CalendarMonth.kt",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/CareerDto.kt",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/CalendarMonth.kt",
       "source_location": "L1",
-      "id": "dto_careerdto",
-      "community": 54,
-      "norm_label": "careerdto.kt"
+      "id": "dto_calendarmonth",
+      "community": 53,
+      "norm_label": "calendarmonth.kt"
     },
     {
-      "label": "NetRequest",
+      "label": "CalendarMonth",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/CareerDto.kt",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/CalendarMonth.kt",
       "source_location": "L3",
-      "id": "dto_careerdto_netrequest",
-      "community": 54,
-      "norm_label": "netrequest"
+      "id": "dto_calendarmonth_calendarmonth",
+      "community": 53,
+      "norm_label": "calendarmonth"
     },
     {
-      "label": "NetResponse",
+      "label": "CalendarPayout.kt",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/CareerDto.kt",
-      "source_location": "L9",
-      "id": "dto_careerdto_netresponse",
-      "community": 54,
-      "norm_label": "netresponse"
-    },
-    {
-      "label": "NetDetailRequest",
-      "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/CareerDto.kt",
-      "source_location": "L14",
-      "id": "dto_careerdto_netdetailrequest",
-      "community": 54,
-      "norm_label": "netdetailrequest"
-    },
-    {
-      "label": "NetBreakdown",
-      "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/CareerDto.kt",
-      "source_location": "L25",
-      "id": "dto_careerdto_netbreakdown",
-      "community": 54,
-      "norm_label": "netbreakdown"
-    },
-    {
-      "label": "EtfDto.kt",
-      "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfDto.kt",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/CalendarPayout.kt",
       "source_location": "L1",
-      "id": "dto_etfdto",
-      "community": 34,
-      "norm_label": "etfdto.kt"
+      "id": "dto_calendarpayout",
+      "community": 54,
+      "norm_label": "calendarpayout.kt"
     },
     {
-      "label": "ResolvedPlan",
+      "label": "CalendarPayout",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfDto.kt",
-      "source_location": "L7",
-      "id": "dto_etfdto_resolvedplan",
-      "community": 34,
-      "norm_label": "resolvedplan"
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/CalendarPayout.kt",
+      "source_location": "L3",
+      "id": "dto_calendarpayout_calendarpayout",
+      "community": 54,
+      "norm_label": "calendarpayout"
+    },
+    {
+      "label": "EtfAllocation.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfAllocation.kt",
+      "source_location": "L1",
+      "id": "dto_etfallocation",
+      "community": 61,
+      "norm_label": "etfallocation.kt"
     },
     {
       "label": "EtfAllocation",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfDto.kt",
-      "source_location": "L16",
-      "id": "dto_etfdto_etfallocation",
-      "community": 34,
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfAllocation.kt",
+      "source_location": "L5",
+      "id": "dto_etfallocation_etfallocation",
+      "community": 61,
       "norm_label": "etfallocation"
+    },
+    {
+      "label": "EtfBounds.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfBounds.kt",
+      "source_location": "L1",
+      "id": "dto_etfbounds",
+      "community": 64,
+      "norm_label": "etfbounds.kt"
     },
     {
       "label": "EtfBounds",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfDto.kt",
-      "source_location": "L19",
-      "id": "dto_etfdto_etfbounds",
-      "community": 34,
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfBounds.kt",
+      "source_location": "L4",
+      "id": "dto_etfbounds_etfbounds",
+      "community": 64,
       "norm_label": "etfbounds"
     },
     {
-      "label": "RecommendationRequest",
+      "label": "GoalProgress.kt",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfDto.kt",
-      "source_location": "L25",
-      "id": "dto_etfdto_recommendationrequest",
-      "community": 34,
-      "norm_label": "recommendationrequest"
-    },
-    {
-      "label": "SimpleAlloc",
-      "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfDto.kt",
-      "source_location": "L32",
-      "id": "dto_etfdto_simplealloc",
-      "community": 34,
-      "norm_label": "simplealloc"
-    },
-    {
-      "label": "RegionWeight",
-      "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfDto.kt",
-      "source_location": "L34",
-      "id": "dto_etfdto_regionweight",
-      "community": 34,
-      "norm_label": "regionweight"
-    },
-    {
-      "label": "Recommendation",
-      "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfDto.kt",
-      "source_location": "L36",
-      "id": "dto_etfdto_recommendation",
-      "community": 34,
-      "norm_label": "recommendation"
-    },
-    {
-      "label": "PortfolioDto.kt",
-      "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/GoalProgress.kt",
       "source_location": "L1",
-      "id": "dto_portfoliodto",
-      "community": 43,
-      "norm_label": "portfoliodto.kt"
+      "id": "dto_goalprogress",
+      "community": 66,
+      "norm_label": "goalprogress.kt"
     },
     {
-      "label": "PortfolioSimRequest",
+      "label": "GoalProgress",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
-      "source_location": "L15",
-      "id": "dto_portfoliodto_portfoliosimrequest",
-      "community": 43,
-      "norm_label": "portfoliosimrequest"
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/GoalProgress.kt",
+      "source_location": "L3",
+      "id": "dto_goalprogress_goalprogress",
+      "community": 66,
+      "norm_label": "goalprogress"
     },
     {
-      "label": ".toPortfolio()",
+      "label": "HoldingWriteDto.kt",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
-      "source_location": "L19",
-      "id": "dto_portfoliodto_portfoliosimrequest_toportfolio",
-      "community": 43,
-      "norm_label": ".toportfolio()"
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/HoldingWriteDto.kt",
+      "source_location": "L1",
+      "id": "dto_holdingwritedto",
+      "community": 44,
+      "norm_label": "holdingwritedto.kt"
     },
     {
       "label": "HoldingWriteDto",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
-      "source_location": "L22",
-      "id": "dto_portfoliodto_holdingwritedto",
-      "community": 43,
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/HoldingWriteDto.kt",
+      "source_location": "L9",
+      "id": "dto_holdingwritedto_holdingwritedto",
+      "community": 44,
       "norm_label": "holdingwritedto"
     },
     {
       "label": ".toModel()",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
-      "source_location": "L34",
-      "id": "dto_portfoliodto_holdingwritedto_tomodel",
-      "community": 43,
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/HoldingWriteDto.kt",
+      "source_location": "L21",
+      "id": "dto_holdingwritedto_holdingwritedto_tomodel",
+      "community": 44,
       "norm_label": ".tomodel()"
+    },
+    {
+      "label": "NetBreakdown.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/NetBreakdown.kt",
+      "source_location": "L1",
+      "id": "dto_netbreakdown",
+      "community": 68,
+      "norm_label": "netbreakdown.kt"
+    },
+    {
+      "label": "NetBreakdown",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/NetBreakdown.kt",
+      "source_location": "L4",
+      "id": "dto_netbreakdown_netbreakdown",
+      "community": 68,
+      "norm_label": "netbreakdown"
+    },
+    {
+      "label": "NetDetailRequest.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/NetDetailRequest.kt",
+      "source_location": "L1",
+      "id": "dto_netdetailrequest",
+      "community": 69,
+      "norm_label": "netdetailrequest.kt"
+    },
+    {
+      "label": "NetDetailRequest",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/NetDetailRequest.kt",
+      "source_location": "L6",
+      "id": "dto_netdetailrequest_netdetailrequest",
+      "community": 69,
+      "norm_label": "netdetailrequest"
+    },
+    {
+      "label": "NetRequest.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/NetRequest.kt",
+      "source_location": "L1",
+      "id": "dto_netrequest",
+      "community": 70,
+      "norm_label": "netrequest.kt"
+    },
+    {
+      "label": "NetRequest",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/NetRequest.kt",
+      "source_location": "L3",
+      "id": "dto_netrequest_netrequest",
+      "community": 70,
+      "norm_label": "netrequest"
+    },
+    {
+      "label": "NetResponse.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/NetResponse.kt",
+      "source_location": "L1",
+      "id": "dto_netresponse",
+      "community": 71,
+      "norm_label": "netresponse.kt"
+    },
+    {
+      "label": "NetResponse",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/NetResponse.kt",
+      "source_location": "L3",
+      "id": "dto_netresponse_netresponse",
+      "community": 71,
+      "norm_label": "netresponse"
+    },
+    {
+      "label": "PortfolioRow.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioRow.kt",
+      "source_location": "L1",
+      "id": "dto_portfoliorow",
+      "community": 72,
+      "norm_label": "portfoliorow.kt"
     },
     {
       "label": "PortfolioRow",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
-      "source_location": "L41",
-      "id": "dto_portfoliodto_portfoliorow",
-      "community": 43,
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioRow.kt",
+      "source_location": "L3",
+      "id": "dto_portfoliorow_portfoliorow",
+      "community": 72,
       "norm_label": "portfoliorow"
     },
     {
-      "label": "CalendarPayout",
+      "label": "PortfolioSimRequest.kt",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
-      "source_location": "L50",
-      "id": "dto_portfoliodto_calendarpayout",
-      "community": 43,
-      "norm_label": "calendarpayout"
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioSimRequest.kt",
+      "source_location": "L1",
+      "id": "dto_portfoliosimrequest",
+      "community": 50,
+      "norm_label": "portfoliosimrequest.kt"
     },
     {
-      "label": "CalendarMonth",
+      "label": "PortfolioSimRequest",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
-      "source_location": "L52",
-      "id": "dto_portfoliodto_calendarmonth",
-      "community": 43,
-      "norm_label": "calendarmonth"
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioSimRequest.kt",
+      "source_location": "L12",
+      "id": "dto_portfoliosimrequest_portfoliosimrequest",
+      "community": 50,
+      "norm_label": "portfoliosimrequest"
+    },
+    {
+      "label": ".toPortfolio()",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioSimRequest.kt",
+      "source_location": "L16",
+      "id": "dto_portfoliosimrequest_portfoliosimrequest_toportfolio",
+      "community": 50,
+      "norm_label": ".toportfolio()"
+    },
+    {
+      "label": "PortfolioSimResult.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioSimResult.kt",
+      "source_location": "L1",
+      "id": "dto_portfoliosimresult",
+      "community": 73,
+      "norm_label": "portfoliosimresult.kt"
     },
     {
       "label": "PortfolioSimResult",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
-      "source_location": "L58",
-      "id": "dto_portfoliodto_portfoliosimresult",
-      "community": 43,
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioSimResult.kt",
+      "source_location": "L3",
+      "id": "dto_portfoliosimresult_portfoliosimresult",
+      "community": 73,
       "norm_label": "portfoliosimresult"
     },
     {
-      "label": "SimulationDto.kt",
+      "label": "Recommendation.kt",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimulationDto.kt",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/Recommendation.kt",
       "source_location": "L1",
-      "id": "dto_simulationdto",
-      "community": 44,
-      "norm_label": "simulationdto.kt"
+      "id": "dto_recommendation",
+      "community": 74,
+      "norm_label": "recommendation.kt"
     },
     {
-      "label": "SimulationInput",
+      "label": "Recommendation",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimulationDto.kt",
-      "source_location": "L12",
-      "id": "dto_simulationdto_simulationinput",
-      "community": 44,
-      "norm_label": "simulationinput"
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/Recommendation.kt",
+      "source_location": "L3",
+      "id": "dto_recommendation_recommendation",
+      "community": 74,
+      "norm_label": "recommendation"
     },
     {
-      "label": "GoalProgress",
+      "label": "RecommendationRequest.kt",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimulationDto.kt",
-      "source_location": "L50",
-      "id": "dto_simulationdto_goalprogress",
-      "community": 44,
-      "norm_label": "goalprogress"
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/RecommendationRequest.kt",
+      "source_location": "L1",
+      "id": "dto_recommendationrequest",
+      "community": 75,
+      "norm_label": "recommendationrequest.kt"
     },
     {
-      "label": "SimulationRow",
+      "label": "RecommendationRequest",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimulationDto.kt",
-      "source_location": "L55",
-      "id": "dto_simulationdto_simulationrow",
-      "community": 44,
-      "norm_label": "simulationrow"
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/RecommendationRequest.kt",
+      "source_location": "L3",
+      "id": "dto_recommendationrequest_recommendationrequest",
+      "community": 75,
+      "norm_label": "recommendationrequest"
+    },
+    {
+      "label": "RegionWeight.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/RegionWeight.kt",
+      "source_location": "L1",
+      "id": "dto_regionweight",
+      "community": 76,
+      "norm_label": "regionweight.kt"
+    },
+    {
+      "label": "RegionWeight",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/RegionWeight.kt",
+      "source_location": "L3",
+      "id": "dto_regionweight_regionweight",
+      "community": 76,
+      "norm_label": "regionweight"
+    },
+    {
+      "label": "ResolvedPlan.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/ResolvedPlan.kt",
+      "source_location": "L1",
+      "id": "dto_resolvedplan",
+      "community": 77,
+      "norm_label": "resolvedplan.kt"
+    },
+    {
+      "label": "ResolvedPlan",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/ResolvedPlan.kt",
+      "source_location": "L6",
+      "id": "dto_resolvedplan_resolvedplan",
+      "community": 77,
+      "norm_label": "resolvedplan"
+    },
+    {
+      "label": "SimBandPoint.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimBandPoint.kt",
+      "source_location": "L1",
+      "id": "dto_simbandpoint",
+      "community": 78,
+      "norm_label": "simbandpoint.kt"
     },
     {
       "label": "SimBandPoint",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimulationDto.kt",
-      "source_location": "L74",
-      "id": "dto_simulationdto_simbandpoint",
-      "community": 44,
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimBandPoint.kt",
+      "source_location": "L4",
+      "id": "dto_simbandpoint_simbandpoint",
+      "community": 78,
       "norm_label": "simbandpoint"
+    },
+    {
+      "label": "SimpleAlloc.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimpleAlloc.kt",
+      "source_location": "L1",
+      "id": "dto_simplealloc",
+      "community": 79,
+      "norm_label": "simplealloc.kt"
+    },
+    {
+      "label": "SimpleAlloc",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimpleAlloc.kt",
+      "source_location": "L3",
+      "id": "dto_simplealloc_simplealloc",
+      "community": 79,
+      "norm_label": "simplealloc"
+    },
+    {
+      "label": "SimulationInput.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimulationInput.kt",
+      "source_location": "L1",
+      "id": "dto_simulationinput",
+      "community": 80,
+      "norm_label": "simulationinput.kt"
+    },
+    {
+      "label": "SimulationInput",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimulationInput.kt",
+      "source_location": "L12",
+      "id": "dto_simulationinput_simulationinput",
+      "community": 80,
+      "norm_label": "simulationinput"
+    },
+    {
+      "label": "SimulationResult.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimulationResult.kt",
+      "source_location": "L1",
+      "id": "dto_simulationresult",
+      "community": 81,
+      "norm_label": "simulationresult.kt"
     },
     {
       "label": "SimulationResult",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimulationDto.kt",
-      "source_location": "L81",
-      "id": "dto_simulationdto_simulationresult",
-      "community": 44,
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimulationResult.kt",
+      "source_location": "L3",
+      "id": "dto_simulationresult_simulationresult",
+      "community": 81,
       "norm_label": "simulationresult"
     },
     {
-      "label": "WithdrawalDto.kt",
+      "label": "SimulationRow.kt",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/WithdrawalDto.kt",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimulationRow.kt",
       "source_location": "L1",
-      "id": "dto_withdrawaldto",
-      "community": 50,
-      "norm_label": "withdrawaldto.kt"
+      "id": "dto_simulationrow",
+      "community": 82,
+      "norm_label": "simulationrow.kt"
+    },
+    {
+      "label": "SimulationRow",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimulationRow.kt",
+      "source_location": "L3",
+      "id": "dto_simulationrow_simulationrow",
+      "community": 82,
+      "norm_label": "simulationrow"
+    },
+    {
+      "label": "WithdrawalInput.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/WithdrawalInput.kt",
+      "source_location": "L1",
+      "id": "dto_withdrawalinput",
+      "community": 83,
+      "norm_label": "withdrawalinput.kt"
     },
     {
       "label": "WithdrawalInput",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/WithdrawalDto.kt",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/WithdrawalInput.kt",
       "source_location": "L10",
-      "id": "dto_withdrawaldto_withdrawalinput",
-      "community": 50,
+      "id": "dto_withdrawalinput_withdrawalinput",
+      "community": 83,
       "norm_label": "withdrawalinput"
     },
     {
-      "label": "WithdrawalRow",
+      "label": "WithdrawalResult.kt",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/WithdrawalDto.kt",
-      "source_location": "L25",
-      "id": "dto_withdrawaldto_withdrawalrow",
-      "community": 50,
-      "norm_label": "withdrawalrow"
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/WithdrawalResult.kt",
+      "source_location": "L1",
+      "id": "dto_withdrawalresult",
+      "community": 84,
+      "norm_label": "withdrawalresult.kt"
     },
     {
       "label": "WithdrawalResult",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/WithdrawalDto.kt",
-      "source_location": "L43",
-      "id": "dto_withdrawaldto_withdrawalresult",
-      "community": 50,
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/WithdrawalResult.kt",
+      "source_location": "L3",
+      "id": "dto_withdrawalresult_withdrawalresult",
+      "community": 84,
       "norm_label": "withdrawalresult"
+    },
+    {
+      "label": "WithdrawalRow.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/WithdrawalRow.kt",
+      "source_location": "L1",
+      "id": "dto_withdrawalrow",
+      "community": 85,
+      "norm_label": "withdrawalrow.kt"
+    },
+    {
+      "label": "WithdrawalRow",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/WithdrawalRow.kt",
+      "source_location": "L3",
+      "id": "dto_withdrawalrow_withdrawalrow",
+      "community": 85,
+      "norm_label": "withdrawalrow"
+    },
+    {
+      "label": "DisplayRegion.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/DisplayRegion.kt",
+      "source_location": "L1",
+      "id": "model_displayregion",
+      "community": 86,
+      "norm_label": "displayregion.kt"
+    },
+    {
+      "label": "DisplayRegion",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/DisplayRegion.kt",
+      "source_location": "L11",
+      "id": "model_displayregion_displayregion",
+      "community": 86,
+      "norm_label": "displayregion"
+    },
+    {
+      "label": "EmployeeStockPlan.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/EmployeeStockPlan.kt",
+      "source_location": "L1",
+      "id": "model_employeestockplan",
+      "community": 87,
+      "norm_label": "employeestockplan.kt"
+    },
+    {
+      "label": "EmployeeStockPlan",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/EmployeeStockPlan.kt",
+      "source_location": "L13",
+      "id": "model_employeestockplan_employeestockplan",
+      "community": 87,
+      "norm_label": "employeestockplan"
     },
     {
       "label": "Etf.kt",
@@ -935,22 +1151,58 @@
       "norm_label": "etf"
     },
     {
+      "label": "EtfPlan.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/EtfPlan.kt",
+      "source_location": "L1",
+      "id": "model_etfplan",
+      "community": 88,
+      "norm_label": "etfplan.kt"
+    },
+    {
       "label": "EtfPlan",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Etf.kt",
-      "source_location": "L26",
-      "id": "model_etf_etfplan",
-      "community": 51,
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/EtfPlan.kt",
+      "source_location": "L4",
+      "id": "model_etfplan_etfplan",
+      "community": 88,
       "norm_label": "etfplan"
     },
     {
-      "label": "PlanPosition",
+      "label": "Goal.kt",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Etf.kt",
-      "source_location": "L36",
-      "id": "model_etf_planposition",
-      "community": 51,
-      "norm_label": "planposition"
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Goal.kt",
+      "source_location": "L1",
+      "id": "model_goal",
+      "community": 89,
+      "norm_label": "goal.kt"
+    },
+    {
+      "label": "Goal",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Goal.kt",
+      "source_location": "L11",
+      "id": "model_goal_goal",
+      "community": 89,
+      "norm_label": "goal"
+    },
+    {
+      "label": "Holding.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Holding.kt",
+      "source_location": "L1",
+      "id": "model_holding",
+      "community": 90,
+      "norm_label": "holding.kt"
+    },
+    {
+      "label": "Holding",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Holding.kt",
+      "source_location": "L7",
+      "id": "model_holding_holding",
+      "community": 90,
+      "norm_label": "holding"
     },
     {
       "label": "Job.kt",
@@ -962,31 +1214,58 @@
       "norm_label": "job.kt"
     },
     {
-      "label": "JobLevel",
+      "label": "Job",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Job.kt",
-      "source_location": "L8",
-      "id": "model_job_joblevel",
+      "source_location": "L3",
+      "id": "model_job_job",
       "community": 49,
+      "norm_label": "job"
+    },
+    {
+      "label": "JobLevel.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/JobLevel.kt",
+      "source_location": "L1",
+      "id": "model_joblevel",
+      "community": 43,
+      "norm_label": "joblevel.kt"
+    },
+    {
+      "label": "JobLevel",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/JobLevel.kt",
+      "source_location": "L8",
+      "id": "model_joblevel_joblevel",
+      "community": 43,
       "norm_label": "joblevel"
     },
     {
       "label": "Int",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Job.kt",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/JobLevel.kt",
       "source_location": "L15",
-      "id": "backend_src_main_kotlin_com_finanzplaner_model_job_kt_int",
-      "community": 49,
+      "id": "backend_src_main_kotlin_com_finanzplaner_model_joblevel_kt_int",
+      "community": 43,
       "norm_label": "int"
     },
     {
-      "label": "Job",
+      "label": "PlanPosition.kt",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Job.kt",
-      "source_location": "L18",
-      "id": "model_job_job",
-      "community": 49,
-      "norm_label": "job"
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/PlanPosition.kt",
+      "source_location": "L1",
+      "id": "model_planposition",
+      "community": 91,
+      "norm_label": "planposition.kt"
+    },
+    {
+      "label": "PlanPosition",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/PlanPosition.kt",
+      "source_location": "L3",
+      "id": "model_planposition_planposition",
+      "community": 91,
+      "norm_label": "planposition"
     },
     {
       "label": "Portfolio.kt",
@@ -998,19 +1277,10 @@
       "norm_label": "portfolio.kt"
     },
     {
-      "label": "Holding",
-      "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Portfolio.kt",
-      "source_location": "L7",
-      "id": "model_portfolio_holding",
-      "community": 55,
-      "norm_label": "holding"
-    },
-    {
       "label": "Portfolio",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Portfolio.kt",
-      "source_location": "L20",
+      "source_location": "L3",
       "id": "model_portfolio_portfolio",
       "community": 55,
       "norm_label": "portfolio"
@@ -1034,67 +1304,58 @@
       "norm_label": "region"
     },
     {
+      "label": "RegionGroup.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/RegionGroup.kt",
+      "source_location": "L1",
+      "id": "model_regiongroup",
+      "community": 92,
+      "norm_label": "regiongroup.kt"
+    },
+    {
       "label": "RegionGroup",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Region.kt",
-      "source_location": "L9",
-      "id": "model_region_regiongroup",
-      "community": 52,
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/RegionGroup.kt",
+      "source_location": "L3",
+      "id": "model_regiongroup_regiongroup",
+      "community": 92,
       "norm_label": "regiongroup"
     },
     {
-      "label": "DisplayRegion",
+      "label": "SpecialFlow.kt",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Region.kt",
-      "source_location": "L19",
-      "id": "model_region_displayregion",
-      "community": 52,
-      "norm_label": "displayregion"
-    },
-    {
-      "label": "Simulation.kt",
-      "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Simulation.kt",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/SpecialFlow.kt",
       "source_location": "L1",
-      "id": "model_simulation",
-      "community": 53,
-      "norm_label": "simulation.kt"
+      "id": "model_specialflow",
+      "community": 93,
+      "norm_label": "specialflow.kt"
     },
     {
       "label": "SpecialFlow",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Simulation.kt",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/SpecialFlow.kt",
       "source_location": "L10",
-      "id": "model_simulation_specialflow",
-      "community": 53,
+      "id": "model_specialflow_specialflow",
+      "community": 93,
       "norm_label": "specialflow"
+    },
+    {
+      "label": "Stage.kt",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Stage.kt",
+      "source_location": "L1",
+      "id": "model_stage",
+      "community": 94,
+      "norm_label": "stage.kt"
     },
     {
       "label": "Stage",
       "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Simulation.kt",
-      "source_location": "L21",
-      "id": "model_simulation_stage",
-      "community": 53,
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Stage.kt",
+      "source_location": "L3",
+      "id": "model_stage_stage",
+      "community": 94,
       "norm_label": "stage"
-    },
-    {
-      "label": "Goal",
-      "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Simulation.kt",
-      "source_location": "L36",
-      "id": "model_simulation_goal",
-      "community": 53,
-      "norm_label": "goal"
-    },
-    {
-      "label": "EmployeeStockPlan",
-      "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Simulation.kt",
-      "source_location": "L56",
-      "id": "model_simulation_employeestockplan",
-      "community": 53,
-      "norm_label": "employeestockplan"
     },
     {
       "label": "ReferenceEntities.kt",
@@ -3611,16 +3872,16 @@
       "label": "nextId()",
       "file_type": "code",
       "source_file": "frontend/src/app/provider.tsx",
-      "source_location": "L353",
+      "source_location": "L372",
       "id": "app_provider_nextid",
-      "community": 58,
+      "community": 57,
       "norm_label": "nextid()"
     },
     {
       "label": "ensureIdAbove()",
       "file_type": "code",
       "source_file": "frontend/src/app/provider.tsx",
-      "source_location": "L358",
+      "source_location": "L377",
       "id": "app_provider_ensureidabove",
       "community": 5,
       "norm_label": "ensureidabove()"
@@ -4036,7 +4297,7 @@
       "source_file": "frontend/src/components/tab-backdrop.tsx",
       "source_location": "L1",
       "id": "components_tab_backdrop",
-      "community": 61,
+      "community": 20,
       "norm_label": "tab-backdrop.tsx"
     },
     {
@@ -4045,7 +4306,7 @@
       "source_file": "frontend/src/components/tab-backdrop.tsx",
       "source_location": "L15",
       "id": "components_tab_backdrop_simscene",
-      "community": 61,
+      "community": 20,
       "norm_label": "simscene()"
     },
     {
@@ -4054,7 +4315,7 @@
       "source_file": "frontend/src/components/tab-backdrop.tsx",
       "source_location": "L55",
       "id": "components_tab_backdrop_careerscene",
-      "community": 61,
+      "community": 20,
       "norm_label": "careerscene()"
     },
     {
@@ -4063,7 +4324,7 @@
       "source_file": "frontend/src/components/tab-backdrop.tsx",
       "source_location": "L97",
       "id": "components_tab_backdrop_cashflowscene",
-      "community": 61,
+      "community": 20,
       "norm_label": "cashflowscene()"
     },
     {
@@ -4072,7 +4333,7 @@
       "source_file": "frontend/src/components/tab-backdrop.tsx",
       "source_location": "L124",
       "id": "components_tab_backdrop_etfscene",
-      "community": 61,
+      "community": 20,
       "norm_label": "etfscene()"
     },
     {
@@ -4081,7 +4342,7 @@
       "source_file": "frontend/src/components/tab-backdrop.tsx",
       "source_location": "L163",
       "id": "components_tab_backdrop_depotscene",
-      "community": 61,
+      "community": 20,
       "norm_label": "depotscene()"
     },
     {
@@ -4090,7 +4351,7 @@
       "source_file": "frontend/src/components/tab-backdrop.tsx",
       "source_location": "L217",
       "id": "components_tab_backdrop_scenes",
-      "community": 61,
+      "community": 20,
       "norm_label": "scenes"
     },
     {
@@ -4099,7 +4360,7 @@
       "source_file": "frontend/src/components/tab-backdrop.tsx",
       "source_location": "L225",
       "id": "components_tab_backdrop_tabbackdrop",
-      "community": 61,
+      "community": 20,
       "norm_label": "tabbackdrop()"
     },
     {
@@ -4135,7 +4396,7 @@
       "source_file": "frontend/src/components/ui-elements.tsx",
       "source_location": "L27",
       "id": "components_ui_elements_riskdots",
-      "community": 16,
+      "community": 1,
       "norm_label": "riskdots()"
     },
     {
@@ -4216,7 +4477,7 @@
       "source_file": "frontend/src/features/career/components/career-tab.tsx",
       "source_location": "L499",
       "id": "components_career_tab_netcalculator",
-      "community": 59,
+      "community": 1,
       "norm_label": "netcalculator()"
     },
     {
@@ -4405,7 +4666,7 @@
       "source_file": "frontend/src/features/etf/api/index.ts",
       "source_location": "L1",
       "id": "frontend_src_features_etf_api_index_ts_api_index",
-      "community": 32,
+      "community": 34,
       "norm_label": "index.ts"
     },
     {
@@ -4414,7 +4675,7 @@
       "source_file": "frontend/src/features/etf/api/index.ts",
       "source_location": "L12",
       "id": "api_index_fetchetfcatalog",
-      "community": 32,
+      "community": 34,
       "norm_label": "fetchetfcatalog()"
     },
     {
@@ -4423,7 +4684,7 @@
       "source_file": "frontend/src/features/etf/api/index.ts",
       "source_location": "L13",
       "id": "api_index_fetchetfbounds",
-      "community": 32,
+      "community": 34,
       "norm_label": "fetchetfbounds()"
     },
     {
@@ -4432,7 +4693,7 @@
       "source_file": "frontend/src/features/etf/api/index.ts",
       "source_location": "L14",
       "id": "api_index_fetchetfplans",
-      "community": 32,
+      "community": 34,
       "norm_label": "fetchetfplans()"
     },
     {
@@ -4441,7 +4702,7 @@
       "source_file": "frontend/src/features/etf/api/index.ts",
       "source_location": "L15",
       "id": "api_index_fetchregiongroups",
-      "community": 32,
+      "community": 34,
       "norm_label": "fetchregiongroups()"
     },
     {
@@ -4450,7 +4711,7 @@
       "source_file": "frontend/src/features/etf/api/index.ts",
       "source_location": "L16",
       "id": "api_index_fetchdisplayregions",
-      "community": 32,
+      "community": 34,
       "norm_label": "fetchdisplayregions()"
     },
     {
@@ -4459,7 +4720,7 @@
       "source_file": "frontend/src/features/etf/api/index.ts",
       "source_location": "L17",
       "id": "api_index_recommendetfs",
-      "community": 32,
+      "community": 34,
       "norm_label": "recommendetfs()"
     },
     {
@@ -4477,7 +4738,7 @@
       "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
       "source_location": "L5",
       "id": "components_country_breakdown_row",
-      "community": 59,
+      "community": 1,
       "norm_label": "row"
     },
     {
@@ -5161,7 +5422,7 @@
       "source_file": "frontend/src/features/simulation/api/index.ts",
       "source_location": "L4",
       "id": "api_index_fetchdefaults",
-      "community": 32,
+      "community": 34,
       "norm_label": "fetchdefaults()"
     },
     {
@@ -5170,7 +5431,7 @@
       "source_file": "frontend/src/features/simulation/api/index.ts",
       "source_location": "L5",
       "id": "api_index_calcsimulation",
-      "community": 57,
+      "community": 32,
       "norm_label": "calcsimulation()"
     },
     {
@@ -5584,7 +5845,7 @@
       "source_file": "frontend/src/lib/api-client.ts",
       "source_location": "L4",
       "id": "lib_api_client_getjson",
-      "community": 32,
+      "community": 34,
       "norm_label": "getjson()"
     },
     {
@@ -5782,7 +6043,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L204",
       "id": "types_index_etf",
-      "community": 23,
+      "community": 34,
       "norm_label": "etf"
     },
     {
@@ -5827,7 +6088,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L244",
       "id": "types_index_resolvedplan",
-      "community": 1,
+      "community": 34,
       "norm_label": "resolvedplan"
     },
     {
@@ -5854,7 +6115,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L264",
       "id": "types_index_recommendationrequest",
-      "community": 32,
+      "community": 34,
       "norm_label": "recommendationrequest"
     },
     {
@@ -5863,7 +6124,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L271",
       "id": "types_index_recommendation",
-      "community": 1,
+      "community": 34,
       "norm_label": "recommendation"
     },
     {
@@ -5881,7 +6142,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L288",
       "id": "types_index_regiongroup",
-      "community": 1,
+      "community": 34,
       "norm_label": "regiongroup"
     },
     {
@@ -6668,6 +6929,69 @@
       "norm_label": "tests"
     },
     {
+      "label": "EtfPlan",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Etf.kt",
+      "source_location": "L26",
+      "community": 51,
+      "norm_label": "etfplan",
+      "id": "model_etf_etfplan"
+    },
+    {
+      "label": "PlanPosition",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Etf.kt",
+      "source_location": "L36",
+      "community": 51,
+      "norm_label": "planposition",
+      "id": "model_etf_planposition"
+    },
+    {
+      "label": "JobLevel",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Job.kt",
+      "source_location": "L8",
+      "community": 49,
+      "norm_label": "joblevel",
+      "id": "model_job_joblevel"
+    },
+    {
+      "label": "Int",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Job.kt",
+      "source_location": "L15",
+      "community": 49,
+      "norm_label": "int",
+      "id": "backend_src_main_kotlin_com_finanzplaner_model_job_kt_int"
+    },
+    {
+      "label": "Holding",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Portfolio.kt",
+      "source_location": "L7",
+      "community": 55,
+      "norm_label": "holding",
+      "id": "model_portfolio_holding"
+    },
+    {
+      "label": "RegionGroup",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Region.kt",
+      "source_location": "L9",
+      "community": 52,
+      "norm_label": "regiongroup",
+      "id": "model_region_regiongroup"
+    },
+    {
+      "label": "DisplayRegion",
+      "file_type": "code",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Region.kt",
+      "source_location": "L19",
+      "community": 52,
+      "norm_label": "displayregion",
+      "id": "model_region_displayregion"
+    },
+    {
       "label": ".get()",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/controller/PortfolioController.kt",
@@ -6702,24 +7026,6 @@
       "community": 28,
       "norm_label": "portfoliowritedto",
       "id": "portfoliowritedto"
-    },
-    {
-      "label": "PortfolioWriteDto",
-      "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
-      "source_location": "L37",
-      "community": 43,
-      "norm_label": "portfoliowritedto",
-      "id": "dto_portfoliodto_portfoliowritedto"
-    },
-    {
-      "label": ".toModel()",
-      "file_type": "code",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
-      "source_location": "L40",
-      "community": 43,
-      "norm_label": ".tomodel()",
-      "id": "dto_portfoliodto_portfoliowritedto_tomodel"
     },
     {
       "label": ".existsByTicker()",
@@ -7981,293 +8287,292 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/CareerDto.kt",
-      "source_location": "L25",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_careerdto",
-      "target": "dto_careerdto_netbreakdown"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/CareerDto.kt",
-      "source_location": "L14",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_careerdto",
-      "target": "dto_careerdto_netdetailrequest"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/CareerDto.kt",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/CalendarMonth.kt",
       "source_location": "L3",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_careerdto",
-      "target": "dto_careerdto_netrequest"
+      "source": "dto_calendarmonth",
+      "target": "dto_calendarmonth_calendarmonth",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/CareerDto.kt",
-      "source_location": "L9",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/CalendarPayout.kt",
+      "source_location": "L3",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_careerdto",
-      "target": "dto_careerdto_netresponse"
+      "source": "dto_calendarpayout",
+      "target": "dto_calendarpayout_calendarpayout",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfDto.kt",
-      "source_location": "L16",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_etfdto",
-      "target": "dto_etfdto_etfallocation"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfDto.kt",
-      "source_location": "L19",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_etfdto",
-      "target": "dto_etfdto_etfbounds"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfDto.kt",
-      "source_location": "L36",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_etfdto",
-      "target": "dto_etfdto_recommendation"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfDto.kt",
-      "source_location": "L25",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_etfdto",
-      "target": "dto_etfdto_recommendationrequest"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfDto.kt",
-      "source_location": "L34",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_etfdto",
-      "target": "dto_etfdto_regionweight"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfDto.kt",
-      "source_location": "L7",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_etfdto",
-      "target": "dto_etfdto_resolvedplan"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfDto.kt",
-      "source_location": "L32",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_etfdto",
-      "target": "dto_etfdto_simplealloc"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
-      "source_location": "L16",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_portfoliodto",
-      "target": "dto_portfoliodto_calendarmonth"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
-      "source_location": "L14",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_portfoliodto",
-      "target": "dto_portfoliodto_calendarpayout"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
-      "source_location": "L18",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_portfoliodto",
-      "target": "dto_portfoliodto_holdingwritedto"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfAllocation.kt",
       "source_location": "L5",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_portfoliodto",
-      "target": "dto_portfoliodto_portfoliorow"
+      "source": "dto_etfallocation",
+      "target": "dto_etfallocation_etfallocation",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/EtfBounds.kt",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "dto_etfbounds",
+      "target": "dto_etfbounds_etfbounds",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/GoalProgress.kt",
       "source_location": "L3",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_portfoliodto",
-      "target": "dto_portfoliodto_portfoliosimrequest"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
-      "source_location": "L22",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_portfoliodto",
-      "target": "dto_portfoliodto_portfoliosimresult"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
-      "source_location": "L37",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_portfoliodto",
-      "target": "dto_portfoliodto_portfoliowritedto"
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
-      "source_location": "L19",
-      "weight": 1.0,
-      "source": "dto_portfoliodto_portfoliosimrequest",
-      "target": "dto_portfoliodto_portfoliosimrequest_toportfolio",
+      "source": "dto_goalprogress",
+      "target": "dto_goalprogress_goalprogress",
       "confidence_score": 1.0
     },
     {
-      "relation": "calls",
-      "context": "call",
+      "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
-      "source_location": "L19",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/HoldingWriteDto.kt",
+      "source_location": "L9",
       "weight": 1.0,
-      "source": "dto_portfoliodto_portfoliosimrequest_toportfolio",
-      "target": "dto_portfoliodto_holdingwritedto_tomodel",
+      "source": "dto_holdingwritedto",
+      "target": "dto_holdingwritedto_holdingwritedto",
       "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
-      "source_location": "L30",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/HoldingWriteDto.kt",
+      "source_location": "L21",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_portfoliodto_holdingwritedto",
-      "target": "dto_portfoliodto_holdingwritedto_tomodel"
+      "source": "dto_holdingwritedto_holdingwritedto",
+      "target": "dto_holdingwritedto_holdingwritedto_tomodel",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimulationDto.kt",
-      "source_location": "L47",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/NetBreakdown.kt",
+      "source_location": "L4",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_simulationdto",
-      "target": "dto_simulationdto_goalprogress"
+      "source": "dto_netbreakdown",
+      "target": "dto_netbreakdown_netbreakdown",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimulationDto.kt",
-      "source_location": "L70",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/NetDetailRequest.kt",
+      "source_location": "L6",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_simulationdto",
-      "target": "dto_simulationdto_simbandpoint"
+      "source": "dto_netdetailrequest",
+      "target": "dto_netdetailrequest_netdetailrequest",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimulationDto.kt",
-      "source_location": "L11",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/NetRequest.kt",
+      "source_location": "L3",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_simulationdto",
-      "target": "dto_simulationdto_simulationinput"
+      "source": "dto_netrequest",
+      "target": "dto_netrequest_netrequest",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimulationDto.kt",
-      "source_location": "L77",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/NetResponse.kt",
+      "source_location": "L3",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_simulationdto",
-      "target": "dto_simulationdto_simulationresult"
+      "source": "dto_netresponse",
+      "target": "dto_netresponse_netresponse",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimulationDto.kt",
-      "source_location": "L52",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioRow.kt",
+      "source_location": "L3",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_simulationdto",
-      "target": "dto_simulationdto_simulationrow"
+      "source": "dto_portfoliorow",
+      "target": "dto_portfoliorow_portfoliorow",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/WithdrawalDto.kt",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioSimRequest.kt",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "dto_portfoliosimrequest",
+      "target": "dto_portfoliosimrequest_portfoliosimrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioSimRequest.kt",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "dto_portfoliosimrequest_portfoliosimrequest",
+      "target": "dto_portfoliosimrequest_portfoliosimrequest_toportfolio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioSimResult.kt",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "dto_portfoliosimresult",
+      "target": "dto_portfoliosimresult_portfoliosimresult",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/Recommendation.kt",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "dto_recommendation",
+      "target": "dto_recommendation_recommendation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/RecommendationRequest.kt",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "dto_recommendationrequest",
+      "target": "dto_recommendationrequest_recommendationrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/RegionWeight.kt",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "dto_regionweight",
+      "target": "dto_regionweight_regionweight",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/ResolvedPlan.kt",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "dto_resolvedplan",
+      "target": "dto_resolvedplan_resolvedplan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimBandPoint.kt",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "dto_simbandpoint",
+      "target": "dto_simbandpoint_simbandpoint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimpleAlloc.kt",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "dto_simplealloc",
+      "target": "dto_simplealloc_simplealloc",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimulationInput.kt",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "dto_simulationinput",
+      "target": "dto_simulationinput_simulationinput",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimulationResult.kt",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "dto_simulationresult",
+      "target": "dto_simulationresult_simulationresult",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/SimulationRow.kt",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "dto_simulationrow",
+      "target": "dto_simulationrow_simulationrow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/WithdrawalInput.kt",
       "source_location": "L10",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_withdrawaldto",
-      "target": "dto_withdrawaldto_withdrawalinput"
+      "source": "dto_withdrawalinput",
+      "target": "dto_withdrawalinput_withdrawalinput",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/WithdrawalDto.kt",
-      "source_location": "L43",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/WithdrawalResult.kt",
+      "source_location": "L3",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_withdrawaldto",
-      "target": "dto_withdrawaldto_withdrawalresult"
+      "source": "dto_withdrawalresult",
+      "target": "dto_withdrawalresult_withdrawalresult",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/WithdrawalDto.kt",
-      "source_location": "L25",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/WithdrawalRow.kt",
+      "source_location": "L3",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_withdrawaldto",
-      "target": "dto_withdrawaldto_withdrawalrow"
+      "source": "dto_withdrawalrow",
+      "target": "dto_withdrawalrow_withdrawalrow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/DisplayRegion.kt",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "model_displayregion",
+      "target": "model_displayregion_displayregion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/EmployeeStockPlan.kt",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "model_employeestockplan",
+      "target": "model_employeestockplan_employeestockplan",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -8302,6 +8607,36 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/EtfPlan.kt",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "model_etfplan",
+      "target": "model_etfplan_etfplan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Goal.kt",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "model_goal",
+      "target": "model_goal_goal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Holding.kt",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "model_holding",
+      "target": "model_holding_holding",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Job.kt",
       "source_location": "L18",
       "weight": 1.0,
@@ -8320,15 +8655,35 @@
       "target": "model_job_joblevel"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/JobLevel.kt",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "model_joblevel",
+      "target": "model_joblevel_joblevel",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "references",
       "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Job.kt",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/JobLevel.kt",
       "source_location": "L15",
       "weight": 1.0,
       "context": "field",
-      "confidence_score": 1.0,
-      "source": "model_job_joblevel",
-      "target": "backend_src_main_kotlin_com_finanzplaner_model_job_kt_int"
+      "source": "model_joblevel_joblevel",
+      "target": "backend_src_main_kotlin_com_finanzplaner_model_joblevel_kt_int",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/PlanPosition.kt",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "model_planposition",
+      "target": "model_planposition_planposition",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -8383,42 +8738,32 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Simulation.kt",
-      "source_location": "L56",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/RegionGroup.kt",
+      "source_location": "L3",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "model_simulation",
-      "target": "model_simulation_employeestockplan"
+      "source": "model_regiongroup",
+      "target": "model_regiongroup_regiongroup",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Simulation.kt",
-      "source_location": "L36",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "model_simulation",
-      "target": "model_simulation_goal"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Simulation.kt",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/SpecialFlow.kt",
       "source_location": "L10",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "model_simulation",
-      "target": "model_simulation_specialflow"
+      "source": "model_specialflow",
+      "target": "model_specialflow_specialflow",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Simulation.kt",
-      "source_location": "L21",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Stage.kt",
+      "source_location": "L3",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "model_simulation",
-      "target": "model_simulation_stage"
+      "source": "model_stage",
+      "target": "model_stage_stage",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -9086,9 +9431,9 @@
       "source_location": "L18",
       "weight": 1.0,
       "context": "generic_arg",
+      "confidence_score": 1.0,
       "source": "persistence_repositories_regionjparepository",
-      "target": "backend_src_main_kotlin_com_finanzplaner_persistence_repositories_kt_regionentity",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_persistence_repositories_kt_regionentity"
     },
     {
       "relation": "method",
@@ -9118,9 +9463,9 @@
       "source_location": "L21",
       "weight": 1.0,
       "context": "generic_arg",
+      "confidence_score": 1.0,
       "source": "persistence_repositories_displayregionjparepository",
-      "target": "backend_src_main_kotlin_com_finanzplaner_persistence_repositories_kt_displayregionentity",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_persistence_repositories_kt_displayregionentity"
     },
     {
       "relation": "references",
@@ -9181,9 +9526,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/CareerRepository.kt",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_careerrepository",
-      "target": "repository_careerrepository_careerseed",
-      "confidence_score": 1.0
+      "target": "repository_careerrepository_careerseed"
     },
     {
       "relation": "references",
@@ -9192,9 +9537,9 @@
       "source_location": "L12",
       "weight": 1.0,
       "context": "generic_arg",
+      "confidence_score": 1.0,
       "source": "repository_careerrepository_careerseed",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_careerrepository_kt_job",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_careerrepository_kt_job"
     },
     {
       "relation": "references",
@@ -9203,9 +9548,9 @@
       "source_location": "L12",
       "weight": 1.0,
       "context": "field",
+      "confidence_score": 1.0,
       "source": "repository_careerrepository_careerseed",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_careerrepository_kt_list",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_careerrepository_kt_list"
     },
     {
       "relation": "references",
@@ -9267,9 +9612,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/EtfPlanRepository.kt",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_etfplanrepository",
-      "target": "repository_etfplanrepository_etfplanseed",
-      "confidence_score": 1.0
+      "target": "repository_etfplanrepository_etfplanseed"
     },
     {
       "relation": "references",
@@ -9278,9 +9623,9 @@
       "source_location": "L11",
       "weight": 1.0,
       "context": "generic_arg",
+      "confidence_score": 1.0,
       "source": "repository_etfplanrepository_etfplanseed",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_etfplanrepository_kt_etfplan",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_etfplanrepository_kt_etfplan"
     },
     {
       "relation": "references",
@@ -9289,9 +9634,9 @@
       "source_location": "L11",
       "weight": 1.0,
       "context": "field",
+      "confidence_score": 1.0,
       "source": "repository_etfplanrepository_etfplanseed",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_etfplanrepository_kt_list",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_etfplanrepository_kt_list"
     },
     {
       "relation": "references",
@@ -9353,9 +9698,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/EtfRepository.kt",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_etfrepository",
-      "target": "repository_etfrepository_etfseed",
-      "confidence_score": 1.0
+      "target": "repository_etfrepository_etfseed"
     },
     {
       "relation": "references",
@@ -9364,9 +9709,9 @@
       "source_location": "L13",
       "weight": 1.0,
       "context": "generic_arg",
+      "confidence_score": 1.0,
       "source": "repository_etfrepository_etfseed",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_etfrepository_kt_etf",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_etfrepository_kt_etf"
     },
     {
       "relation": "references",
@@ -9375,9 +9720,9 @@
       "source_location": "L13",
       "weight": 1.0,
       "context": "field",
+      "confidence_score": 1.0,
       "source": "repository_etfrepository_etfseed",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_etfrepository_kt_list",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_etfrepository_kt_list"
     },
     {
       "relation": "references",
@@ -9451,9 +9796,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L82",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories",
-      "target": "repository_referencerepositories_buildgroups",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_buildgroups"
     },
     {
       "relation": "contains",
@@ -9461,9 +9806,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L57",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories",
-      "target": "repository_referencerepositories_careerrepository",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_careerrepository"
     },
     {
       "relation": "contains",
@@ -9471,9 +9816,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L49",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories",
-      "target": "repository_referencerepositories_etfplanrepository",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_etfplanrepository"
     },
     {
       "relation": "contains",
@@ -9481,9 +9826,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L38",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories",
-      "target": "repository_referencerepositories_etfrepository",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_etfrepository"
     },
     {
       "relation": "contains",
@@ -9491,9 +9836,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L94",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories",
-      "target": "repository_referencerepositories_referencedataseeder",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_referencedataseeder"
     },
     {
       "relation": "contains",
@@ -9501,9 +9846,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L65",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories",
-      "target": "repository_referencerepositories_regionrepository",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_regionrepository"
     },
     {
       "relation": "contains",
@@ -9511,9 +9856,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L165",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories",
-      "target": "repository_referencerepositories_toentity",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_toentity"
     },
     {
       "relation": "contains",
@@ -9521,9 +9866,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L177",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories",
-      "target": "repository_referencerepositories_tomodel",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_tomodel"
     },
     {
       "relation": "calls",
@@ -9542,9 +9887,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L44",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_etfrepository",
-      "target": "repository_referencerepositories_etfrepository_byticker",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_etfrepository_byticker"
     },
     {
       "relation": "method",
@@ -9552,9 +9897,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L46",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_etfrepository",
-      "target": "repository_referencerepositories_etfrepository_bytickerornull",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_etfrepository_bytickerornull"
     },
     {
       "relation": "method",
@@ -9562,9 +9907,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L43",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_etfrepository",
-      "target": "repository_referencerepositories_etfrepository_findall",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_etfrepository_findall"
     },
     {
       "relation": "references",
@@ -9573,9 +9918,9 @@
       "source_location": "L43",
       "weight": 1.0,
       "context": "generic_arg",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_etfrepository_findall",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_etf",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_etf"
     },
     {
       "relation": "references",
@@ -9584,9 +9929,9 @@
       "source_location": "L43",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_etfrepository_findall",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_list",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_list"
     },
     {
       "relation": "references",
@@ -9595,9 +9940,9 @@
       "source_location": "L82",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_buildgroups",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_list",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_list"
     },
     {
       "relation": "references",
@@ -9606,9 +9951,9 @@
       "source_location": "L62",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_careerrepository_findall",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_list",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_list"
     },
     {
       "relation": "references",
@@ -9617,9 +9962,9 @@
       "source_location": "L54",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_etfplanrepository_findall",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_list",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_list"
     },
     {
       "relation": "references",
@@ -9628,9 +9973,9 @@
       "source_location": "L124",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_referencedataseeder_displayentities",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_list",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_list"
     },
     {
       "relation": "references",
@@ -9639,9 +9984,9 @@
       "source_location": "L111",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_referencedataseeder_regionentities",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_list",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_list"
     },
     {
       "relation": "references",
@@ -9650,9 +9995,9 @@
       "source_location": "L77",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_regionrepository_displayregions",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_list",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_list"
     },
     {
       "relation": "references",
@@ -9661,9 +10006,9 @@
       "source_location": "L76",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_regionrepository_groups",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_list",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_list"
     },
     {
       "relation": "references",
@@ -9672,9 +10017,9 @@
       "source_location": "L44",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_etfrepository_byticker",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_etf",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_etf"
     },
     {
       "relation": "references",
@@ -9683,9 +10028,9 @@
       "source_location": "L46",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_etfrepository_bytickerornull",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_etf",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_etf"
     },
     {
       "relation": "calls",
@@ -9694,9 +10039,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L134",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_tomodel",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_etf",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_etf"
     },
     {
       "relation": "references",
@@ -9705,9 +10050,9 @@
       "source_location": "L44",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_etfrepository_byticker",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_string",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_string"
     },
     {
       "relation": "calls",
@@ -9716,9 +10061,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L45",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_etfrepository_byticker",
-      "target": "repository_referencerepositories_etfrepository_bytickerornull",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_etfrepository_bytickerornull"
     },
     {
       "relation": "references",
@@ -9727,9 +10072,9 @@
       "source_location": "L46",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_etfrepository_bytickerornull",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_string",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_string"
     },
     {
       "relation": "references",
@@ -9738,9 +10083,9 @@
       "source_location": "L78",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_regionrepository_bykey",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_string",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_string"
     },
     {
       "relation": "method",
@@ -9748,9 +10093,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L54",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_etfplanrepository",
-      "target": "repository_referencerepositories_etfplanrepository_findall",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_etfplanrepository_findall"
     },
     {
       "relation": "references",
@@ -9759,9 +10104,9 @@
       "source_location": "L54",
       "weight": 1.0,
       "context": "generic_arg",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_etfplanrepository_findall",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_etfplan",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_etfplan"
     },
     {
       "relation": "calls",
@@ -9770,9 +10115,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L148",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_tomodel",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_etfplan",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_etfplan"
     },
     {
       "relation": "method",
@@ -9780,9 +10125,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L62",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_careerrepository",
-      "target": "repository_referencerepositories_careerrepository_findall",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_careerrepository_findall"
     },
     {
       "relation": "references",
@@ -9791,9 +10136,9 @@
       "source_location": "L62",
       "weight": 1.0,
       "context": "generic_arg",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_careerrepository_findall",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_job",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_job"
     },
     {
       "relation": "calls",
@@ -9802,9 +10147,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L160",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_tomodel",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_job",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_job"
     },
     {
       "relation": "calls",
@@ -9823,9 +10168,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L78",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_regionrepository",
-      "target": "repository_referencerepositories_regionrepository_bykey",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_regionrepository_bykey"
     },
     {
       "relation": "method",
@@ -9833,9 +10178,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L77",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_regionrepository",
-      "target": "repository_referencerepositories_regionrepository_displayregions",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_regionrepository_displayregions"
     },
     {
       "relation": "method",
@@ -9843,9 +10188,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L76",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_regionrepository",
-      "target": "repository_referencerepositories_regionrepository_groups",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_regionrepository_groups"
     },
     {
       "relation": "references",
@@ -9854,9 +10199,9 @@
       "source_location": "L76",
       "weight": 1.0,
       "context": "generic_arg",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_regionrepository_groups",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_regiongroup",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_regiongroup"
     },
     {
       "relation": "references",
@@ -9865,9 +10210,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L82",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_buildgroups",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_regiongroup",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_regiongroup"
     },
     {
       "relation": "references",
@@ -9876,9 +10221,9 @@
       "source_location": "L77",
       "weight": 1.0,
       "context": "generic_arg",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_regionrepository_displayregions",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_displayregion",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_displayregion"
     },
     {
       "relation": "calls",
@@ -9887,9 +10232,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L177",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_tomodel",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_displayregion",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_displayregion"
     },
     {
       "relation": "references",
@@ -9898,9 +10243,9 @@
       "source_location": "L78",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_regionrepository_bykey",
-      "target": "region",
-      "confidence_score": 1.0
+      "target": "region"
     },
     {
       "relation": "calls",
@@ -9909,9 +10254,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L172",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_tomodel",
-      "target": "region",
-      "confidence_score": 1.0
+      "target": "region"
     },
     {
       "relation": "references",
@@ -9942,9 +10287,9 @@
       "source_location": "L82",
       "weight": 1.0,
       "context": "generic_arg",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_buildgroups",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_regionentity",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_regionentity"
     },
     {
       "relation": "calls",
@@ -9953,9 +10298,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L88",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_buildgroups",
-      "target": "repository_referencerepositories_tomodel",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_tomodel"
     },
     {
       "relation": "references",
@@ -9964,9 +10309,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L111",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_referencedataseeder_regionentities",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_regionentity",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_regionentity"
     },
     {
       "relation": "implements",
@@ -9974,9 +10319,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L94",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_referencedataseeder",
-      "target": "applicationrunner",
-      "confidence_score": 1.0
+      "target": "applicationrunner"
     },
     {
       "relation": "method",
@@ -9984,9 +10329,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L124",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_referencedataseeder",
-      "target": "repository_referencerepositories_referencedataseeder_displayentities",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_referencedataseeder_displayentities"
     },
     {
       "relation": "method",
@@ -9994,9 +10339,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L111",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_referencedataseeder",
-      "target": "repository_referencerepositories_referencedataseeder_regionentities",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_referencedataseeder_regionentities"
     },
     {
       "relation": "method",
@@ -10004,9 +10349,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L103",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_referencedataseeder",
-      "target": "repository_referencerepositories_referencedataseeder_run",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_referencedataseeder_run"
     },
     {
       "relation": "references",
@@ -10015,9 +10360,9 @@
       "source_location": "L103",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_referencedataseeder_run",
-      "target": "applicationarguments",
-      "confidence_score": 1.0
+      "target": "applicationarguments"
     },
     {
       "relation": "calls",
@@ -10026,9 +10371,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L108",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_referencedataseeder_run",
-      "target": "repository_referencerepositories_referencedataseeder_displayentities",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_referencedataseeder_displayentities"
     },
     {
       "relation": "calls",
@@ -10037,9 +10382,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L107",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_referencedataseeder_run",
-      "target": "repository_referencerepositories_referencedataseeder_regionentities",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_referencedataseeder_regionentities"
     },
     {
       "relation": "calls",
@@ -10048,9 +10393,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L104",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_referencedataseeder_run",
-      "target": "repository_referencerepositories_toentity",
-      "confidence_score": 1.0
+      "target": "repository_referencerepositories_toentity"
     },
     {
       "relation": "calls",
@@ -10070,9 +10415,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L124",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencerepositories_referencedataseeder_displayentities",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_displayregionentity",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_referencerepositories_kt_displayregionentity"
     },
     {
       "relation": "contains",
@@ -10090,9 +10435,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/RegionRepository.kt",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_regionrepository",
-      "target": "repository_regionrepository_regionseed",
-      "confidence_score": 1.0
+      "target": "repository_regionrepository_regionseed"
     },
     {
       "relation": "references",
@@ -10101,9 +10446,9 @@
       "source_location": "L54",
       "weight": 1.0,
       "context": "generic_arg",
+      "confidence_score": 1.0,
       "source": "repository_regionrepository_regionseed",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_regionrepository_kt_displayregion",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_regionrepository_kt_displayregion"
     },
     {
       "relation": "references",
@@ -10112,9 +10457,9 @@
       "source_location": "L54",
       "weight": 1.0,
       "context": "field",
+      "confidence_score": 1.0,
       "source": "repository_regionrepository_regionseed",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_regionrepository_kt_list",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_regionrepository_kt_list"
     },
     {
       "relation": "references",
@@ -10123,9 +10468,9 @@
       "source_location": "L10",
       "weight": 1.0,
       "context": "generic_arg",
+      "confidence_score": 1.0,
       "source": "repository_regionrepository_regionseed",
-      "target": "backend_src_main_kotlin_com_finanzplaner_repository_regionrepository_kt_regiongroup",
-      "confidence_score": 1.0
+      "target": "backend_src_main_kotlin_com_finanzplaner_repository_regionrepository_kt_regiongroup"
     },
     {
       "relation": "references",
@@ -10939,9 +11284,9 @@
       "source_location": "L69",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "service_etfservice_etfservice_buildtarget",
-      "target": "map",
-      "confidence_score": 1.0
+      "target": "map"
     },
     {
       "relation": "calls",
@@ -10961,9 +11306,9 @@
       "source_location": "L118",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "service_etfservice_etfservice_optimizeweights",
-      "target": "map",
-      "confidence_score": 1.0
+      "target": "map"
     },
     {
       "relation": "references",
@@ -10972,9 +11317,9 @@
       "source_location": "L99",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "service_etfservice_etfservice_scoreetf",
-      "target": "map",
-      "confidence_score": 1.0
+      "target": "map"
     },
     {
       "relation": "references",
@@ -11176,9 +11521,9 @@
       "source_location": "L23",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "service_portfolioservice_portfolioservice_simulate",
-      "target": "portfolio",
-      "confidence_score": 1.0
+      "target": "portfolio"
     },
     {
       "relation": "calls",
@@ -11540,9 +11885,9 @@
       "source_file": "backend/src/test/kotlin/com/finanzplaner/repository/ReferenceDataSeederTest.kt",
       "source_location": "L21",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencedataseedertest",
-      "target": "repository_referencedataseedertest_referencedataseedertest",
-      "confidence_score": 1.0
+      "target": "repository_referencedataseedertest_referencedataseedertest"
     },
     {
       "relation": "references",
@@ -11551,9 +11896,9 @@
       "source_location": "L29",
       "weight": 1.0,
       "context": "field",
+      "confidence_score": 1.0,
       "source": "repository_referencedataseedertest_referencedataseedertest",
-      "target": "displayregionjparepository",
-      "confidence_score": 1.0
+      "target": "displayregionjparepository"
     },
     {
       "relation": "references",
@@ -11562,9 +11907,9 @@
       "source_location": "L26",
       "weight": 1.0,
       "context": "field",
+      "confidence_score": 1.0,
       "source": "repository_referencedataseedertest_referencedataseedertest",
-      "target": "etfcatalogjparepository",
-      "confidence_score": 1.0
+      "target": "etfcatalogjparepository"
     },
     {
       "relation": "references",
@@ -11573,9 +11918,9 @@
       "source_location": "L27",
       "weight": 1.0,
       "context": "field",
+      "confidence_score": 1.0,
       "source": "repository_referencedataseedertest_referencedataseedertest",
-      "target": "etfplanjparepository",
-      "confidence_score": 1.0
+      "target": "etfplanjparepository"
     },
     {
       "relation": "references",
@@ -11584,9 +11929,9 @@
       "source_location": "L30",
       "weight": 1.0,
       "context": "field",
+      "confidence_score": 1.0,
       "source": "repository_referencedataseedertest_referencedataseedertest",
-      "target": "jobjparepository",
-      "confidence_score": 1.0
+      "target": "jobjparepository"
     },
     {
       "relation": "references",
@@ -11595,9 +11940,9 @@
       "source_location": "L25",
       "weight": 1.0,
       "context": "field",
+      "confidence_score": 1.0,
       "source": "repository_referencedataseedertest_referencedataseedertest",
-      "target": "referencedataseeder",
-      "confidence_score": 1.0
+      "target": "referencedataseeder"
     },
     {
       "relation": "references",
@@ -11606,9 +11951,9 @@
       "source_location": "L28",
       "weight": 1.0,
       "context": "field",
+      "confidence_score": 1.0,
       "source": "repository_referencedataseedertest_referencedataseedertest",
-      "target": "regionjparepository",
-      "confidence_score": 1.0
+      "target": "regionjparepository"
     },
     {
       "relation": "method",
@@ -11616,9 +11961,9 @@
       "source_file": "backend/src/test/kotlin/com/finanzplaner/repository/ReferenceDataSeederTest.kt",
       "source_location": "L32",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "repository_referencedataseedertest_referencedataseedertest",
-      "target": "repository_referencedataseedertest_referencedataseedertest_seedet_alle_stammdaten_und_liest_sie_db_gestuetzt_zurueck",
-      "confidence_score": 1.0
+      "target": "repository_referencedataseedertest_referencedataseedertest_seedet_alle_stammdaten_und_liest_sie_db_gestuetzt_zurueck"
     },
     {
       "relation": "contains",
@@ -16364,9 +16709,9 @@
       "source_file": "frontend/src/features/depot/components/depot-tab.tsx",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_depot_tab",
-      "target": "components_depot_tab_loaddepot",
-      "confidence_score": 1.0
+      "target": "components_depot_tab_loaddepot"
     },
     {
       "relation": "contains",
@@ -16384,9 +16729,9 @@
       "source_file": "frontend/src/features/depot/components/depot-tab.tsx",
       "source_location": "L44",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_depot_tab",
-      "target": "components_depot_tab_savedepot",
-      "confidence_score": 1.0
+      "target": "components_depot_tab_savedepot"
     },
     {
       "relation": "contains",
@@ -20541,9 +20886,9 @@
       "source_file": "README.md",
       "source_location": "L31",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "readme_finanzplaner",
-      "target": "readme_daten",
-      "confidence_score": 1.0
+      "target": "readme_daten"
     },
     {
       "relation": "contains",
@@ -20588,6 +20933,17 @@
     {
       "relation": "references",
       "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Job.kt",
+      "source_location": "L15",
+      "weight": 1.0,
+      "context": "field",
+      "confidence_score": 1.0,
+      "source": "model_job_joblevel",
+      "target": "backend_src_main_kotlin_com_finanzplaner_model_job_kt_int"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/controller/PortfolioController.kt",
       "source_location": "L18",
       "weight": 1.0,
@@ -20617,16 +20973,6 @@
       "confidence_score": 1.0,
       "source": "controller_portfoliocontroller_portfoliocontroller_put",
       "target": "portfoliowritedto"
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioDto.kt",
-      "source_location": "L40",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "dto_portfoliodto_portfoliowritedto",
-      "target": "dto_portfoliodto_portfoliowritedto_tomodel"
     },
     {
       "relation": "references",
@@ -21114,5 +21460,5 @@
       "source_file": "js/etf/region-picker.js"
     }
   ],
-  "built_at_commit": "3d060689f5f80fe8017e336ede55037bafaff73e"
+  "built_at_commit": "724dd6cd68c115a5809d5db6f4b82631a240111c"
 }
