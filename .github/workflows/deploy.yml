@@ -41,9 +41,15 @@ jobs:
       # Render Deploy Hooks: In Render Dashboard → Service → Settings → Deploy Hook URL
       # kopieren und als GitHub Secret hinterlegen.
       - name: Deploy Backend (Test)
-        run: curl -X POST "${{ secrets.RENDER_DEPLOY_HOOK_TEST_BACKEND }}"
+        run: |
+          [ -n "$URL" ] && curl --fail -X POST "$URL" || echo "Secret RENDER_DEPLOY_HOOK_TEST_BACKEND not set, skipping"
+        env:
+          URL: ${{ secrets.RENDER_DEPLOY_HOOK_TEST_BACKEND }}
       - name: Deploy Frontend (Test)
-        run: curl -X POST "${{ secrets.RENDER_DEPLOY_HOOK_TEST_FRONTEND }}"
+        run: |
+          [ -n "$URL" ] && curl --fail -X POST "$URL" || echo "Secret RENDER_DEPLOY_HOOK_TEST_FRONTEND not set, skipping"
+        env:
+          URL: ${{ secrets.RENDER_DEPLOY_HOOK_TEST_FRONTEND }}
 
   # ── PROD-Stage: push eines v*-Tags ───────────────────────────────────────
   deploy-prod:
@@ -53,6 +59,12 @@ jobs:
     environment: production
     steps:
       - name: Deploy Backend (Prod)
-        run: curl -X POST "${{ secrets.RENDER_DEPLOY_HOOK_PROD_BACKEND }}"
+        run: |
+          [ -n "$URL" ] && curl --fail -X POST "$URL" || echo "Secret RENDER_DEPLOY_HOOK_PROD_BACKEND not set, skipping"
+        env:
+          URL: ${{ secrets.RENDER_DEPLOY_HOOK_PROD_BACKEND }}
       - name: Deploy Frontend (Prod)
-        run: curl -X POST "${{ secrets.RENDER_DEPLOY_HOOK_PROD_FRONTEND }}"
+        run: |
+          [ -n "$URL" ] && curl --fail -X POST "$URL" || echo "Secret RENDER_DEPLOY_HOOK_PROD_FRONTEND not set, skipping"
+        env:
+          URL: ${{ secrets.RENDER_DEPLOY_HOOK_PROD_FRONTEND }}
