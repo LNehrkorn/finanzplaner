@@ -140,8 +140,8 @@
     "semantic_hash": ""
   },
   "frontend/src/lib/api-client.ts": {
-    "mtime": 1781763501.108469,
-    "ast_hash": "88e65188af156a061d0d9f536936d279",
+    "mtime": 1781802724.650223,
+    "ast_hash": "6188110b343960c0a28c5b510b1f783a",
     "semantic_hash": ""
   },
   "frontend/src/types/index.ts": {

@@ -1,7 +1,7 @@
 # Graph Report - finanzplaner  (2026-06-18)
 
 ## Corpus Check
-- 114 files · ~52,506 words
+- 114 files · ~52,540 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `67cecaff`
+- Built from commit: `49c2684c`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 

@@ -6059,7 +6059,7 @@
       "label": "getJson()",
       "file_type": "code",
       "source_file": "frontend/src/lib/api-client.ts",
-      "source_location": "L5",
+      "source_location": "L9",
       "id": "lib_api_client_getjson",
       "community": 32,
       "norm_label": "getjson()"
@@ -6068,7 +6068,7 @@
       "label": "sendJson()",
       "file_type": "code",
       "source_file": "frontend/src/lib/api-client.ts",
-      "source_location": "L11",
+      "source_location": "L15",
       "id": "lib_api_client_sendjson",
       "community": 32,
       "norm_label": "sendjson()"
@@ -8007,9 +8007,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/config/RateLimitFilter.kt",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_ratelimitfilter",
-      "target": "config_ratelimitfilter_ratelimitfilter",
-      "confidence_score": 1.0
+      "target": "config_ratelimitfilter_ratelimitfilter"
     },
     {
       "relation": "method",
@@ -8017,9 +8017,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/config/RateLimitFilter.kt",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_ratelimitfilter_ratelimitfilter",
-      "target": "config_ratelimitfilter_ratelimitfilter_dofilterinternal",
-      "confidence_score": 1.0
+      "target": "config_ratelimitfilter_ratelimitfilter_dofilterinternal"
     },
     {
       "relation": "method",
@@ -8027,9 +8027,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/config/RateLimitFilter.kt",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_ratelimitfilter_ratelimitfilter",
-      "target": "config_ratelimitfilter_ratelimitfilter_newbucket",
-      "confidence_score": 1.0
+      "target": "config_ratelimitfilter_ratelimitfilter_newbucket"
     },
     {
       "relation": "inherits",
@@ -8037,9 +8037,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/config/RateLimitFilter.kt",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_ratelimitfilter_ratelimitfilter",
-      "target": "onceperrequestfilter",
-      "confidence_score": 1.0
+      "target": "onceperrequestfilter"
     },
     {
       "relation": "calls",
@@ -8048,9 +8048,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/config/RateLimitFilter.kt",
       "source_location": "L34",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_ratelimitfilter_ratelimitfilter_dofilterinternal",
-      "target": "config_ratelimitfilter_ratelimitfilter_newbucket",
-      "confidence_score": 1.0
+      "target": "config_ratelimitfilter_ratelimitfilter_newbucket"
     },
     {
       "relation": "references",
@@ -8059,9 +8059,9 @@
       "source_location": "L20",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "config_ratelimitfilter_ratelimitfilter_newbucket",
-      "target": "bucket",
-      "confidence_score": 1.0
+      "target": "bucket"
     },
     {
       "relation": "references",
@@ -8070,9 +8070,9 @@
       "source_location": "L24",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "config_ratelimitfilter_ratelimitfilter_dofilterinternal",
-      "target": "filterchain",
-      "confidence_score": 1.0
+      "target": "filterchain"
     },
     {
       "relation": "references",
@@ -8081,9 +8081,9 @@
       "source_location": "L24",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "config_ratelimitfilter_ratelimitfilter_dofilterinternal",
-      "target": "httpservletrequest",
-      "confidence_score": 1.0
+      "target": "httpservletrequest"
     },
     {
       "relation": "references",
@@ -8092,9 +8092,9 @@
       "source_location": "L24",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "config_ratelimitfilter_ratelimitfilter_dofilterinternal",
-      "target": "httpservletresponse",
-      "confidence_score": 1.0
+      "target": "httpservletresponse"
     },
     {
       "relation": "contains",
@@ -8898,9 +8898,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/exception/GlobalExceptionHandler.kt",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "exception_globalexceptionhandler",
-      "target": "exception_globalexceptionhandler_errorresponse",
-      "confidence_score": 1.0
+      "target": "exception_globalexceptionhandler_errorresponse"
     },
     {
       "relation": "contains",
@@ -8908,9 +8908,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/exception/GlobalExceptionHandler.kt",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "exception_globalexceptionhandler",
-      "target": "exception_globalexceptionhandler_globalexceptionhandler",
-      "confidence_score": 1.0
+      "target": "exception_globalexceptionhandler_globalexceptionhandler"
     },
     {
       "relation": "references",
@@ -8919,9 +8919,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/exception/GlobalExceptionHandler.kt",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "exception_globalexceptionhandler_globalexceptionhandler_handlebadrequest",
-      "target": "exception_globalexceptionhandler_errorresponse",
-      "confidence_score": 1.0
+      "target": "exception_globalexceptionhandler_errorresponse"
     },
     {
       "relation": "references",
@@ -8930,9 +8930,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/exception/GlobalExceptionHandler.kt",
       "source_location": "L30",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "exception_globalexceptionhandler_globalexceptionhandler_handlegeneric",
-      "target": "exception_globalexceptionhandler_errorresponse",
-      "confidence_score": 1.0
+      "target": "exception_globalexceptionhandler_errorresponse"
     },
     {
       "relation": "references",
@@ -8941,9 +8941,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/exception/GlobalExceptionHandler.kt",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "exception_globalexceptionhandler_globalexceptionhandler_handlenotfound",
-      "target": "exception_globalexceptionhandler_errorresponse",
-      "confidence_score": 1.0
+      "target": "exception_globalexceptionhandler_errorresponse"
     },
     {
       "relation": "method",
@@ -8951,9 +8951,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/exception/GlobalExceptionHandler.kt",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "exception_globalexceptionhandler_globalexceptionhandler",
-      "target": "exception_globalexceptionhandler_globalexceptionhandler_handlebadrequest",
-      "confidence_score": 1.0
+      "target": "exception_globalexceptionhandler_globalexceptionhandler_handlebadrequest"
     },
     {
       "relation": "method",
@@ -8961,9 +8961,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/exception/GlobalExceptionHandler.kt",
       "source_location": "L30",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "exception_globalexceptionhandler_globalexceptionhandler",
-      "target": "exception_globalexceptionhandler_globalexceptionhandler_handlegeneric",
-      "confidence_score": 1.0
+      "target": "exception_globalexceptionhandler_globalexceptionhandler_handlegeneric"
     },
     {
       "relation": "method",
@@ -8971,9 +8971,9 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/exception/GlobalExceptionHandler.kt",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "exception_globalexceptionhandler_globalexceptionhandler",
-      "target": "exception_globalexceptionhandler_globalexceptionhandler_handlenotfound",
-      "confidence_score": 1.0
+      "target": "exception_globalexceptionhandler_globalexceptionhandler_handlenotfound"
     },
     {
       "relation": "references",
@@ -8982,9 +8982,9 @@
       "source_location": "L18",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "exception_globalexceptionhandler_globalexceptionhandler_handlebadrequest",
-      "target": "illegalargumentexception",
-      "confidence_score": 1.0
+      "target": "illegalargumentexception"
     },
     {
       "relation": "references",
@@ -8993,9 +8993,9 @@
       "source_location": "L18",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "exception_globalexceptionhandler_globalexceptionhandler_handlebadrequest",
-      "target": "responseentity",
-      "confidence_score": 1.0
+      "target": "responseentity"
     },
     {
       "relation": "references",
@@ -9004,9 +9004,9 @@
       "source_location": "L30",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "exception_globalexceptionhandler_globalexceptionhandler_handlegeneric",
-      "target": "responseentity",
-      "confidence_score": 1.0
+      "target": "responseentity"
     },
     {
       "relation": "references",
@@ -9015,9 +9015,9 @@
       "source_location": "L24",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "exception_globalexceptionhandler_globalexceptionhandler_handlenotfound",
-      "target": "responseentity",
-      "confidence_score": 1.0
+      "target": "responseentity"
     },
     {
       "relation": "references",
@@ -9026,9 +9026,9 @@
       "source_location": "L24",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "exception_globalexceptionhandler_globalexceptionhandler_handlenotfound",
-      "target": "exception",
-      "confidence_score": 1.0
+      "target": "exception"
     },
     {
       "relation": "references",
@@ -9037,9 +9037,9 @@
       "source_location": "L30",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "exception_globalexceptionhandler_globalexceptionhandler_handlegeneric",
-      "target": "exception",
-      "confidence_score": 1.0
+      "target": "exception"
     },
     {
       "relation": "contains",
@@ -13473,9 +13473,9 @@
       "source_file": "frontend/src/app/app.tsx",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_app",
-      "target": "components_errorboundary",
-      "confidence_score": 1.0
+      "target": "components_errorboundary"
     },
     {
       "relation": "imports",
@@ -13484,9 +13484,9 @@
       "source_file": "frontend/src/app/app.tsx",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_app",
-      "target": "components_errorboundary_errorboundary",
-      "confidence_score": 1.0
+      "target": "components_errorboundary_errorboundary"
     },
     {
       "relation": "imports_from",
@@ -14685,9 +14685,9 @@
       "source_file": "frontend/src/components/ErrorBoundary.tsx",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_errorboundary",
-      "target": "components_errorboundary_errorboundary",
-      "confidence_score": 1.0
+      "target": "components_errorboundary_errorboundary"
     },
     {
       "relation": "contains",
@@ -14695,9 +14695,9 @@
       "source_file": "frontend/src/components/ErrorBoundary.tsx",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_errorboundary",
-      "target": "components_errorboundary_props",
-      "confidence_score": 1.0
+      "target": "components_errorboundary_props"
     },
     {
       "relation": "contains",
@@ -14705,9 +14705,9 @@
       "source_file": "frontend/src/components/ErrorBoundary.tsx",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_errorboundary",
-      "target": "components_errorboundary_state",
-      "confidence_score": 1.0
+      "target": "components_errorboundary_state"
     },
     {
       "relation": "method",
@@ -14715,9 +14715,9 @@
       "source_file": "frontend/src/components/ErrorBoundary.tsx",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_errorboundary_errorboundary",
-      "target": "components_errorboundary_errorboundary_getderivedstatefromerror",
-      "confidence_score": 1.0
+      "target": "components_errorboundary_errorboundary_getderivedstatefromerror"
     },
     {
       "relation": "method",
@@ -14725,9 +14725,9 @@
       "source_file": "frontend/src/components/ErrorBoundary.tsx",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_errorboundary_errorboundary",
-      "target": "components_errorboundary_errorboundary_render",
-      "confidence_score": 1.0
+      "target": "components_errorboundary_errorboundary_render"
     },
     {
       "relation": "contains",
@@ -20875,9 +20875,9 @@
       "source_file": "frontend/src/vite-env.d.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_vite_env_d",
-      "target": "src_vite_env_d_importmeta",
-      "confidence_score": 1.0
+      "target": "src_vite_env_d_importmeta"
     },
     {
       "relation": "contains",
@@ -20885,9 +20885,9 @@
       "source_file": "frontend/src/vite-env.d.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_vite_env_d",
-      "target": "src_vite_env_d_importmetaenv",
-      "confidence_score": 1.0
+      "target": "src_vite_env_d_importmetaenv"
     },
     {
       "relation": "contains",
@@ -22039,5 +22039,5 @@
       "source_file": "js/etf/region-picker.js"
     }
   ],
-  "built_at_commit": "67cecaff7a8364eaaf6272a17c804f673544ecfd"
+  "built_at_commit": "49c2684cb2299e32953306caad2beccc32a51b6e"
 }
