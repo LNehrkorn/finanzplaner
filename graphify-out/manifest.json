@@ -15,8 +15,8 @@
     "semantic_hash": ""
   },
   "backend/build.gradle.kts": {
-    "mtime": 1781713080.784945,
-    "ast_hash": "25881fb40feb1739d88e94f0b884efe8",
+    "mtime": 1781763501.0814672,
+    "ast_hash": "c40e8ec1db37d8af9a0c7f50a206a930",
     "semantic_hash": ""
   },
   "backend/data/portfolio.json": {
@@ -25,8 +25,8 @@
     "semantic_hash": ""
   },
   "backend/gradlew": {
-    "mtime": 1781272251.362072,
-    "ast_hash": "a9c88f55314c7a98c21fc81f0c5b5b00",
+    "mtime": 1781763501.0824676,
+    "ast_hash": "d04bf5e8ca03fcf67c193f11e8bd0d61",
     "semantic_hash": ""
   },
   "backend/settings.gradle.kts": {
@@ -65,17 +65,17 @@
     "semantic_hash": ""
   },
   "frontend/index.html": {
-    "mtime": 1781297576.0863383,
-    "ast_hash": "e103e24b9bfba9c4b02100bfbe1eebe0",
+    "mtime": 1781763501.1054685,
+    "ast_hash": "1cfe033dadbc8395933eab6269450036",
     "semantic_hash": ""
   },
   "frontend/src/app/app.tsx": {
-    "mtime": 1781638937.5225098,
-    "ast_hash": "8cfbb8e1fe3234a93e6af431320db0a4",
+    "mtime": 1781763501.1064682,
+    "ast_hash": "4cf58e328301be3f2d356ee52fa280c3",
     "semantic_hash": ""
   },
   "frontend/src/app/provider.tsx": {
-    "mtime": 1781723478.3371992,
+    "mtime": 1781763501.1074705,
     "ast_hash": "7be7b37db7d5d373bab7b8a5538179ef",
     "semantic_hash": ""
   },
@@ -140,8 +140,8 @@
     "semantic_hash": ""
   },
   "frontend/src/lib/api-client.ts": {
-    "mtime": 1781292308.8468342,
-    "ast_hash": "44ebbc4379c23aff5084741c1a4a1fcd",
+    "mtime": 1781763501.108469,
+    "ast_hash": "88e65188af156a061d0d9f536936d279",
     "semantic_hash": ""
   },
   "frontend/src/types/index.ts": {
@@ -255,23 +255,23 @@
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/model/Etf.kt": {
-    "mtime": 1781723779.65349,
+    "mtime": 1781763501.0964687,
     "ast_hash": "391e6f63908496d9f2046cf80e6ef940",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/model/Job.kt": {
-    "mtime": 1781723795.2040257,
-    "ast_hash": "cb4d20fc502654e786318e4d297846c0",
+    "mtime": 1781763501.0984688,
+    "ast_hash": "1bf1561ed6d5a44866bee72a57fa74c6",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/model/Portfolio.kt": {
-    "mtime": 1781723807.2304113,
-    "ast_hash": "d1bb2e79537bb94ed2527dadcb692f0e",
+    "mtime": 1781763501.1004689,
+    "ast_hash": "c8dd95464f16ff7b3fbd50b0dc2c38ee",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/model/Region.kt": {
-    "mtime": 1781723822.5820968,
-    "ast_hash": "926078d5b96ed353dcfed2fa9d5ff92a",
+    "mtime": 1781763501.1004689,
+    "ast_hash": "069aa4cb457018a7514584572798f53c",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/repository/CareerRepository.kt": {
@@ -380,8 +380,8 @@
     "semantic_hash": ""
   },
   "backend/src/main/resources/application.yaml": {
-    "mtime": 1781713089.2875247,
-    "ast_hash": "1fed9b12175cb75b7747f69cb2d3ab0c",
+    "mtime": 1781797032.0579133,
+    "ast_hash": "009390e8a8fee0287fffd32e7dd6905d",
     "semantic_hash": ""
   },
   "backend/src/test/resources/application.yaml": {
@@ -390,178 +390,223 @@
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/CalendarMonth.kt": {
-    "mtime": 1781723947.8437326,
-    "ast_hash": "64486efeebaf2d1c64f0e0de9262bdb2",
+    "mtime": 1781763501.0834672,
+    "ast_hash": "de7210732e61e2900aaa7b20373e2f3a",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/CalendarPayout.kt": {
-    "mtime": 1781723943.994255,
-    "ast_hash": "45e7532fecc24f5dbf7ae5941b951611",
+    "mtime": 1781763501.0844688,
+    "ast_hash": "3e94e0e9aa197c3012ab31e18aa0b145",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/EtfAllocation.kt": {
-    "mtime": 1781723899.1847517,
-    "ast_hash": "b343c78cf15da4d93d60c1a5ac3611ac",
+    "mtime": 1781763501.0844688,
+    "ast_hash": "2890babab1b927f46d73025beb635459",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/EtfBounds.kt": {
-    "mtime": 1781723903.6325865,
-    "ast_hash": "3dabe5be7cc54f92f83bddb45c383421",
+    "mtime": 1781763501.0854688,
+    "ast_hash": "19c3051ca8cbf5479074a95211737909",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/GoalProgress.kt": {
-    "mtime": 1781723975.9116206,
-    "ast_hash": "f1adfc1e6a2fe05609295b00a7e6d8c4",
+    "mtime": 1781763501.0854688,
+    "ast_hash": "f7a81e2ec4d10d7a3c31b41397c82502",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/HoldingWriteDto.kt": {
-    "mtime": 1781723934.94792,
-    "ast_hash": "5aaf0c77ae46509a0fc0dd5a3811601b",
+    "mtime": 1781763501.0864692,
+    "ast_hash": "4de59938e9fbd7381efdc91a9d95e2e6",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/NetBreakdown.kt": {
-    "mtime": 1781723887.135067,
-    "ast_hash": "334444a7f6e044849c59c98e6390fd72",
+    "mtime": 1781763501.0864692,
+    "ast_hash": "38a836f09a57156766ccc6135e21a8d8",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/NetDetailRequest.kt": {
-    "mtime": 1781723880.9930222,
-    "ast_hash": "c491bacf56078bb4088821ae18556c9b",
+    "mtime": 1781763501.0874689,
+    "ast_hash": "005227e653101caf3211edd96ad9a9b5",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/NetRequest.kt": {
-    "mtime": 1781723867.4059463,
-    "ast_hash": "4467aeb1b2a1a8195418cf1428e23ad9",
+    "mtime": 1781763501.0874689,
+    "ast_hash": "619978b77039af4becb6709ef2e65069",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/NetResponse.kt": {
-    "mtime": 1781723871.6922424,
-    "ast_hash": "5fe59b1d6644fe4eab10df1b51400fb6",
+    "mtime": 1781763501.0884695,
+    "ast_hash": "05890e71c87d348bd33c176990abcca0",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioRow.kt": {
-    "mtime": 1781723939.4245658,
-    "ast_hash": "564fddc4a929250b6f9796ceddbbeea6",
+    "mtime": 1781763501.0884695,
+    "ast_hash": "53164be373d3f00d2d535b90eaf0e3a5",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioSimRequest.kt": {
-    "mtime": 1781723928.0392413,
-    "ast_hash": "0fe8003c71cbcdf351a24553753dc245",
+    "mtime": 1781763501.0884695,
+    "ast_hash": "b199157748e267c29b8b14dcfa6db203",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/PortfolioSimResult.kt": {
-    "mtime": 1781723952.810562,
-    "ast_hash": "7b94887d3c048fa36f8c570a4fdc8759",
+    "mtime": 1781763501.0894692,
+    "ast_hash": "5c9d985ece374e6beaef73f9b0ac2ff5",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/Recommendation.kt": {
-    "mtime": 1781723920.0399845,
-    "ast_hash": "f7718183704bbea93f3ade98fefbcc1c",
+    "mtime": 1781763501.0894692,
+    "ast_hash": "7f720cccf66eea3c55f04025868b6121",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/RecommendationRequest.kt": {
-    "mtime": 1781723908.3635898,
-    "ast_hash": "d27758bc192180f45c0f92575a004828",
+    "mtime": 1781763501.0904691,
+    "ast_hash": "9901280d1775ece92b8e2d54df30854d",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/RegionWeight.kt": {
-    "mtime": 1781723916.0547676,
-    "ast_hash": "c4c52371f9852ee3970f1d986f3dec01",
+    "mtime": 1781763501.0904691,
+    "ast_hash": "a19d49cb3ac4eab9646320fd2cbdc221",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/ResolvedPlan.kt": {
-    "mtime": 1781723895.6230125,
-    "ast_hash": "5c8deebef7ec4d86f8cee788c8bba95b",
+    "mtime": 1781763501.0914693,
+    "ast_hash": "7ab6e7beb08b8bef13baf4b3b623f8c0",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/SimBandPoint.kt": {
-    "mtime": 1781723986.5158088,
-    "ast_hash": "5df22e6efe9142f4e8f5b47da817f455",
+    "mtime": 1781763501.0914693,
+    "ast_hash": "3e18010ac8c586f56e791944b4d78cd5",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/SimpleAlloc.kt": {
-    "mtime": 1781723912.2221196,
-    "ast_hash": "2aa209a3e730eec2453b15774883af4e",
+    "mtime": 1781763501.0924678,
+    "ast_hash": "95e8a0c06919721309384486e3f8aa03",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/SimulationInput.kt": {
-    "mtime": 1781723972.0318468,
-    "ast_hash": "2651ee0c41d68cafd3418ec3b0a4493b",
+    "mtime": 1781763501.0924678,
+    "ast_hash": "fc279c37db16e53d7e30ca1bbca89063",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/SimulationResult.kt": {
-    "mtime": 1781723991.5697424,
-    "ast_hash": "cd43a3a234e32417cadc89fb213b4d2d",
+    "mtime": 1781763501.0934677,
+    "ast_hash": "ac53082ff0caa819a84609fc150dc54e",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/SimulationRow.kt": {
-    "mtime": 1781723981.9069307,
-    "ast_hash": "9ffa06437cf73aa4c19b5f7cacf16989",
+    "mtime": 1781763501.0934677,
+    "ast_hash": "3270637a7674f34c0a0e2505c1f82d23",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/WithdrawalInput.kt": {
-    "mtime": 1781724002.509099,
-    "ast_hash": "826964143ad5e24e61072839d57188c1",
+    "mtime": 1781763501.0934677,
+    "ast_hash": "2ebbf27ed3d99aaad43ed88985ab8158",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/WithdrawalResult.kt": {
-    "mtime": 1781724028.366515,
-    "ast_hash": "45ed959333665e0da5ff129f4d809e5f",
+    "mtime": 1781763501.0944684,
+    "ast_hash": "1280a1aa93552bab097cec40c0ae10cb",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/dto/WithdrawalRow.kt": {
-    "mtime": 1781724011.9625416,
-    "ast_hash": "4f266ec8215a1cb6d3e45d80a7b38ac2",
+    "mtime": 1781763501.0944684,
+    "ast_hash": "93f48b26afc9528b42ef3e68cefb56ea",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/model/DisplayRegion.kt": {
-    "mtime": 1781723831.503622,
-    "ast_hash": "ae0c911a82bf387e9da176b2091e077b",
+    "mtime": 1781763501.0954678,
+    "ast_hash": "36068c101ccd1962f38146aaf38c145c",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/model/EmployeeStockPlan.kt": {
-    "mtime": 1781723862.5220063,
-    "ast_hash": "1d66e88da538f35d536158206b1bc7b4",
+    "mtime": 1781763501.0964687,
+    "ast_hash": "9f6f5c95dcfa319db50073eadc72828d",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/model/EtfPlan.kt": {
-    "mtime": 1781723784.0815709,
-    "ast_hash": "108e3bde1fad0551d36a052f0a196636",
+    "mtime": 1781763501.0974684,
+    "ast_hash": "32d236b21eca1bd50b3b066b04c58602",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/model/Goal.kt": {
-    "mtime": 1781723851.6216516,
-    "ast_hash": "54788c05c5e0df161320e3c1ad7fbf58",
+    "mtime": 1781763501.0974684,
+    "ast_hash": "2b8d1da466705112f430e05321d0338f",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/model/Holding.kt": {
-    "mtime": 1781723813.189748,
-    "ast_hash": "81e853b67e34722c1f1864ef477b5ce8",
+    "mtime": 1781763501.0984688,
+    "ast_hash": "2e5ca832584abe1c57c25158dae236d3",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/model/JobLevel.kt": {
-    "mtime": 1781723799.868521,
-    "ast_hash": "3d108453ef6be041a1cbab57a33f9a49",
+    "mtime": 1781763501.0994697,
+    "ast_hash": "4db9f874cec5d86e13a911f21a2a7d9c",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/model/PlanPosition.kt": {
-    "mtime": 1781723787.6351519,
-    "ast_hash": "4db9a2d305fd9808c8a33516ac4c1cb2",
+    "mtime": 1781763501.0994697,
+    "ast_hash": "1cc80cfb9b00353fef7b789fbc7007d0",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/model/RegionGroup.kt": {
-    "mtime": 1781723826.1663356,
-    "ast_hash": "6f894842a873a68d4a410850c009574d",
+    "mtime": 1781763501.1014686,
+    "ast_hash": "605710cd585373a266d8d4733bb14cb4",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/model/SpecialFlow.kt": {
-    "mtime": 1781723841.1252012,
-    "ast_hash": "16a58c3d2371079e1fd04d80f801c10c",
+    "mtime": 1781763501.1014686,
+    "ast_hash": "a13e7227bcdb78724b0bc9dc464952c9",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/model/Stage.kt": {
-    "mtime": 1781723844.6594808,
-    "ast_hash": "cfb5594d76f5279dab63f8bc5af1cd3f",
+    "mtime": 1781763501.1024683,
+    "ast_hash": "8ceccff131e41d79dac3ef75de452a2c",
+    "semantic_hash": ""
+  },
+  "backend/src/main/kotlin/com/finanzplaner/config/RateLimitFilter.kt": {
+    "mtime": 1781763501.0834672,
+    "ast_hash": "f0908de7b78bc0d413cc4eebf2c805cf",
+    "semantic_hash": ""
+  },
+  "backend/src/main/kotlin/com/finanzplaner/exception/GlobalExceptionHandler.kt": {
+    "mtime": 1781798240.8095727,
+    "ast_hash": "395857e69f808693faa04d22612590f2",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/ErrorBoundary.tsx": {
+    "mtime": 1781763501.1074705,
+    "ast_hash": "488aad473b374d6a7437439f2217b3b4",
+    "semantic_hash": ""
+  },
+  "frontend/src/vite-env.d.ts": {
+    "mtime": 1781763501.108469,
+    "ast_hash": "416c48ea30072b7f5770f36b57d94656",
+    "semantic_hash": ""
+  },
+  ".github/workflows/ci.yml": {
+    "mtime": 1781763501.0804687,
+    "ast_hash": "105416e1ba003bc0d4e2b128036526e2",
+    "semantic_hash": ""
+  },
+  ".github/workflows/deploy.yml": {
+    "mtime": 1781763501.0804687,
+    "ast_hash": "b0cdd57d58bd3c442d2c0ba24a3d5e4e",
+    "semantic_hash": ""
+  },
+  "backend/src/main/resources/application-dev.yml": {
+    "mtime": 1781796815.5423188,
+    "ast_hash": "3fac1959e235d5c95505632457673d57",
+    "semantic_hash": ""
+  },
+  "backend/src/main/resources/application-prod.yml": {
+    "mtime": 1781763501.103468,
+    "ast_hash": "44f3d2aaf9fc622230bccde586e4a53f",
+    "semantic_hash": ""
+  },
+  "backend/src/main/resources/application-test.yml": {
+    "mtime": 1781796810.4311185,
+    "ast_hash": "dedf88ccfed9b079061fe3cefca0a689",
     "semantic_hash": ""
   }
 }
