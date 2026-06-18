@@ -1,7 +1,7 @@
 app:
   cors:
-    # TODO: Produktiv-Domain des Frontends eintragen oder per Env-Variable setzen
-    allowed-origin: ${FRONTEND_PROD_URL:https://finext.onrender.com}
+    # Aktuell ein Frontend-Service; sobald eine eigene Prod-Domain existiert, hier/per Env setzen.
+    allowed-origin: ${FRONTEND_PROD_URL:https://finanzplaner-frontend.onrender.com}
 
 logging:
   level:

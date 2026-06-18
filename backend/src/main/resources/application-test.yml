@@ -5,8 +5,8 @@ spring:
 
 app:
   cors:
-    # TODO: Render-URL des Test-Frontends eintragen oder per Env-Variable setzen
-    allowed-origin: ${FRONTEND_TEST_URL:https://finanzplaner-xf45.onrender.com}
+    # Origin des Frontend-Static-Site (nicht die Backend-URL!) – per Env überschreibbar.
+    allowed-origin: ${FRONTEND_TEST_URL:https://finanzplaner-frontend.onrender.com}
 
 logging:
   level:
