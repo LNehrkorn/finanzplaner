@@ -1,0 +1,6 @@
+# Build-Output und Caches – werden im Image neu erzeugt
+build/
+.gradle/
+# Lokale H2-Datei-DB und altes Depot – gehören nicht ins Image (mem-DB zur Laufzeit)
+data/
+bootrun.log

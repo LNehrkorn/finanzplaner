@@ -1,9 +1,7 @@
 spring:
   datasource:
     url: jdbc:h2:mem:finext-test;DB_CLOSE_DELAY=-1
-  jpa:
-    hibernate:
-      ddl-auto: create-drop
+  # Schema kommt von Flyway, Hibernate validiert nur (von application.yaml geerbt).
 
 app:
   cors:

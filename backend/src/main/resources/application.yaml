@@ -8,16 +8,15 @@ spring:
   jackson:
     default-property-inclusion: always
   datasource:
-    url: jdbc:h2:file:./data/finext;AUTO_SERVER=TRUE
+    # In-memory: DB enthält nur Stammdaten (Seeder + Flyway), Nutzerdaten liegen im Browser.
+    # Render-FS ist ephemer → Datei-DB wäre ohnehin bei jedem Deploy weg.
+    url: jdbc:h2:mem:finext;DB_CLOSE_DELAY=-1
     username: sa
     password: ""
   jpa:
     hibernate:
       ddl-auto: validate
     open-in-view: false
-    properties:
-      # Überspringt langsame JDBC-Metadaten-Abfragen beim Start
-      hibernate.temp.use_jdbc_metadata_defaults: false
   flyway:
     enabled: true
     locations: classpath:db/migration
