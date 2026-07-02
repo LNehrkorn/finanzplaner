@@ -185,87 +185,50 @@ export function SimulationTab() {
         </div>
       )}
 
-      {/* ── Steuerleiste: Kern-Regler auf einen Blick ── */}
-      <section className="panel sim-controls">
-        <NumField
-          label="Netto-Gehalt"
-          value={input.netSalary}
-          onChange={(v) => set("netSalary", v)}
-          suffix="€ / Monat"
-          step={100}
-        />
-
-        <NumField
-          label="Monatliche Sparrate"
-          value={input.savingsRate}
-          onChange={(v) => set("savingsRate", v)}
-          suffix="€ / Monat"
-          step={50}
-          hint={input.netSalary > 0 ? `${pctOf(input.savingsRate, input.netSalary)} vom Netto` : undefined}
-        />
-
-        <NumField
-          label="Startkapital / Rücklagen"
-          value={input.startCapital}
-          onChange={(v) => set("startCapital", Math.max(0, v))}
-          suffix="€"
-          step={1000}
-          hint="Bereits vorhandenes Vermögen zu Beginn"
-        />
-
-        <div className="sim-ctrl">
-          {input.hasTg ? (
-            <>
-              <span className="ctrl-label">Aufteilung</span>
-              <div className="split-inputs">
-                <NumField label="ETF" value={input.etfAmount} onChange={(v) => set("etfAmount", v)} suffix="€" step={50} />
-                <NumField label="Tagesgeld" value={input.tgAmount} onChange={(v) => set("tgAmount", v)} suffix="€" step={50} />
-              </div>
-              <div className="split-bar" title={`ETF ${Math.round(etfPct)}% · Tagesgeld ${Math.round(100 - etfPct)}%`}>
-                <div className="seg-etf" style={{ width: `${etfPct}%` }} />
-                <div className="seg-tg" style={{ width: `${100 - etfPct}%` }} />
-              </div>
-            </>
-          ) : (
-            <NumField
-              label="ETF-Sparrate"
-              value={input.etfAmount}
-              onChange={(v) => set("etfAmount", v)}
-              suffix="€ / Monat"
-              step={50}
-            />
-          )}
-          <div style={{ marginTop: 10 }}>
-            <Check label="Tagesgeld besparen" checked={input.hasTg} onChange={(v) => set("hasTg", v)} />
-          </div>
-          {splitWarn && <div className="hint warn">Summe weicht von der Sparrate ab</div>}
-        </div>
-
-        <div className="sim-ctrl">
-          <RangeField
+      {/* ── Kompakte Steuerleiste: Eingaben (tippbar) + Ansichts-Schalter, Grafik direkt darunter ── */}
+      <section className="panel sim-bar">
+        <div className="sb-fields">
+          <NumField
+            label="Sparrate"
+            value={input.savingsRate}
+            onChange={(v) => set("savingsRate", v)}
+            suffix="€/Mon."
+            step={50}
+            hint={input.netSalary > 0 ? `${pctOf(input.savingsRate, input.netSalary)} vom Netto` : undefined}
+          />
+          <NumField
             label="Anlagehorizont"
             value={input.years}
-            onChange={(v) => set("years", v)}
+            onChange={(v) => set("years", Math.min(Math.max(1, Math.round(v)), 50))}
+            suffix="Jahre"
+            step={1}
             min={1}
             max={50}
-            display={`${input.years} Jahre`}
           />
-          {result && result.stepMonths < 12 && (
-            <div className="hint">Chart in {result.stepMonths === 1 ? "Monats" : "Quartals"}-Schritten</div>
-          )}
-        </div>
-
-        <div className="sim-ctrl">
-          <RangeField
-            label="Erwartete Jahresrendite"
+          <NumField
+            label="Rendite p.a."
             value={input.etfReturn}
             onChange={(v) => set("etfReturn", clampReturn(v, bounds))}
+            suffix="%"
+            step={0.5}
             min={bounds?.minReturn ?? 3}
             max={bounds?.maxReturn ?? 10}
-            step={0.5}
-            display={`${input.etfReturn.toLocaleString("de-DE")} %`}
           />
-          <div style={{ marginTop: 8 }}>
+        </div>
+        <div className="sb-toggles">
+          <div className="sb-tg">
+            <span className="sb-tg-lbl">Ansicht</span>
+            <Toggle
+              options={[
+                { value: "real", label: "Kaufkraft" },
+                { value: "nominal", label: "Nominal" },
+              ]}
+              value={realView ? "real" : "nominal"}
+              onChange={(v) => setRealView(v === "real")}
+            />
+          </div>
+          <div className="sb-tg">
+            <span className="sb-tg-lbl">Anlagetyp</span>
             <Toggle
               options={[
                 { value: "thes", label: "Thesaurierend" },
@@ -275,60 +238,22 @@ export function SimulationTab() {
               onChange={(v) => set("type", v)}
             />
           </div>
-          <div style={{ marginTop: 10 }}>
-            <Check
-              label="Rendite-Unsicherheit zeigen"
-              checked={input.montecarlo}
-              onChange={(v) => set("montecarlo", v)}
+          <div className="sb-tg">
+            <span className="sb-tg-lbl">Schwankung</span>
+            <Toggle
+              options={[
+                { value: "on", label: "An" },
+                { value: "off", label: "Aus" },
+              ]}
+              value={input.montecarlo ? "on" : "off"}
+              onChange={(v) => set("montecarlo", v === "on")}
             />
-            {input.montecarlo && (
-              <div style={{ marginTop: 6 }}>
-                <RangeField
-                  label="Renditeschwankung (σ)"
-                  value={input.returnStdDev}
-                  onChange={(v) => set("returnStdDev", v)}
-                  min={5}
-                  max={25}
-                  step={1}
-                  display={`± ${input.returnStdDev} % p.a.`}
-                />
-                <div className="hint">400 Simulationen mit zufälliger Jahresrendite — Band = 10.–90. Perzentil.</div>
-              </div>
-            )}
           </div>
         </div>
       </section>
 
-      {/* ── Ansicht: Nominal vs. heutige Kaufkraft ── */}
-      <div className="panel view-bar">
-        <div className="view-toggle">
-          <span className="ctrl-label">Ansicht</span>
-          <Toggle
-            options={[
-              { value: "real", label: "Heutige Kaufkraft" },
-              { value: "nominal", label: "Nominal" },
-            ]}
-            value={realView ? "real" : "nominal"}
-            onChange={(v) => setRealView(v === "real")}
-          />
-        </div>
-        <div className="view-infl">
-          <NumField
-            label="Inflation"
-            value={input.inflationRate}
-            onChange={(v) => set("inflationRate", v)}
-            suffix="% p.a."
-            step={0.1}
-            min={0}
-            max={15}
-          />
-        </div>
-        <div className="hint view-hint">
-          {realView
-            ? "Alle Beträge auf heutige Kaufkraft abgezinst — was das Vermögen in heutigem Geld wert ist."
-            : "Nominale Beträge ohne Inflationsbereinigung (künftige Euro-Beträge)."}
-        </div>
-      </div>
+      {/* ── Großer Graph: direkt sichtbar ── */}
+      {result && <PortfolioChart input={input} result={result} realView={realView} />}
 
       {/* ── Kennzahlen ── */}
       <div className="stats">
@@ -369,13 +294,80 @@ export function SimulationTab() {
         </p>
       )}
 
-      {result && <Milestones input={input} result={result} onJump={(y) => set("years", Math.min(Math.max(y, 1), 50))} />}
-
-      {/* ── Großer Graph ── */}
-      {result && <PortfolioChart input={input} result={result} realView={realView} />}
-
-      {/* ── Detail-Einstellungen ── */}
+      {/* ── Detail-Einstellungen (zugeklappt, weiter unten) ── */}
       <div className="sim-details">
+        <Collapsible title="Weitere Einstellungen">
+          <div className="sim-extra">
+            <NumField
+              label="Netto-Gehalt"
+              value={input.netSalary}
+              onChange={(v) => set("netSalary", v)}
+              suffix="€ / Monat"
+              step={100}
+            />
+            <NumField
+              label="Startkapital / Rücklagen"
+              value={input.startCapital}
+              onChange={(v) => set("startCapital", Math.max(0, v))}
+              suffix="€"
+              step={1000}
+              hint="Bereits vorhandenes Vermögen zu Beginn"
+            />
+            <div className="sim-ctrl">
+              {input.hasTg ? (
+                <>
+                  <span className="ctrl-label">Aufteilung</span>
+                  <div className="split-inputs">
+                    <NumField label="ETF" value={input.etfAmount} onChange={(v) => set("etfAmount", v)} suffix="€" step={50} />
+                    <NumField label="Tagesgeld" value={input.tgAmount} onChange={(v) => set("tgAmount", v)} suffix="€" step={50} />
+                  </div>
+                  <div className="split-bar" title={`ETF ${Math.round(etfPct)}% · Tagesgeld ${Math.round(100 - etfPct)}%`}>
+                    <div className="seg-etf" style={{ width: `${etfPct}%` }} />
+                    <div className="seg-tg" style={{ width: `${100 - etfPct}%` }} />
+                  </div>
+                </>
+              ) : (
+                <NumField
+                  label="ETF-Sparrate"
+                  value={input.etfAmount}
+                  onChange={(v) => set("etfAmount", v)}
+                  suffix="€ / Monat"
+                  step={50}
+                />
+              )}
+              <div style={{ marginTop: 10 }}>
+                <Check label="Tagesgeld besparen" checked={input.hasTg} onChange={(v) => set("hasTg", v)} />
+              </div>
+              {splitWarn && <div className="hint warn">Summe weicht von der Sparrate ab</div>}
+            </div>
+            <NumField
+              label="Inflation"
+              value={input.inflationRate}
+              onChange={(v) => set("inflationRate", v)}
+              suffix="% p.a."
+              step={0.1}
+              min={0}
+              max={15}
+              hint={realView ? "Beträge auf heutige Kaufkraft abgezinst." : "Nominal — ohne Inflationsbereinigung."}
+            />
+            {input.montecarlo && (
+              <div className="sim-ctrl">
+                <span className="ctrl-label">Renditeschwankung (σ)</span>
+                <RangeField
+                  label="Renditeschwankung (σ)"
+                  value={input.returnStdDev}
+                  onChange={(v) => set("returnStdDev", v)}
+                  min={5}
+                  max={25}
+                  step={1}
+                  display={`± ${input.returnStdDev} % p.a.`}
+                />
+                <div className="hint">400 Simulationen mit zufälliger Jahresrendite — Band = 10.–90. Perzentil.</div>
+              </div>
+            )}
+          </div>
+        </Collapsible>
+
         {input.type === "dist" && (
           <Collapsible title="Dividenden &amp; Ausschüttungen">
             <RangeField
@@ -703,6 +695,8 @@ export function SimulationTab() {
           )}
         </Collapsible>
       </div>
+
+      {result && <Milestones input={input} result={result} onJump={(y) => set("years", Math.min(Math.max(y, 1), 50))} />}
 
       {input && (
         <section className="panel wd-panel">

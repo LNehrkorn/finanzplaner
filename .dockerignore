@@ -1,0 +1,9 @@
+frontend/node_modules
+frontend/dist
+backend/build
+backend/data
+backend/bootrun.log
+graphify-out
+**/graphify-out
+*.md
+start.bat

@@ -1,7 +1,8 @@
 app:
   cors:
-    # Aktuell ein Frontend-Service; sobald eine eigene Prod-Domain existiert, hier/per Env setzen.
-    allowed-origin: ${FRONTEND_PROD_URL:https://finanzplaner-frontend.onrender.com}
+    # Web-Origin (per Env überschreibbar) + native WebView-Origins der Capacitor-App.
+    # Aktuell ein Frontend-Service; sobald eine eigene Prod-Domain existiert, FRONTEND_PROD_URL setzen.
+    allowed-origin: ${FRONTEND_PROD_URL:https://finanzplaner-frontend.onrender.com},capacitor://localhost,https://localhost
 
 logging:
   level:

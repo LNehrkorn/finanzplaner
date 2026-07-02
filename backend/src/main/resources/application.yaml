@@ -24,4 +24,5 @@ spring:
 # Erlaubte Frontend-Origin fuer CORS (siehe config/WebConfig)
 app:
   cors:
-    allowed-origin: http://localhost:5173
+    # Web-Origin + native WebView-Origins (Capacitor-App: iOS capacitor://localhost, Android https://localhost)
+    allowed-origin: http://localhost:5173,capacitor://localhost,https://localhost

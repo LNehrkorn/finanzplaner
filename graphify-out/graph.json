@@ -2038,7 +2038,7 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/ReferenceRepositories.kt",
       "source_location": "L78",
       "id": "region",
-      "community": 26,
+      "community": 63,
       "norm_label": "region"
     },
     {
@@ -2146,7 +2146,7 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/RegionRepository.kt",
       "source_location": "L1",
       "id": "repository_regionrepository",
-      "community": 26,
+      "community": 63,
       "norm_label": "regionrepository.kt"
     },
     {
@@ -2155,7 +2155,7 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/RegionRepository.kt",
       "source_location": "L8",
       "id": "repository_regionrepository_regionseed",
-      "community": 26,
+      "community": 63,
       "norm_label": "regionseed"
     },
     {
@@ -2164,7 +2164,7 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/RegionRepository.kt",
       "source_location": "L10",
       "id": "backend_src_main_kotlin_com_finanzplaner_repository_regionrepository_kt_list",
-      "community": 26,
+      "community": 63,
       "norm_label": "list"
     },
     {
@@ -2173,7 +2173,7 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/RegionRepository.kt",
       "source_location": "L10",
       "id": "backend_src_main_kotlin_com_finanzplaner_repository_regionrepository_kt_regiongroup",
-      "community": 26,
+      "community": 63,
       "norm_label": "regiongroup"
     },
     {
@@ -2182,7 +2182,7 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/RegionRepository.kt",
       "source_location": "L54",
       "id": "backend_src_main_kotlin_com_finanzplaner_repository_regionrepository_kt_displayregion",
-      "community": 26,
+      "community": 63,
       "norm_label": "displayregion"
     },
     {
@@ -2776,7 +2776,7 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/service/WithdrawalService.kt",
       "source_location": "L1",
       "id": "service_withdrawalservice",
-      "community": 63,
+      "community": 26,
       "norm_label": "withdrawalservice.kt"
     },
     {
@@ -2785,7 +2785,7 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/service/WithdrawalService.kt",
       "source_location": "L24",
       "id": "service_withdrawalservice_withdrawalservice",
-      "community": 63,
+      "community": 26,
       "norm_label": "withdrawalservice"
     },
     {
@@ -2794,7 +2794,7 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/service/WithdrawalService.kt",
       "source_location": "L33",
       "id": "service_withdrawalservice_withdrawalservice_stepmonthsfor",
-      "community": 63,
+      "community": 26,
       "norm_label": ".stepmonthsfor()"
     },
     {
@@ -2803,7 +2803,7 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/service/WithdrawalService.kt",
       "source_location": "L33",
       "id": "backend_src_main_kotlin_com_finanzplaner_service_withdrawalservice_kt_int",
-      "community": 63,
+      "community": 26,
       "norm_label": "int"
     },
     {
@@ -2812,7 +2812,7 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/service/WithdrawalService.kt",
       "source_location": "L39",
       "id": "service_withdrawalservice_path",
-      "community": 63,
+      "community": 26,
       "norm_label": "path"
     },
     {
@@ -2821,7 +2821,7 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/service/WithdrawalService.kt",
       "source_location": "L53",
       "id": "service_withdrawalservice_withdrawalservice_calc",
-      "community": 63,
+      "community": 26,
       "norm_label": ".calc()"
     },
     {
@@ -2830,7 +2830,7 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/service/WithdrawalService.kt",
       "source_location": "L53",
       "id": "backend_src_main_kotlin_com_finanzplaner_service_withdrawalservice_kt_withdrawalinput",
-      "community": 63,
+      "community": 26,
       "norm_label": "withdrawalinput"
     },
     {
@@ -2839,7 +2839,7 @@
       "source_file": "backend/src/main/kotlin/com/finanzplaner/service/WithdrawalService.kt",
       "source_location": "L53",
       "id": "backend_src_main_kotlin_com_finanzplaner_service_withdrawalservice_kt_withdrawalresult",
-      "community": 63,
+      "community": 26,
       "norm_label": "withdrawalresult"
     },
     {
@@ -3737,7 +3737,7 @@
       "label": "TABS",
       "file_type": "code",
       "source_file": "frontend/src/app/app.tsx",
-      "source_location": "L14",
+      "source_location": "L15",
       "id": "app_app_tabs",
       "community": 20,
       "norm_label": "tabs"
@@ -3746,7 +3746,7 @@
       "label": "FLUID_TABS",
       "file_type": "code",
       "source_file": "frontend/src/app/app.tsx",
-      "source_location": "L25",
+      "source_location": "L26",
       "id": "app_app_fluid_tabs",
       "community": 20,
       "norm_label": "fluid_tabs"
@@ -3755,16 +3755,16 @@
       "label": "Shell()",
       "file_type": "code",
       "source_file": "frontend/src/app/app.tsx",
-      "source_location": "L27",
+      "source_location": "L28",
       "id": "app_app_shell",
-      "community": 20,
+      "community": 1,
       "norm_label": "shell()"
     },
     {
       "label": "App()",
       "file_type": "code",
       "source_file": "frontend/src/app/app.tsx",
-      "source_location": "L90",
+      "source_location": "L92",
       "id": "app_app_app",
       "community": 20,
       "norm_label": "app()"
@@ -3856,7 +3856,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L55",
       "id": "app_provider_budgetitem",
-      "community": 58,
+      "community": 1,
       "norm_label": "budgetitem"
     },
     {
@@ -3910,7 +3910,7 @@
       "source_file": "frontend/src/app/provider.tsx",
       "source_location": "L129",
       "id": "app_provider_useapp",
-      "community": 20,
+      "community": 1,
       "norm_label": "useapp()"
     },
     {
@@ -4007,7 +4007,7 @@
       "label": "PATH_TABS",
       "file_type": "code",
       "source_file": "frontend/src/app/provider.tsx",
-      "source_location": "L243",
+      "source_location": "L244",
       "id": "app_provider_path_tabs",
       "community": 5,
       "norm_label": "path_tabs"
@@ -4016,7 +4016,7 @@
       "label": "tabFromPath()",
       "file_type": "code",
       "source_file": "frontend/src/app/provider.tsx",
-      "source_location": "L247",
+      "source_location": "L248",
       "id": "app_provider_tabfrompath",
       "community": 5,
       "norm_label": "tabfrompath()"
@@ -4025,7 +4025,7 @@
       "label": "AppProvider()",
       "file_type": "code",
       "source_file": "frontend/src/app/provider.tsx",
-      "source_location": "L251",
+      "source_location": "L252",
       "id": "app_provider_appprovider",
       "community": 5,
       "norm_label": "appprovider()"
@@ -4034,16 +4034,16 @@
       "label": "nextId()",
       "file_type": "code",
       "source_file": "frontend/src/app/provider.tsx",
-      "source_location": "L372",
+      "source_location": "L373",
       "id": "app_provider_nextid",
-      "community": 58,
+      "community": 16,
       "norm_label": "nextid()"
     },
     {
       "label": "ensureIdAbove()",
       "file_type": "code",
       "source_file": "frontend/src/app/provider.tsx",
-      "source_location": "L377",
+      "source_location": "L378",
       "id": "app_provider_ensureidabove",
       "community": 5,
       "norm_label": "ensureidabove()"
@@ -4108,7 +4108,7 @@
       "source_file": "frontend/src/components/animated-number.tsx",
       "source_location": "L1",
       "id": "components_animated_number",
-      "community": 58,
+      "community": 1,
       "norm_label": "animated-number.tsx"
     },
     {
@@ -4117,7 +4117,7 @@
       "source_file": "frontend/src/components/animated-number.tsx",
       "source_location": "L4",
       "id": "components_animated_number_useprefersreducedmotion",
-      "community": 58,
+      "community": 1,
       "norm_label": "useprefersreducedmotion()"
     },
     {
@@ -4126,7 +4126,7 @@
       "source_file": "frontend/src/components/animated-number.tsx",
       "source_location": "L17",
       "id": "components_animated_number_usecountup",
-      "community": 58,
+      "community": 1,
       "norm_label": "usecountup()"
     },
     {
@@ -4135,7 +4135,7 @@
       "source_file": "frontend/src/components/animated-number.tsx",
       "source_location": "L45",
       "id": "components_animated_number_parsed",
-      "community": 58,
+      "community": 1,
       "norm_label": "parsed"
     },
     {
@@ -4144,7 +4144,7 @@
       "source_file": "frontend/src/components/animated-number.tsx",
       "source_location": "L57",
       "id": "components_animated_number_parse",
-      "community": 58,
+      "community": 1,
       "norm_label": "parse()"
     },
     {
@@ -4153,7 +4153,7 @@
       "source_file": "frontend/src/components/animated-number.tsx",
       "source_location": "L94",
       "id": "components_animated_number_counter",
-      "community": 58,
+      "community": 1,
       "norm_label": "counter()"
     },
     {
@@ -4162,7 +4162,7 @@
       "source_file": "frontend/src/components/animated-number.tsx",
       "source_location": "L116",
       "id": "components_animated_number_animatednumber",
-      "community": 58,
+      "community": 1,
       "norm_label": "animatednumber()"
     },
     {
@@ -4171,7 +4171,7 @@
       "source_file": "frontend/src/components/form-fields.tsx",
       "source_location": "L1",
       "id": "components_form_fields",
-      "community": 67,
+      "community": 59,
       "norm_label": "form-fields.tsx"
     },
     {
@@ -4180,7 +4180,7 @@
       "source_file": "frontend/src/components/form-fields.tsx",
       "source_location": "L1",
       "id": "components_form_fields_numfieldprops",
-      "community": 67,
+      "community": 59,
       "norm_label": "numfieldprops"
     },
     {
@@ -4189,7 +4189,7 @@
       "source_file": "frontend/src/components/form-fields.tsx",
       "source_location": "L12",
       "id": "components_form_fields_numfield",
-      "community": 57,
+      "community": 59,
       "norm_label": "numfield()"
     },
     {
@@ -4198,7 +4198,7 @@
       "source_file": "frontend/src/components/form-fields.tsx",
       "source_location": "L33",
       "id": "components_form_fields_rangefieldprops",
-      "community": 67,
+      "community": 59,
       "norm_label": "rangefieldprops"
     },
     {
@@ -4207,7 +4207,7 @@
       "source_file": "frontend/src/components/form-fields.tsx",
       "source_location": "L43",
       "id": "components_form_fields_rangefield",
-      "community": 67,
+      "community": 59,
       "norm_label": "rangefield()"
     },
     {
@@ -4216,7 +4216,7 @@
       "source_file": "frontend/src/components/form-fields.tsx",
       "source_location": "L64",
       "id": "components_form_fields_check",
-      "community": 67,
+      "community": 59,
       "norm_label": "check()"
     },
     {
@@ -4225,7 +4225,7 @@
       "source_file": "frontend/src/components/form-fields.tsx",
       "source_location": "L73",
       "id": "components_form_fields_toggleprops",
-      "community": 67,
+      "community": 59,
       "norm_label": "toggleprops"
     },
     {
@@ -4234,7 +4234,7 @@
       "source_file": "frontend/src/components/form-fields.tsx",
       "source_location": "L79",
       "id": "components_form_fields_toggle",
-      "community": 67,
+      "community": 59,
       "norm_label": "toggle()"
     },
     {
@@ -4585,7 +4585,7 @@
       "source_file": "frontend/src/components/ui-elements.tsx",
       "source_location": "L1",
       "id": "components_ui_elements",
-      "community": 16,
+      "community": 1,
       "norm_label": "ui-elements.tsx"
     },
     {
@@ -4594,7 +4594,7 @@
       "source_file": "frontend/src/components/ui-elements.tsx",
       "source_location": "L4",
       "id": "components_ui_elements_collapsible",
-      "community": 16,
+      "community": 1,
       "norm_label": "collapsible()"
     },
     {
@@ -4603,7 +4603,7 @@
       "source_file": "frontend/src/components/ui-elements.tsx",
       "source_location": "L16",
       "id": "components_ui_elements_stat",
-      "community": 16,
+      "community": 1,
       "norm_label": "stat()"
     },
     {
@@ -4612,7 +4612,7 @@
       "source_file": "frontend/src/components/ui-elements.tsx",
       "source_location": "L27",
       "id": "components_ui_elements_riskdots",
-      "community": 16,
+      "community": 1,
       "norm_label": "riskdots()"
     },
     {
@@ -4666,33 +4666,51 @@
       "source_file": "frontend/src/features/career/components/career-tab.tsx",
       "source_location": "L9",
       "id": "components_career_tab_careertab",
-      "community": 20,
+      "community": 1,
       "norm_label": "careertab()"
     },
     {
       "label": "CareerSummary()",
       "file_type": "code",
       "source_file": "frontend/src/features/career/components/career-tab.tsx",
-      "source_location": "L456",
+      "source_location": "L454",
       "id": "components_career_tab_careersummary",
-      "community": 65,
+      "community": 59,
       "norm_label": "careersummary()"
+    },
+    {
+      "label": "netcalc-tab.tsx",
+      "file_type": "code",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L1",
+      "id": "components_netcalc_tab",
+      "community": 59,
+      "norm_label": "netcalc-tab.tsx"
+    },
+    {
+      "label": "NetCalcTab()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L9",
+      "id": "components_netcalc_tab_netcalctab",
+      "community": 59,
+      "norm_label": "netcalctab()"
     },
     {
       "label": "STEUERKLASSEN",
       "file_type": "code",
-      "source_file": "frontend/src/features/career/components/career-tab.tsx",
-      "source_location": "L490",
-      "id": "components_career_tab_steuerklassen",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L23",
+      "id": "components_netcalc_tab_steuerklassen",
       "community": 59,
       "norm_label": "steuerklassen"
     },
     {
       "label": "NetCalculator()",
       "file_type": "code",
-      "source_file": "frontend/src/features/career/components/career-tab.tsx",
-      "source_location": "L499",
-      "id": "components_career_tab_netcalculator",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L32",
+      "id": "components_netcalc_tab_netcalculator",
       "community": 59,
       "norm_label": "netcalculator()"
     },
@@ -4702,7 +4720,7 @@
       "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
       "source_location": "L1",
       "id": "components_cashflow_tab",
-      "community": 58,
+      "community": 1,
       "norm_label": "cashflow-tab.tsx"
     },
     {
@@ -4711,7 +4729,7 @@
       "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
       "source_location": "L8",
       "id": "components_cashflow_tab_cat_colors",
-      "community": 58,
+      "community": 1,
       "norm_label": "cat_colors"
     },
     {
@@ -4720,7 +4738,7 @@
       "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
       "source_location": "L10",
       "id": "components_cashflow_tab_fmtpct",
-      "community": 58,
+      "community": 1,
       "norm_label": "fmtpct()"
     },
     {
@@ -4729,7 +4747,7 @@
       "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
       "source_location": "L14",
       "id": "components_cashflow_tab_cashflowtab",
-      "community": 58,
+      "community": 1,
       "norm_label": "cashflowtab()"
     },
     {
@@ -4738,7 +4756,7 @@
       "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
       "source_location": "L166",
       "id": "components_cashflow_tab_budgetrow",
-      "community": 58,
+      "community": 1,
       "norm_label": "budgetrow()"
     },
     {
@@ -4747,7 +4765,7 @@
       "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
       "source_location": "L207",
       "id": "components_cashflow_tab_sankeynode",
-      "community": 58,
+      "community": 1,
       "norm_label": "sankeynode"
     },
     {
@@ -4756,7 +4774,7 @@
       "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
       "source_location": "L214",
       "id": "components_cashflow_tab_hexrgba",
-      "community": 58,
+      "community": 1,
       "norm_label": "hexrgba()"
     },
     {
@@ -4765,7 +4783,7 @@
       "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
       "source_location": "L221",
       "id": "components_cashflow_tab_ribbonpath",
-      "community": 58,
+      "community": 1,
       "norm_label": "ribbonpath()"
     },
     {
@@ -4774,7 +4792,7 @@
       "source_file": "frontend/src/features/cashflow/components/cashflow-tab.tsx",
       "source_location": "L225",
       "id": "components_cashflow_tab_sankey",
-      "community": 58,
+      "community": 1,
       "norm_label": "sankey()"
     },
     {
@@ -4954,7 +4972,7 @@
       "source_file": "frontend/src/features/etf/components/country-breakdown.tsx",
       "source_location": "L5",
       "id": "components_country_breakdown_row",
-      "community": 59,
+      "community": 1,
       "norm_label": "row"
     },
     {
@@ -5062,7 +5080,7 @@
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L443",
       "id": "components_etf_tab_simplesidebar",
-      "community": 20,
+      "community": 1,
       "norm_label": "simplesidebar()"
     },
     {
@@ -5071,7 +5089,7 @@
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L482",
       "id": "components_etf_tab_detailsidebar",
-      "community": 20,
+      "community": 1,
       "norm_label": "detailsidebar()"
     },
     {
@@ -5089,7 +5107,7 @@
       "source_file": "frontend/src/features/etf/components/etf-tab.tsx",
       "source_location": "L631",
       "id": "components_etf_tab_divprefpanel",
-      "community": 20,
+      "community": 1,
       "norm_label": "divprefpanel()"
     },
     {
@@ -5561,19 +5579,10 @@
       "norm_label": "fmteur()"
     },
     {
-      "label": "fmtPct()",
-      "file_type": "code",
-      "source_file": "frontend/src/features/home/components/tool-card.tsx",
-      "source_location": "L15",
-      "id": "components_tool_card_fmtpct",
-      "community": 20,
-      "norm_label": "fmtpct()"
-    },
-    {
       "label": "SubTone",
       "file_type": "code",
       "source_file": "frontend/src/features/home/components/tool-card.tsx",
-      "source_location": "L17",
+      "source_location": "L16",
       "id": "components_tool_card_subtone",
       "community": 20,
       "norm_label": "subtone"
@@ -5582,7 +5591,7 @@
       "label": "Kpi",
       "file_type": "code",
       "source_file": "frontend/src/features/home/components/tool-card.tsx",
-      "source_location": "L18",
+      "source_location": "L17",
       "id": "components_tool_card_kpi",
       "community": 20,
       "norm_label": "kpi"
@@ -5591,7 +5600,7 @@
       "label": "Tool",
       "file_type": "code",
       "source_file": "frontend/src/features/home/components/tool-card.tsx",
-      "source_location": "L24",
+      "source_location": "L23",
       "id": "components_tool_card_tool",
       "community": 20,
       "norm_label": "tool"
@@ -5600,7 +5609,7 @@
       "label": "compound()",
       "file_type": "code",
       "source_file": "frontend/src/features/home/components/tool-card.tsx",
-      "source_location": "L36",
+      "source_location": "L35",
       "id": "components_tool_card_compound",
       "community": 20,
       "norm_label": "compound()"
@@ -5609,7 +5618,7 @@
       "label": "TOOLS",
       "file_type": "code",
       "source_file": "frontend/src/features/home/components/tool-card.tsx",
-      "source_location": "L46",
+      "source_location": "L45",
       "id": "components_tool_card_tools",
       "community": 20,
       "norm_label": "tools"
@@ -5618,7 +5627,7 @@
       "label": "ToolCard()",
       "file_type": "code",
       "source_file": "frontend/src/features/home/components/tool-card.tsx",
-      "source_location": "L159",
+      "source_location": "L112",
       "id": "components_tool_card_toolcard",
       "community": 20,
       "norm_label": "toolcard()"
@@ -5647,7 +5656,7 @@
       "source_file": "frontend/src/features/simulation/api/index.ts",
       "source_location": "L5",
       "id": "api_index_calcsimulation",
-      "community": 57,
+      "community": 16,
       "norm_label": "calcsimulation()"
     },
     {
@@ -5656,7 +5665,7 @@
       "source_file": "frontend/src/features/simulation/components/scenario-compare.tsx",
       "source_location": "L1",
       "id": "components_scenario_compare",
-      "community": 57,
+      "community": 16,
       "norm_label": "scenario-compare.tsx"
     },
     {
@@ -5665,7 +5674,7 @@
       "source_file": "frontend/src/features/simulation/components/scenario-compare.tsx",
       "source_location": "L19",
       "id": "components_scenario_compare_scenario",
-      "community": 57,
+      "community": 16,
       "norm_label": "scenario"
     },
     {
@@ -5674,7 +5683,7 @@
       "source_file": "frontend/src/features/simulation/components/scenario-compare.tsx",
       "source_location": "L27",
       "id": "components_scenario_compare_scen_colors",
-      "community": 57,
+      "community": 16,
       "norm_label": "scen_colors"
     },
     {
@@ -5683,7 +5692,7 @@
       "source_file": "frontend/src/features/simulation/components/scenario-compare.tsx",
       "source_location": "L30",
       "id": "components_scenario_compare_ytick",
-      "community": 57,
+      "community": 16,
       "norm_label": "ytick()"
     },
     {
@@ -5692,7 +5701,7 @@
       "source_file": "frontend/src/features/simulation/components/scenario-compare.tsx",
       "source_location": "L35",
       "id": "components_scenario_compare_totbyyear",
-      "community": 57,
+      "community": 16,
       "norm_label": "totbyyear()"
     },
     {
@@ -5701,7 +5710,7 @@
       "source_file": "frontend/src/features/simulation/components/scenario-compare.tsx",
       "source_location": "L44",
       "id": "components_scenario_compare_scenariocompare",
-      "community": 57,
+      "community": 16,
       "norm_label": "scenariocompare()"
     },
     {
@@ -5744,16 +5753,16 @@
       "label": "Milestones()",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L740",
+      "source_location": "L734",
       "id": "components_simulation_tab_milestones",
-      "community": 65,
+      "community": 3,
       "norm_label": "milestones()"
     },
     {
       "label": "GOAL_META",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L837",
+      "source_location": "L831",
       "id": "components_simulation_tab_goal_meta",
       "community": 16,
       "norm_label": "goal_meta"
@@ -5762,7 +5771,7 @@
       "label": "GOAL_PRESETS",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L843",
+      "source_location": "L837",
       "id": "components_simulation_tab_goal_presets",
       "community": 16,
       "norm_label": "goal_presets"
@@ -5771,7 +5780,7 @@
       "label": "GoalsSection()",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L850",
+      "source_location": "L844",
       "id": "components_simulation_tab_goalssection",
       "community": 16,
       "norm_label": "goalssection()"
@@ -5780,7 +5789,7 @@
       "label": "FLOW_ICONS",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L950",
+      "source_location": "L944",
       "id": "components_simulation_tab_flow_icons",
       "community": 16,
       "norm_label": "flow_icons"
@@ -5789,7 +5798,7 @@
       "label": "FLOW_PRESETS",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L958",
+      "source_location": "L952",
       "id": "components_simulation_tab_flow_presets",
       "community": 16,
       "norm_label": "flow_presets"
@@ -5798,7 +5807,7 @@
       "label": "SpecialFlowsSection()",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L964",
+      "source_location": "L958",
       "id": "components_simulation_tab_specialflowssection",
       "community": 16,
       "norm_label": "specialflowssection()"
@@ -5807,7 +5816,7 @@
       "label": "EmployeeStockSection()",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L1073",
+      "source_location": "L1067",
       "id": "components_simulation_tab_employeestocksection",
       "community": 16,
       "norm_label": "employeestocksection()"
@@ -5816,7 +5825,7 @@
       "label": "tooltipStyle",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L1267",
+      "source_location": "L1261",
       "id": "components_simulation_tab_tooltipstyle",
       "community": 16,
       "norm_label": "tooltipstyle"
@@ -5825,16 +5834,16 @@
       "label": "useChartData()",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L1277",
+      "source_location": "L1271",
       "id": "components_simulation_tab_usechartdata",
-      "community": 65,
+      "community": 16,
       "norm_label": "usechartdata()"
     },
     {
       "label": "yTick()",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L1299",
+      "source_location": "L1293",
       "id": "components_simulation_tab_ytick",
       "community": 16,
       "norm_label": "ytick()"
@@ -5843,18 +5852,18 @@
       "label": "PortfolioTooltip()",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L1303",
+      "source_location": "L1297",
       "id": "components_simulation_tab_portfoliotooltip",
-      "community": 65,
+      "community": 3,
       "norm_label": "portfoliotooltip()"
     },
     {
       "label": "PortfolioChart()",
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
-      "source_location": "L1368",
+      "source_location": "L1362",
       "id": "components_simulation_tab_portfoliochart",
-      "community": 65,
+      "community": 16,
       "norm_label": "portfoliochart()"
     },
     {
@@ -5863,7 +5872,7 @@
       "source_file": "frontend/src/features/withdrawal/api/index.ts",
       "source_location": "L1",
       "id": "frontend_src_features_withdrawal_api_index_ts_api_index",
-      "community": 32,
+      "community": 56,
       "norm_label": "index.ts"
     },
     {
@@ -5872,7 +5881,7 @@
       "source_file": "frontend/src/features/withdrawal/api/index.ts",
       "source_location": "L4",
       "id": "api_index_calcwithdrawal",
-      "community": 32,
+      "community": 56,
       "norm_label": "calcwithdrawal()"
     },
     {
@@ -5926,7 +5935,7 @@
       "source_file": "frontend/src/features/withdrawal/components/withdrawal-section.tsx",
       "source_location": "L53",
       "id": "components_withdrawal_section_withdrawalsection",
-      "community": 65,
+      "community": 3,
       "norm_label": "withdrawalsection()"
     },
     {
@@ -5953,7 +5962,7 @@
       "source_file": "frontend/src/features/withdrawal/components/withdrawal-section.tsx",
       "source_location": "L254",
       "id": "components_withdrawal_section_incomeoverview",
-      "community": 65,
+      "community": 3,
       "norm_label": "incomeoverview()"
     },
     {
@@ -5971,7 +5980,7 @@
       "source_file": "frontend/src/features/withdrawal/components/withdrawal-section.tsx",
       "source_location": "L319",
       "id": "components_withdrawal_section_secondarystats",
-      "community": 65,
+      "community": 3,
       "norm_label": "secondarystats()"
     },
     {
@@ -6151,7 +6160,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L32",
       "id": "types_index_specialflow",
-      "community": 56,
+      "community": 16,
       "norm_label": "specialflow"
     },
     {
@@ -6160,7 +6169,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L43",
       "id": "types_index_granttype",
-      "community": 56,
+      "community": 16,
       "norm_label": "granttype"
     },
     {
@@ -6169,7 +6178,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L44",
       "id": "types_index_grantfrequency",
-      "community": 56,
+      "community": 16,
       "norm_label": "grantfrequency"
     },
     {
@@ -6178,7 +6187,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L46",
       "id": "types_index_employeestockplan",
-      "community": 56,
+      "community": 16,
       "norm_label": "employeestockplan"
     },
     {
@@ -6214,7 +6223,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L124",
       "id": "types_index_simulationresult",
-      "community": 57,
+      "community": 16,
       "norm_label": "simulationresult"
     },
     {
@@ -6232,7 +6241,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L138",
       "id": "types_index_withdrawalinput",
-      "community": 32,
+      "community": 56,
       "norm_label": "withdrawalinput"
     },
     {
@@ -6250,7 +6259,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L170",
       "id": "types_index_withdrawalresult",
-      "community": 32,
+      "community": 56,
       "norm_label": "withdrawalresult"
     },
     {
@@ -6304,7 +6313,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L244",
       "id": "types_index_resolvedplan",
-      "community": 1,
+      "community": 32,
       "norm_label": "resolvedplan"
     },
     {
@@ -6340,7 +6349,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L271",
       "id": "types_index_recommendation",
-      "community": 1,
+      "community": 32,
       "norm_label": "recommendation"
     },
     {
@@ -6358,7 +6367,7 @@
       "source_file": "frontend/src/types/index.ts",
       "source_location": "L288",
       "id": "types_index_regiongroup",
-      "community": 1,
+      "community": 32,
       "norm_label": "regiongroup"
     },
     {
@@ -6484,7 +6493,7 @@
       "source_file": "frontend/src/utils/format.ts",
       "source_location": "L3",
       "id": "utils_format_fmt",
-      "community": 65,
+      "community": 3,
       "norm_label": "fmt()"
     },
     {
@@ -6493,7 +6502,7 @@
       "source_file": "frontend/src/utils/format.ts",
       "source_location": "L10",
       "id": "utils_format_fmtfull",
-      "community": 58,
+      "community": 1,
       "norm_label": "fmtfull()"
     },
     {
@@ -7172,6 +7181,42 @@
       "norm_label": "tests"
     },
     {
+      "label": "sparkPaths()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L43",
+      "community": 20,
+      "norm_label": "sparkpaths()",
+      "id": "components_tool_card_sparkpaths"
+    },
+    {
+      "label": "STEUERKLASSEN",
+      "file_type": "code",
+      "source_file": "frontend/src/features/career/components/career-tab.tsx",
+      "source_location": "L490",
+      "community": 59,
+      "norm_label": "steuerklassen",
+      "id": "components_career_tab_steuerklassen"
+    },
+    {
+      "label": "NetCalculator()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/career/components/career-tab.tsx",
+      "source_location": "L499",
+      "community": 1,
+      "norm_label": "netcalculator()",
+      "id": "components_career_tab_netcalculator"
+    },
+    {
+      "label": "fmtPct()",
+      "file_type": "code",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L15",
+      "community": 20,
+      "norm_label": "fmtpct()",
+      "id": "components_tool_card_fmtpct"
+    },
+    {
       "label": "EtfPlan",
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/model/Etf.kt",
@@ -7599,7 +7644,7 @@
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/RegionRepository.kt",
       "source_location": "L8",
-      "community": 26,
+      "community": 63,
       "norm_label": "regionrepository",
       "id": "repository_regionrepository_regionrepository"
     },
@@ -7608,7 +7653,7 @@
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/RegionRepository.kt",
       "source_location": "L11",
-      "community": 26,
+      "community": 63,
       "norm_label": ".groups()",
       "id": "repository_regionrepository_regionrepository_groups"
     },
@@ -7617,7 +7662,7 @@
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/RegionRepository.kt",
       "source_location": "L13",
-      "community": 26,
+      "community": 63,
       "norm_label": ".displayregions()",
       "id": "repository_regionrepository_regionrepository_displayregions"
     },
@@ -7626,7 +7671,7 @@
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/RegionRepository.kt",
       "source_location": "L15",
-      "community": 26,
+      "community": 63,
       "norm_label": ".bykey()",
       "id": "repository_regionrepository_regionrepository_bykey"
     },
@@ -7635,7 +7680,7 @@
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/RegionRepository.kt",
       "source_location": "L15",
-      "community": 26,
+      "community": 63,
       "norm_label": "string",
       "id": "backend_src_main_kotlin_com_finanzplaner_repository_regionrepository_kt_string"
     },
@@ -7644,7 +7689,7 @@
       "file_type": "code",
       "source_file": "backend/src/main/kotlin/com/finanzplaner/repository/RegionRepository.kt",
       "source_location": "L61",
-      "community": 26,
+      "community": 63,
       "norm_label": "map",
       "id": "backend_src_main_kotlin_com_finanzplaner_repository_regionrepository_kt_map"
     },
@@ -7743,7 +7788,7 @@
       "file_type": "code",
       "source_file": "frontend/src/features/withdrawal/components/withdrawal-section.tsx",
       "source_location": "L172",
-      "community": 65,
+      "community": 3,
       "norm_label": "withdrawalstats()",
       "id": "components_withdrawal_section_withdrawalstats"
     },
@@ -7761,7 +7806,7 @@
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
       "source_location": "L646",
-      "community": 65,
+      "community": 16,
       "norm_label": "wealthchart()",
       "id": "components_simulation_tab_wealthchart"
     },
@@ -7770,7 +7815,7 @@
       "file_type": "code",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
       "source_location": "L707",
-      "community": 65,
+      "community": 16,
       "norm_label": "breakdownchart()",
       "id": "components_simulation_tab_breakdownchart"
     },
@@ -13537,6 +13582,28 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/app.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_app",
+      "target": "components_netcalc_tab"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/app.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_app",
+      "target": "components_netcalc_tab_netcalctab"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/app.tsx",
       "source_location": "L3",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -13707,6 +13774,17 @@
       "confidence_score": 1.0,
       "source": "app_app",
       "target": "icons_index_iconsun"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/app.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_app",
+      "target": "icons_index_icontransfer"
     },
     {
       "relation": "imports",
@@ -14188,6 +14266,17 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab",
+      "target": "app_provider"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/features/simulation/components/scenario-compare.tsx",
       "source_location": "L15",
       "weight": 1.0,
@@ -14347,6 +14436,17 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "components_career_tab",
+      "target": "app_provider_netcalcstate"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab",
       "target": "app_provider_netcalcstate"
     },
     {
@@ -14523,6 +14623,28 @@
       "source_location": "L47",
       "weight": 1.0,
       "source": "components_home_page_homepage",
+      "target": "app_provider_useapp"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab",
+      "target": "app_provider_useapp"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L33",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab_netcalculator",
       "target": "app_provider_useapp"
     },
     {
@@ -15017,6 +15139,17 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab",
+      "target": "components_form_fields"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/features/simulation/components/scenario-compare.tsx",
       "source_location": "L13",
       "weight": 1.0,
@@ -15066,6 +15199,17 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "components_depot_tab",
+      "target": "components_form_fields_numfield"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab",
       "target": "components_form_fields_numfield"
     },
     {
@@ -15171,6 +15315,17 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab",
+      "target": "components_form_fields_check"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
       "source_location": "L15",
       "weight": 1.0,
@@ -15187,6 +15342,17 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "components_career_tab",
+      "target": "components_form_fields_toggle"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab",
       "target": "components_form_fields_toggle"
     },
     {
@@ -15286,6 +15452,17 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "components_illustrations",
+      "target": "icons_index"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab",
       "target": "icons_index"
     },
     {
@@ -16176,6 +16353,17 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab",
+      "target": "icons_index_iconarrowright"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/features/simulation/components/simulation-tab.tsx",
       "source_location": "L19",
       "weight": 1.0,
@@ -16357,6 +16545,17 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "components_cashflow_tab",
+      "target": "icons_index_iconlink"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab",
       "target": "icons_index_iconlink"
     },
     {
@@ -16765,6 +16964,28 @@
       "target": "api_index_grosstonetdetail"
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab",
+      "target": "api_index_grosstonetdetail"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab_netcalculator",
+      "target": "api_index_grosstonetdetail"
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/features/career/components/career-tab.tsx",
@@ -16904,15 +17125,100 @@
       "target": "utils_format_fmt"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab",
+      "target": "components_netcalc_tab_netcalctab"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L32",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab",
+      "target": "components_netcalc_tab_netcalculator"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab",
+      "target": "components_netcalc_tab_steuerklassen"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab",
+      "target": "types_index"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab",
+      "target": "types_index_netbreakdown"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab",
+      "target": "types_index_steuerklasse"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab",
+      "target": "utils_format"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab",
+      "target": "utils_format_fmt"
+    },
+    {
       "relation": "calls",
       "context": "call",
-      "confidence": "INFERRED",
-      "confidence_score": 0.8,
-      "source_file": "frontend/src/features/career/components/career-tab.tsx",
-      "source_location": "L538",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/career/components/netcalc-tab.tsx",
+      "source_location": "L84",
       "weight": 1.0,
-      "source": "components_career_tab_netcalculator",
-      "target": "components_country_breakdown_row"
+      "confidence_score": 1.0,
+      "source": "components_netcalc_tab_netcalculator",
+      "target": "utils_format_fmt"
     },
     {
       "relation": "contains",
@@ -17765,6 +18071,17 @@
       "confidence_score": 1.0,
       "source": "components_etf_tab",
       "target": "components_country_breakdown"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "frontend/src/features/career/components/career-tab.tsx",
+      "source_location": "L538",
+      "weight": 1.0,
+      "source": "components_career_tab_netcalculator",
+      "target": "components_country_breakdown_row"
     },
     {
       "relation": "imports",
@@ -19124,6 +19441,16 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card",
+      "target": "components_tool_card_sparkpaths"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
       "source_location": "L17",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -19169,6 +19496,17 @@
       "confidence_score": 1.0,
       "source": "components_tool_card",
       "target": "components_tool_card_tools"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/features/home/components/tool-card.tsx",
+      "source_location": "L124",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_tool_card_toolcard",
+      "target": "components_tool_card_sparkpaths"
     },
     {
       "relation": "contains",
@@ -22039,5 +22377,5 @@
       "source_file": "js/etf/region-picker.js"
     }
   ],
-  "built_at_commit": "49c2684cb2299e32953306caad2beccc32a51b6e"
+  "built_at_commit": "07af1a4cb7f123f884750dd6aa15f6161ba3cf43"
 }

@@ -3,7 +3,7 @@ import { fetchDefaults } from "@/features/simulation/api";
 import { fetchEtfBounds } from "@/features/etf/api";
 import type { EtfBounds, RegionWeight, SimpleAlloc, SimulationInput, Steuerklasse as NetSteuerklasse } from "@/types";
 
-export type TabId = "home" | "sim" | "career" | "cashflow" | "etf" | "depot" | "withdrawal";
+export type TabId = "home" | "sim" | "career" | "netcalc" | "cashflow" | "etf" | "depot" | "withdrawal";
 export type Theme = "light" | "dark";
 
 /**
@@ -233,6 +233,7 @@ const DEFAULT_NETCALC: NetCalcState = {
 const TAB_PATHS: Record<TabId, string> = {
   home: "/",
   career: "/karriere",
+  netcalc: "/brutto-netto",
   cashflow: "/cashflow",
   etf: "/etf-empfehlung",
   sim: "/simulation",

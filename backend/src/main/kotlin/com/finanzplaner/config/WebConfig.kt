@@ -15,8 +15,9 @@ class WebConfig(
 ) : WebMvcConfigurer {
 
     override fun addCorsMappings(registry: CorsRegistry) {
+        // Kommaseparierte Liste: Web-Origin(s) + native WebView-Origins (capacitor://localhost, https://localhost)
         registry.addMapping("/api/**")
-            .allowedOrigins(allowedOrigin)
+            .allowedOrigins(*allowedOrigin.split(",").map { it.trim() }.toTypedArray())
             .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
     }
 }

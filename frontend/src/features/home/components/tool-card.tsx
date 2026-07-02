@@ -1,18 +1,17 @@
-// Werkzeug-Kachel der Startseite — Struktur & Stil nach dem neuen Dashboard-
-// Entwurf (Glas-Karte: Info-Spalte + Visual-Spalte, Eyebrow, Segment-Control,
-// hochzählende KPIs). Das Visual in der Karte ist bewusst KEIN neuer Mini-Chart,
-// sondern die bereits im Projekt verwendete Illustration je Tool.
+// Werkzeug-Kachel der Startseite — Glas-Karte: Info-Spalte + Visual-Spalte.
+// Jede Kachel hat ihr eigenes, distinktes Segment-Control (kein uniformer Slider)
+// und eine fortlaufend animierte Illustration je Tool. ETF/Depot-Kacheln sind
+// bewusst entfernt (Tools aus der UI ausgeblendet, Code bleibt im Repo).
 
 import { useState } from "react";
 import { useApp, type TabId } from "@/app/provider";
 import { AnimatedNumber } from "@/components/animated-number";
-import { IconArrowRight, IconBriefcase, IconChart, IconFlow, IconGlobe, IconWallet } from "@/components/icons";
-import { ArtCareer, ArtCashflow, ArtDepot, ArtEtf, ArtSimulation } from "./illustrations";
+import { IconArrowRight, IconBriefcase, IconChart, IconFlow } from "@/components/icons";
+import { ArtCareer, ArtCashflow, ArtSimulation } from "./illustrations";
 
 /* ---------- Formatierung ---------- */
 const euro0 = new Intl.NumberFormat("de-DE", { style: "currency", currency: "EUR", maximumFractionDigits: 0 });
 const fmtEur = (n: number) => euro0.format(Math.round(n));
-const fmtPct = (n: number, d = 1) => n.toLocaleString("de-DE", { minimumFractionDigits: d, maximumFractionDigits: d }) + " %";
 
 type SubTone = "up" | "down" | "";
 interface Kpi {
@@ -105,52 +104,6 @@ export const TOOLS: Tool[] = [
       ];
     },
   },
-  {
-    tab: "etf",
-    icon: <IconGlobe size={20} />,
-    art: <ArtEtf />,
-    name: "ETF-Empfehlung",
-    desc: "Passende ETFs zu deinem Risikoprofil. Von defensiv-breit gestreut bis offensiv-wachstumsstark – mit Kosten und Volatilität im Blick.",
-    control: { label: "Risikoprofil", options: [{ k: "def", l: "Defensiv" }, { k: "bal", l: "Ausgewogen" }, { k: "off", l: "Offensiv" }] },
-    init: "bal",
-    build(opt) {
-      const map: Record<string, { ret: number; ter: number; vol: number }> = {
-        def: { ret: 5.2, ter: 0.18, vol: 7 },
-        bal: { ret: 8.1, ter: 0.2, vol: 12 },
-        off: { ret: 11.4, ter: 0.35, vol: 19 },
-      };
-      const d = map[opt];
-      return [
-        { label: "Ø Rendite 5J", value: fmtPct(d.ret), sub: "▲ p.a.", subTone: "up" },
-        { label: "TER", value: fmtPct(d.ter, 2) },
-        { label: "Volatilität", value: Math.round(d.vol) + " %" },
-      ];
-    },
-  },
-  {
-    tab: "depot",
-    icon: <IconWallet size={20} />,
-    art: <ArtDepot />,
-    name: "Depot-Tracking",
-    desc: "Dein gesamtes Depot in Echtzeit. Wertentwicklung, Allokation und Performance über jeden Zeithorizont – an einem Ort.",
-    control: { label: "Zeitraum", options: [{ k: "1t", l: "1T" }, { k: "1w", l: "1W" }, { k: "1m", l: "1M" }, { k: "1j", l: "1J" }] },
-    init: "1m",
-    build(opt) {
-      const base = 84320;
-      const map: Record<string, { chg: number; abs: number }> = {
-        "1t": { chg: 0.8, abs: 672 },
-        "1w": { chg: 2.1, abs: 1735 },
-        "1m": { chg: 4.6, abs: 3706 },
-        "1j": { chg: 18.3, abs: 13040 },
-      };
-      const d = map[opt];
-      return [
-        { label: "Depotwert", value: fmtEur(base) },
-        { label: "Veränderung", value: "+" + fmtEur(d.abs), sub: "▲ " + fmtPct(d.chg), subTone: "up" },
-        { label: "Performance", value: "+" + fmtPct(d.chg), sub: opt.toUpperCase(), subTone: "up" },
-      ];
-    },
-  },
 ];
 
 /* ============================================================
@@ -206,6 +159,7 @@ export function ToolCard({ tool }: { tool: Tool }) {
       </div>
 
       <div className="tc-vis">
+        {/* key=opt: Illustration spielt ihre Zeichen-/Wachs-Animation bei jedem Wechsel neu ab */}
         <div className="tc-chart" key={opt}>
           {tool.art}
         </div>

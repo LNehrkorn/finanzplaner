@@ -70,13 +70,13 @@
     "semantic_hash": ""
   },
   "frontend/src/app/app.tsx": {
-    "mtime": 1781763501.1064682,
-    "ast_hash": "4cf58e328301be3f2d356ee52fa280c3",
+    "mtime": 1782650762.7241423,
+    "ast_hash": "14e46cf095c20329c45055f3851d53c3",
     "semantic_hash": ""
   },
   "frontend/src/app/provider.tsx": {
-    "mtime": 1781763501.1074705,
-    "ast_hash": "7be7b37db7d5d373bab7b8a5538179ef",
+    "mtime": 1782650737.42227,
+    "ast_hash": "bbfb197818a121b9d6717b8f8e5eafda",
     "semantic_hash": ""
   },
   "frontend/src/components/form-fields.tsx": {
@@ -100,8 +100,8 @@
     "semantic_hash": ""
   },
   "frontend/src/features/career/components/career-tab.tsx": {
-    "mtime": 1781637699.5225606,
-    "ast_hash": "e55914365d6c5cb330e6c023fca99359",
+    "mtime": 1782650856.963174,
+    "ast_hash": "b14b4655f81147feadb154d0c51c7bf3",
     "semantic_hash": ""
   },
   "frontend/src/features/cashflow/components/cashflow-tab.tsx": {
@@ -135,8 +135,8 @@
     "semantic_hash": ""
   },
   "frontend/src/features/simulation/components/simulation-tab.tsx": {
-    "mtime": 1781637699.5255616,
-    "ast_hash": "8ad3378b7081ce2ca41619c7ff9b1379",
+    "mtime": 1782664099.2021286,
+    "ast_hash": "726951c5e3e0cff428bea24a0ae13e47",
     "semantic_hash": ""
   },
   "frontend/src/lib/api-client.ts": {
@@ -195,8 +195,8 @@
     "semantic_hash": ""
   },
   "frontend/src/features/home/components/tool-card.tsx": {
-    "mtime": 1781458448.8993003,
-    "ast_hash": "187a98229b9f753fc2b9eeae67adaa54",
+    "mtime": 1782663991.5758052,
+    "ast_hash": "1aad691331ddd4af7227b0f137e17cd0",
     "semantic_hash": ""
   },
   "PRODUCT.md": {
@@ -225,8 +225,8 @@
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/config/WebConfig.kt": {
-    "mtime": 1781637699.4985616,
-    "ast_hash": "00337a46d0133f8fb083cc3236e49af9",
+    "mtime": 1782556309.5019379,
+    "ast_hash": "c60b8f13483332057475b06f8cf1dab0",
     "semantic_hash": ""
   },
   "backend/src/main/kotlin/com/finanzplaner/controller/CareerController.kt": {
@@ -380,8 +380,8 @@
     "semantic_hash": ""
   },
   "backend/src/main/resources/application.yaml": {
-    "mtime": 1781797032.0579133,
-    "ast_hash": "009390e8a8fee0287fffd32e7dd6905d",
+    "mtime": 1782556315.573756,
+    "ast_hash": "c041e3ead6b6970d83a10edf5dedb52a",
     "semantic_hash": ""
   },
   "backend/src/test/resources/application.yaml": {
@@ -600,13 +600,18 @@
     "semantic_hash": ""
   },
   "backend/src/main/resources/application-prod.yml": {
-    "mtime": 1781763501.103468,
-    "ast_hash": "44f3d2aaf9fc622230bccde586e4a53f",
+    "mtime": 1782556322.5591972,
+    "ast_hash": "eba9509241d19273d0bd344ed903358a",
     "semantic_hash": ""
   },
   "backend/src/main/resources/application-test.yml": {
-    "mtime": 1781796810.4311185,
-    "ast_hash": "dedf88ccfed9b079061fe3cefca0a689",
+    "mtime": 1781803427.0503702,
+    "ast_hash": "c937a43bc471347c57a289079fafcbcf",
+    "semantic_hash": ""
+  },
+  "frontend/src/features/career/components/netcalc-tab.tsx": {
+    "mtime": 1782650795.842318,
+    "ast_hash": "ca068a17bda29fa385c5cb74f3122053",
     "semantic_hash": ""
   }
 }

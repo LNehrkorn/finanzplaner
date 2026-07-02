@@ -1,10 +1,11 @@
 import { AppProvider, useApp, type TabId } from "./provider";
 import { ErrorBoundary } from "@/components/ErrorBoundary";
 import { TabBackdrop } from "@/components/tab-backdrop";
-import { IconBriefcase, IconChart, IconFlow, IconGlobe, IconHome, IconLogo, IconMoon, IconShield, IconSun, IconWallet } from "@/components/icons";
+import { IconBriefcase, IconChart, IconFlow, IconHome, IconLogo, IconMoon, IconShield, IconSun, IconTransfer } from "@/components/icons";
 import { HomePage } from "@/features/home/components/home-page";
 import { SimulationTab } from "@/features/simulation/components/simulation-tab";
 import { CareerTab } from "@/features/career/components/career-tab";
+import { NetCalcTab } from "@/features/career/components/netcalc-tab";
 import { CashflowTab } from "@/features/cashflow/components/cashflow-tab";
 import { EtfTab } from "@/features/etf/components/etf-tab";
 import { DepotTab } from "@/features/depot/components/depot-tab";
@@ -14,11 +15,11 @@ import { WithdrawalTab } from "@/features/withdrawal/components/withdrawal-tab";
 const TABS: { id: TabId; icon: React.ReactNode; label: string }[] = [
   { id: "home", icon: <IconHome size={18} />, label: "Start" },
   { id: "career", icon: <IconBriefcase size={18} />, label: "Karriere" },
+  { id: "netcalc", icon: <IconTransfer size={18} />, label: "Brutto-Netto" },
   { id: "cashflow", icon: <IconFlow size={18} />, label: "Cashflow" },
-  { id: "etf", icon: <IconGlobe size={18} />, label: "ETF-Empfehlung" },
   { id: "sim", icon: <IconChart size={18} />, label: "Simulation" },
   { id: "withdrawal", icon: <IconShield size={18} />, label: "Rentenlücke" },
-  { id: "depot", icon: <IconWallet size={18} />, label: "Depot" },
+  // ponytail: etf & depot bewusst aus der Nav entfernt, Render/Routing bleiben — Re-Aktivierung = eine Zeile zurück.
 ];
 
 // Tabs, die bewusst die volle Content-Breite nutzen (Full-Bleed statt --content-max).
@@ -76,6 +77,7 @@ function Shell() {
             {tab === "home" && <HomePage />}
             {tab === "sim" && <SimulationTab />}
             {tab === "career" && <CareerTab />}
+            {tab === "netcalc" && <NetCalcTab />}
             {tab === "cashflow" && <CashflowTab />}
             {tab === "etf" && <EtfTab />}
             {tab === "withdrawal" && <WithdrawalTab />}

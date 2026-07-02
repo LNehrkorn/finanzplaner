@@ -145,7 +145,7 @@ body {
 :root {
   --rail-w: 72px;
   --rail-w-open: 248px;
-  --content-max: 1280px;   /* einheitliche Inhaltsbreite: Startseite + alle Tool-Tabs */
+  --content-max: 1440px;   /* einheitliche Inhaltsbreite: Startseite + alle Tool-Tabs */
 }
 
 .app { min-height: 100vh; }
@@ -519,9 +519,12 @@ html.home-snap { scroll-snap-type: y proximity; scroll-behavior: smooth; }
 
 .tc-cta { align-self: flex-start; margin-top: 2px; padding: 10px 18px; font-size: 13.5px; border-radius: 11px; }
 
-/* nur noch die Illustration — füllt die Visual-Spalte, größer skaliert */
+/* Illustration füllt die Visual-Spalte; läuft fortlaufend (nicht nur beim Laden) */
 .tc-chart { flex: 1; min-height: 240px; display: grid; place-items: center; }
 .tc-chart .art { width: 100%; max-width: 460px; }
+/* Hauptkurve zeichnet sich in Endlosschleife neu → klar als Animation erkennbar */
+@keyframes drawLoop { 0% { stroke-dashoffset: 620; } 55%, 100% { stroke-dashoffset: 0; } }
+.tc-chart .art .draw { animation: drawLoop 5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
 
 .home-steps-section { display: grid; place-items: center; padding: 10vh 0 6vh; }
 .home-steps-inner { width: 100%; max-width: 880px; }
@@ -1515,6 +1518,27 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.2); box-sha
   padding: 20px 22px;
 }
 .sim-controls > .field { margin-bottom: 0; }
+
+/* Kompakte Steuerleiste: tippbare Eingaben links, Ansichts-Schalter rechts, eine ruhige Zeile. */
+.sim-bar {
+  display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+  gap: 18px 32px; margin-bottom: 18px; padding: 15px 22px;
+}
+.sb-fields { display: flex; flex-wrap: wrap; gap: 12px 20px; }
+.sb-fields > .field { margin-bottom: 0; width: 150px; }
+.sb-toggles { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 20px; }
+.sb-tg { display: flex; flex-direction: column; gap: 6px; }
+.sb-tg-lbl { font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--faint); }
+.sb-tg .tg button { flex: 0 0 auto; }
+
+/* Verschobene Detail-Regler im Aufklappbereich „Weitere Einstellungen". */
+.sim-extra {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px 24px;
+  align-items: start;
+}
+.sim-extra > .field { margin-bottom: 0; }
 .sim-ctrl { min-width: 0; display: flex; flex-direction: column; }
 .sim-ctrl .field { margin-bottom: 0; }
 .ctrl-label {
@@ -1695,15 +1719,21 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.2); box-sha
 .scenario-fields .field { margin-bottom: 0; width: 104px; }
 .scenario-fields .field > label { font-size: 11px; margin-bottom: 3px; }
 
-/* Detail-Einstellungen als Kachelraster */
+/* Detail-Einstellungen als Kachelraster — nutzt die größere Breite, dezent aufgewertet */
 .sim-details {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 16px;
   align-items: start;
   margin-bottom: 18px;
 }
-.sim-details > .panel { margin: 0; }
+.sim-details > .panel {
+  margin: 0;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+.sim-details > .panel:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+.sim-details > .panel.sec-open { border-color: rgba(var(--accent-rgb), 0.4); box-shadow: var(--shadow-lg); }
+.sim-details > .panel.sec-open .sec-title { color: var(--accent); }
 
 @media (max-width: 720px) {
   .sim-controls { padding: 16px; gap: 16px; }
