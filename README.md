@@ -20,6 +20,11 @@ Monorepo mit **Kotlin/Spring-Boot-Backend** und **React/TypeScript-Frontend**.
 
 Privates Projekt, entwickelt mit Claude Code als Pair-Programmer.
 
+## So arbeite ich mit Agents
+
+Spezifikation in Markdown → Claude Code mit Projektkontext → Tests und CI als Qualitätsgate → Review und Merge.
+Ablauf im Detail und eine echte Feature-Spezifikation: [docs/agentic-workflow.md](docs/agentic-workflow.md)
+
 ## Mit Docker starten
 
 ```bash
