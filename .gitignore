@@ -13,3 +13,11 @@ frontend/.vite/
 *.iml
 .DS_Store
 Thumbs.db
+
+# Lokale KI- und Analyse-Werkzeuge (nicht Teil des Projekts)
+.claude/
+CLAUDE.md
+*_PROMPT.md
+PRODUCT.md
+graphify-out/
+**/graphify-out/

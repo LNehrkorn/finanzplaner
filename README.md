@@ -1,6 +1,31 @@
-# Finanzplaner
+# Finext · Finanzplaner
 
-Webbasiertes Finanztool als Monorepo: **Kotlin/Spring-Boot-Backend** + **React/TypeScript-Frontend**.
+Webbasiertes Finanztool für die private Finanzplanung: Vermögenssimulation, Brutto-Netto-Rechner,
+Cashflow-Analyse, ETF-Empfehlung, Depot-Tracking und Entnahmephase in einer Anwendung.
+Monorepo mit **Kotlin/Spring-Boot-Backend** und **React/TypeScript-Frontend**.
+
+[![CI](https://github.com/LNehrkorn/finanzplaner/actions/workflows/ci.yml/badge.svg)](https://github.com/LNehrkorn/finanzplaner/actions/workflows/ci.yml)
+
+**Technik:** Kotlin · Spring Boot 3 · Spring Data JPA · Bean Validation · Flyway · H2 · React · TypeScript · Vite · Recharts · Docker · GitHub Actions
+
+## Highlights
+
+- **Klare Schichten im Backend:** Controller (nur HTTP und DTO-Mapping), Services (Fachlogik), Repositories (Stammdaten über JPA)
+- **Fachlogik aus dem deutschen Steuer- und Sozialversicherungsrecht:** Brutto-Netto mit Beitragsbemessungsgrenzen,
+  Kapitalertragsteuer mit Sparer-Pauschbetrag, Entnahmephase und Rentenlücke
+- **55 Unit-Tests** für die Rechenlogik, Build und Tests laufen bei jedem Push über GitHub Actions
+- **Ein Container für alles:** Multi-Stage-Dockerfile baut das Frontend und liefert es über Spring Boot mit aus
+
+## Entstehung
+
+Privates Projekt, entwickelt mit Claude Code als Pair-Programmer.
+
+## Mit Docker starten
+
+```bash
+docker build -t finanzplaner .
+docker run -p 8081:8081 finanzplaner   # http://localhost:8081
+```
 
 ## Struktur
 
